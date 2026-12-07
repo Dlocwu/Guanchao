@@ -69,4 +69,4 @@
 
 目前内容测试已覆盖 25 个话题，网页展示其中 8 个示例话题。下一阶段将评测范围扩展至 50 个话题，检验不同类型议题下的稳定性。
 
-详细行为要求与场景见 [SPEC.md](00-spec/SPEC.md)，任务分解见 [TASKS.md](00-spec/TASKS.md)，验收标准见 [CHECKLIST.md](00-spec/CHECKLIST.md)。
+详细行为要求与场景见 [产品规格](.trae/specs/Analysis%20%26%20Debating-agent/.spec.md)，任务分解见 [TASKS.md](.trae/specs/Analysis%20%26%20Debating-agent/TASKS.md)，验收标准见 [checklist.md](.trae/specs/Analysis%20%26%20Debating-agent/checklist.md)。

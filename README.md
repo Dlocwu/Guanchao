@@ -31,4 +31,4 @@ node preview.mjs
 
 ## 项目文档
 
-完整产品说明见 [PRODUCT.md](PRODUCT.md)。功能要求、任务、验收和字段说明见 [00-spec/](00-spec/)。
+完整产品说明见 [PRODUCT.md](PRODUCT.md)。功能要求、任务、验收和字段说明见 [Analysis & Debating-agent](.trae/specs/Analysis%20%26%20Debating-agent/)。
