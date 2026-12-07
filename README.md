@@ -26,6 +26,7 @@ node preview.mjs
 - [产品要求与使用场景](SPEC.md)
 - [产品决策记录](产品决策记录.md)
 - [产品规划](PRD-观潮.md)
+- [演示版验收清单](CHECKLIST.md)
 - [内容字段与测试文件说明](content/README.md)
 
 ## 目录说明
