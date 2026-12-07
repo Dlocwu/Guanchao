@@ -21,15 +21,23 @@ node preview.mjs
 
 会谈室的实时回应使用 DeepSeek API。在项目根目录的 `.env.local` 中配置 `DEEPSEEK_API_KEY` 后启动服务。
 
-## 项目文件
+## 文档入口
+
+- [产品要求与使用场景](SPEC.md)
+- [产品决策记录](产品决策记录.md)
+- [产品规划](PRD-观潮.md)
+- [内容字段与测试文件说明](content/README.md)
+
+## 目录说明
 
 | 路径 | 内容 |
 | --- | --- |
-| `dist/` | 网页、样式、交互脚本及专题展示数据 |
+| `dist/` | 当前网页入口、样式、交互脚本及展示数据；`preview.mjs` 从这里提供页面 |
 | `preview.mjs` | 本地网页服务与会谈接口 |
-| `content/` | 专题材料、结构化字段、内容生成脚本及角色测试记录 |
-| `aiworks-static/` | CloudBase 静态演示的部署输入与项目 ZIP |
-| `assets/`、`concepts/` | 项目标识与界面设计素材 |
-| `versions/` | 页面迭代版本 |
+| `content/` | 原始材料、专题材料包、生成脚本和测试记录；文件对应关系见目录内说明 |
+| `aiworks-static/` | CloudBase 静态演示部署输入，与当前网页目录分开存放 |
+| `concepts/` | 界面设计图 |
+| `assets/` | 素材导出脚本 |
+| `versions/` | 历史页面版本，不作为当前演示入口 |
 
-产品方向见[产品决策记录](产品决策记录.md)，完整产品要求见 [SPEC.md](SPEC.md)，阶段规划见 [PRD](PRD-观潮.md)。专题字段见 [content/README.md](content/README.md)；提示词流程与测试记录位于 `content/`。完整测试生成包保存在 `观潮-测试生成包-2026-12-07.zip`。
+完整测试生成包保存在 `观潮-测试生成包-2026-12-07.zip`。
