@@ -1,8 +1,6 @@
-# 观潮
+# Guanchao（观潮）
 
 观潮将热点背景、讨论观点和来源整理成可阅读的专题。读者可以先了解事件和核心问题，再展开观点、查看依据，进入会谈室听不同角色讨论，并保存自己的思考。
-
-![观潮标识](assets/guanchao-logo-1024.png)
 
 ## 核心体验
 
@@ -34,4 +32,4 @@ node preview.mjs
 | `assets/`、`concepts/` | 项目标识与界面设计素材 |
 | `versions/` | 页面迭代版本 |
 
-产品方向与详细规则见[产品决策记录](产品决策记录.md)和[PRD](PRD-观潮.md)。专题字段见 [content/README.md](content/README.md)；提示词流程与测试记录位于 `content/`。完整测试生成包保存在 `观潮-测试生成包-2026-12-07.zip`。
+产品方向见[产品决策记录](产品决策记录.md)，完整产品要求见 [SPEC.md](SPEC.md)，阶段规划见 [PRD](PRD-观潮.md)。专题字段见 [content/README.md](content/README.md)；提示词流程与测试记录位于 `content/`。完整测试生成包保存在 `观潮-测试生成包-2026-12-07.zip`。
