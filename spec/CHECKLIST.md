@@ -22,4 +22,4 @@
 - 会谈角色关注点有区别，回应用户发言并保持来源关联。
 - 读者试读后记录理解评分及具体问题，再用固定输入复测。
 
-专题字段及文件位置见 [content/README.md](content/README.md)，产品要求见 [SPEC.md](SPEC.md)。
+专题字段及文件位置见 [DATA_FIELDS.md](DATA_FIELDS.md)，产品要求见 [SPEC.md](SPEC.md)。
