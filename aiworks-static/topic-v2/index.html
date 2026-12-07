@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>观潮｜热点专题</title>
+<meta name="description" content="观潮热点专题，梳理背景、观点与依据。">
+<link rel="stylesheet" href="../personas-v1/common.css">
+<link rel="stylesheet" href="../pages-v2.css">
+<script src="../data/topics.js" defer></script>
+<script src="../pages-v2.js" defer></script>
+</head>
+<body class="topic" data-page="topic">
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><i aria-hidden="true"></i>观潮</div>
+    <nav class="site-nav" aria-label="主导航">
+      <a href="../discover-v2/">发现</a>
+      <a href="../topic-v2/" aria-current="page">热点专题</a>
+      <a id="nav-debate-link" href="../personas-v1/">AI 会谈室</a>
+      <a href="#" class="soon" data-soon="我的记录">我的记录</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <span class="eyebrow">热点专题 · 示例内容</span>
+    <h1><span class="t-main">短视频，</span><em>正在<span class="underlined">降低专注力</span>吗？</em></h1>
+    <p>短视频碎片化、强刺激的内容形态，是否改变了人的注意力习惯，一直存在争议。</p>
+  </section>
+
+  <section class="panel what-card">
+    <p class="label">WHAT</p>
+    <p class="body">短视频已经成为大众日常获取信息的主流路径，接受度很高，却一直伴随持续的争论。争议集中在高频切换的刺激与即时反馈的推送机制，是否在重塑我们的注意力习惯：一部分人认为它让人难以安下心做长时间的深度思考，另一部分人则认为短视频只是工具，专注力的取舍在于使用者本身。随着短视频渗透学习与休闲的各个场景，这场讨论反复回到同一个问题——媒介本身，要不要为注意力的变化负责？</p>
+    <div class="background-sources" id="background-sources"></div>
+    <div class="divider"></div>
+    <div class="core-q">
+      <b>核心问题</b>
+      <span>效率提升与深度专注之间，是否存在不可避免的权衡？</span>
+    </div>
+  </section>
+
+  <div class="thread-head">
+    <h2>讨论脉络</h2>
+    <p class="thread-hint">点开任意一条，看它展开后的完整说法。</p>
+    <div class="thread-nav">
+      <span class="thread-count" id="thread-count"></span>
+      <div class="thread-dots" id="thread-dots" role="tablist" aria-label="观点分组"></div>
+      <button type="button" class="nav-round" id="thread-prev" aria-label="上一组观点">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button type="button" class="nav-round" id="thread-next" aria-label="下一组观点">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="thread-viewport"><div class="thread-grid" id="thread-grid">
+    <article class="thread-card t1" style="--tone:#ff8e9e" role="button" tabindex="0" aria-expanded="false" data-card="学习">
+            <span class="tag">学习</span>
+      <h3>短视频也可以成为高效的学习载体。</h3>
+      <p class="sub">支持者关注获取效率与信息面的拓宽。</p>
+      <p class="peek"><span class="peek-label">展开观点</span><i aria-hidden="true">∨</i></p>
+      <div class="detail"><div class="detail-inner">
+        <p>同样是刷短视频，有人用来快速获取知识点、拓宽信息面，把短视频当作轻量化的学习工具。</p>
+        <p>它可以被随时打断，也便于快速查漏补缺；并不是所有内容都只会消耗专注力。两种使用场景，带来完全不一样的体验。</p>
+        <button type="button" class="more-link" data-more="学习">点击查看更多</button>
+        </div>
+      </div>
+    </article>
+    <article class="thread-card t2" style="--tone:#58cc02" role="button" tabindex="0" aria-expanded="false" data-card="专注">
+            <span class="tag">专注</span>
+      <h3>高频碎片化，但不能丢掉深度专注</h3>
+      <p class="sub">担心长内容的耐受度被持续削弱。</p>
+      <p class="peek"><span class="peek-label">展开观点</span><i aria-hidden="true">∨</i></p>
+      <div class="detail"><div class="detail-inner">
+        <p>持这类看法的人强调，短视频的即时反馈让人习惯了几秒一次的切换，再回到长文本或长任务时会明显不适。</p>
+        <p>他们并不否认短视频的便利，而是认为深度专注需要被主动保留，不能默认它会自然存在。</p>
+        <button type="button" class="more-link" data-more="专注">点击查看更多</button>
+        </div>
+      </div>
+    </article>
+    <article class="thread-card t3" style="--tone:#a18cd1" role="button" tabindex="0" aria-expanded="false" data-card="片面">
+            <span class="tag">片面</span>
+      <h3>把问题全部归于短视频，并不准确</h3>
+      <p class="sub">认为注意力变化还有别的来源。</p>
+      <p class="peek"><span class="peek-label">展开观点</span><i aria-hidden="true">∨</i></p>
+      <div class="detail"><div class="detail-inner">
+        <p>这一侧的看法是：工作节奏、消息提醒、睡眠状况都会影响专注力，单独把短视频拎出来当唯一原因，容易遮住其他因素。</p>
+        <p>他们更关心如何区分"媒介形态的影响"与"使用方式的影响"，再谈责任归属。</p>
+        <button type="button" class="more-link" data-more="片面">点击查看更多</button>
+        </div>
+      </div>
+    </article>
+    <article class="thread-card t4" style="--tone:#f2a65a" role="button" tabindex="0" aria-expanded="false" data-card="机制">
+            <span class="tag">机制</span>
+      <h3>推荐机制在替用户做选择</h3>
+      <p class="sub">关注平台设计与停留时长的关系。</p>
+      <p class="peek"><span class="peek-label">展开观点</span><i aria-hidden="true">∨</i></p>
+      <div class="detail"><div class="detail-inner">
+        <p>这类讨论把焦点放在推送机制上：当内容由算法连续供给，用户的"下一步"是被安排好的，主动选择的空间被压缩。</p>
+        <p>由此引出的问题是，注意力的变化应由使用者承担，还是也该由产品设计承担一部分。</p>
+        <button type="button" class="more-link" data-more="机制">点击查看更多</button>
+        </div>
+      </div>
+    </article>
+    <article class="thread-card t5" style="--tone:#5b8def" role="button" tabindex="0" aria-expanded="false" data-card="场景">
+      <span class="tag">场景</span>
+      <h3>区分场景，比争论媒介更有用</h3>
+      <p class="sub">主张按使用场合分开评估。</p>
+      <p class="peek"><span class="peek-label">展开观点</span><i aria-hidden="true">∨</i></p>
+      <div class="detail"><div class="detail-inner">
+        <p>这类意见认为，通勤时的放松式观看与学习时段的主动检索，本来就不该放在同一个标准里评价。</p>
+        <p>与其追问短视频整体是否有害，不如先说明讨论的是哪一种使用场景。</p>
+        <button type="button" class="more-link" data-more="场景">点击查看更多</button>
+        </div>
+      </div>
+    </article>
+  </div></div>
+
+  <section class="panel topic-summary">
+    <h2>小结</h2>
+    <p id="topic-closing"></p>
+  </section>
+
+  <div class="topic-cta">
+    <a class="button" id="topic-debate-link" href="../personas-v1/">AI 会谈室</a>
+  </div>
+
+  <footer class="foot"><b>观潮</b>　热搜会退，思考留下 · 观点都标来处，判断交给你</footer>
+</div>
+<div id="toast" class="toast" role="status"></div>
+</body>
+</html>

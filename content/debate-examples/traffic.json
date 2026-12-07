@@ -1,0 +1,142 @@
+{
+  "id": "traffic",
+  "version": "demo-v1",
+  "title": "流量营销，毁掉优质内容了吗？",
+  "core_question": "流量营销通过哪些机制影响优质内容的生存，这些机制是否必然导致内容质量下降？",
+  "status": "demo_draft",
+  "identity_review": "unreviewed",
+  "roles": [
+    {
+      "id": "traffic-1",
+      "name": "短视频创作者",
+      "stance": "投流成本挤压创作收益",
+      "focus": [
+        "投流成本",
+        "平台垄断"
+      ],
+      "source_ids": [
+        "traffic-S1",
+        "traffic-S8"
+      ],
+      "opening": "投流成本能占到总成本八九成，平台靠竞价提前收走创作者未来收益，这等于把推广负担全压给内容方。流量分发权又高度集中，创作者议价空间很小，优质内容容易被工业垃圾淹没。"
+    },
+    {
+      "id": "traffic-2",
+      "name": "广告从业者",
+      "stance": "流量广告挤压品牌内容",
+      "focus": [
+        "广告标准",
+        "转化优先"
+      ],
+      "source_ids": [
+        "traffic-S2"
+      ],
+      "opening": "广告主现在更看重点击、转化这些可量化指标，品牌类、调性高的品宣预算被流量广告挤掉。评价标准从审美转向转化，内容生产自然跟着短期效果走，这是行业账本变了。"
+    },
+    {
+      "id": "traffic-3",
+      "name": "深度内容读者",
+      "stance": "算法偏好情绪化内容",
+      "focus": [
+        "算法驯化",
+        "深度边缘化"
+      ],
+      "source_ids": [
+        "traffic-S10",
+        "traffic-S8"
+      ],
+      "opening": "算法以停留时长和互动为目标，猎奇、极端、情绪化内容更容易被推，严谨深度内容流量枯竭。长期下来读者被驯化，深度内容越来越边缘，这是机制层面的问题。"
+    },
+    {
+      "id": "traffic-4",
+      "name": "手作店主",
+      "stance": "长期创作者降低流量依赖",
+      "focus": [
+        "私域运营",
+        "内容资产"
+      ],
+      "source_ids": [
+        "traffic-S4",
+        "traffic-S1"
+      ],
+      "opening": "我这类手作店主不靠单一平台流量吃饭，靠私域和多平台分发积累信任，内容本身就是资产。流量可以当结果，但不能当创作起点，否则主动权就交给算法了。"
+    },
+    {
+      "id": "traffic-5",
+      "name": "影视编剧",
+      "stance": "唯流量论毁灭创作",
+      "focus": [
+        "唯流量论",
+        "创作规训"
+      ],
+      "source_ids": [
+        "traffic-S3",
+        "traffic-S9"
+      ],
+      "opening": "唯流量论把创作规训成追热点、堆冲突，编剧的判断让位于数据预测。更准确说，背后是唯挣钱论，流量只是变现工具，创作规律被短期收益压扁，好故事反而难立项。"
+    }
+  ],
+  "suggestions": [
+    "投流挤掉内容成本吗？",
+    "好内容怎么被看见？",
+    "不买流量能活吗？"
+  ],
+  "sources": [
+    {
+      "id": "traffic-S1",
+      "title": "投流陷阱:视频平台如何“预支”你的收益? - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2106738405128389985",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "traffic-S2",
+      "title": "流量广告毁了中文互联网和内容行业 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2107804350022153302",
+      "content_type": "Article",
+      "votes": 2
+    },
+    {
+      "id": "traffic-S3",
+      "title": "编剧赵冬苓称「唯流量论」在毁灭影视创作,你认为当前影视行业存在哪些问题? - 知乎",
+      "url": "https://www.zhihu.com/question/2015546197545342652/answer/2099950313461519535",
+      "content_type": "Answer",
+      "votes": 1
+    },
+    {
+      "id": "traffic-S4",
+      "title": "流量红利落幕,长期创作者的时代开启 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2108191842445562202",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "traffic-S5",
+      "title": "流量黑箱与创作绞杀:一个摄影博主的抖音历劫记 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1949104939239473378",
+      "content_type": "Article",
+      "votes": 2
+    },
+    {
+      "id": "traffic-S8",
+      "title": "高热度等于烂作品?拆解流量和优质内容割裂的底层真相 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2064830999230526725",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "traffic-S9",
+      "title": "编剧赵冬苓称「唯流量论」在毁灭影视创作,你认为当前影视行业存在哪些问题? - 知乎",
+      "url": "https://www.zhihu.com/question/2015546197545342652/answer/2110840559602513012",
+      "content_type": "Answer",
+      "votes": 1
+    },
+    {
+      "id": "traffic-S10",
+      "title": "哗众取宠的全民泛滥之下的深层隐忧 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2108889877525931161",
+      "content_type": "Article",
+      "votes": 2
+    }
+  ]
+}

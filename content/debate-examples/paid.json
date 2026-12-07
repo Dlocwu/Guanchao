@@ -1,0 +1,114 @@
+{
+  "id": "paid",
+  "version": "demo-v1",
+  "title": "付费知识，真的值得买单吗？",
+  "core_question": "普通用户如何判断一门付费知识产品是否值得购买？",
+  "status": "demo_draft",
+  "identity_review": "unreviewed",
+  "roles": [
+    {
+      "id": "paid-1",
+      "name": "买课用户",
+      "stance": "先小钱试水再深入",
+      "focus": [
+        "省时",
+        "可执行"
+      ],
+      "source_ids": [
+        "paid-S3",
+        "paid-S5"
+      ],
+      "opening": "我先看免费部分有没有干货，再看付费能不能给我省时间、给具体动作。先花小钱试水，别一焦虑就掏大钱。"
+    },
+    {
+      "id": "paid-2",
+      "name": "课程研发",
+      "stance": "看需求验证与完课续费",
+      "focus": [
+        "需求验证",
+        "完课率"
+      ],
+      "source_ids": [
+        "paid-S2"
+      ],
+      "opening": "我站课研端，判断值不值不看宣传，看有没有人真掏钱、完课率掉不掉、后续有没有续费。需求没验证就做课，风险很大。"
+    },
+    {
+      "id": "paid-3",
+      "name": "知识博主",
+      "stance": "卖方法而非卖信息",
+      "focus": [
+        "一手经验",
+        "交付路径"
+      ],
+      "source_ids": [
+        "paid-S1",
+        "paid-S4"
+      ],
+      "opening": "我倾向卖方法而不是卖信息。作者得有一手经验，能讲清交付路径和适用边界，读完知道下一步做什么，这才算有增量。"
+    }
+  ],
+  "suggestions": [
+    "免费内容够判断吗？",
+    "完课率说明价值吗？",
+    "怎么验证一手经验？"
+  ],
+  "sources": [
+    {
+      "id": "paid-S1",
+      "title": "付费文章卖的从来不是字:读懂它,才不会被\"知识\"收割 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2105972270632003034",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "paid-S2",
+      "title": "知识付费现在还有搞头吗? - 知乎",
+      "url": "https://www.zhihu.com/question/1952477070186771322/answer/2103979680856536277",
+      "content_type": "Answer",
+      "votes": 0
+    },
+    {
+      "id": "paid-S3",
+      "title": "知识付费没凉,凉的是这种! - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2106815339732521756",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "paid-S4",
+      "title": "都2025年了,做知识付费的我一样天天被骂割韭菜 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1920654099751339026",
+      "content_type": "Article",
+      "votes": 3
+    },
+    {
+      "id": "paid-S5",
+      "title": "聊聊知识付费:这玩意儿到底值不值得搞? - 知乎",
+      "url": "https://www.zhihu.com/question/1935655670461490459/answer/2093661298022269122",
+      "content_type": "Answer",
+      "votes": 1
+    },
+    {
+      "id": "paid-S6",
+      "title": "褪去喧嚣,看清知识付费:它不是收割焦虑,而是成年人的自我投资 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2064024974625595668",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "paid-S7",
+      "title": "知识付费是割韭菜吗,你会知识买单吗? - 知乎",
+      "url": "https://www.zhihu.com/question/635294945/answer/2019789672721720486",
+      "content_type": "Answer",
+      "votes": 4
+    },
+    {
+      "id": "paid-S9",
+      "title": "王校长15.8万大师课:知识付费的本质是在找爹 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2079540194022273916",
+      "content_type": "Article",
+      "votes": 0
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "id": "shortvideo",
+  "version": "demo-v1",
+  "title": "短视频，正在降低专注力吗？",
+  "core_question": "短视频使用与专注力下降之间是因果关系，还是仅存在相关性？",
+  "status": "demo_draft",
+  "identity_review": "unreviewed",
+  "roles": [
+    {
+      "id": "shortvideo-1",
+      "name": "学生",
+      "stance": "刷多了确实难静下心",
+      "focus": [
+        "注意力",
+        "学习"
+      ],
+      "source_ids": [
+        "shortvideo-S2",
+        "shortvideo-S4"
+      ],
+      "opening": "我刷短视频时总被下一条带着走，想停却停不下来。注意力稳定被频繁切换打断，学习时更难静下心。我觉得问题不在娱乐本身，而在自动滑动的习惯。"
+    },
+    {
+      "id": "shortvideo-2",
+      "name": "上班族",
+      "stance": "碎片娱乐挤占深度时间",
+      "focus": [
+        "时长",
+        "习惯"
+      ],
+      "source_ids": [
+        "shortvideo-S1",
+        "shortvideo-S7"
+      ],
+      "opening": "上班后碎片时间几乎都给了短视频，两小时很快过去，看书却坐不住。我担心的是它挤占深度时间、把即时反馈变成习惯，未必是短视频直接损伤大脑。"
+    },
+    {
+      "id": "shortvideo-3",
+      "name": "家长",
+      "stance": "担心孩子被算法带着走",
+      "focus": [
+        "内容质量",
+        "青少年"
+      ],
+      "source_ids": [
+        "shortvideo-S4",
+        "shortvideo-S6"
+      ],
+      "opening": "我最担心孩子被算法推着走，内容同质化、节奏又密，很难自己停下来。内容质量和观看模式比单纯时长更值得盯，家长不能只靠没收手机。"
+    },
+    {
+      "id": "shortvideo-4",
+      "name": "内容创作者",
+      "stance": "节奏设计确实影响观看",
+      "focus": [
+        "内容节奏",
+        "反馈机制"
+      ],
+      "source_ids": [
+        "shortvideo-S7",
+        "shortvideo-S10"
+      ],
+      "opening": "做内容时我会刻意加快节奏、提前给钩子，因为反馈机制确实影响完播和停留。但这更多是平台激励下的设计选择，不能据此说观众专注力必然被降低。"
+    }
+  ],
+  "suggestions": [
+    "刷视频会分心吗？",
+    "看什么内容有区别吗？",
+    "怎么避免一直刷？"
+  ],
+  "sources": [
+    {
+      "id": "shortvideo-S1",
+      "title": "网友称恢复专注力需要反多巴胺,这种说法有科学依据吗?短视频真的是专注力的头号杀手吗? - 知乎",
+      "url": "https://www.zhihu.com/question/2105966975033635160/answer/2106458203819201911",
+      "content_type": "Answer",
+      "votes": 13
+    },
+    {
+      "id": "shortvideo-S2",
+      "title": "网友称恢复专注力需要反多巴胺,这种说法有科学依据吗?短视频真的是专注力的头号杀手吗? - 知乎",
+      "url": "https://www.zhihu.com/question/2105966975033635160/answer/2106419736191955854",
+      "content_type": "Answer",
+      "votes": 13
+    },
+    {
+      "id": "shortvideo-S4",
+      "title": "网友称恢复专注力需要反多巴胺,这种说法有科学依据吗?短视频真的是专注力的头号杀手吗? - 知乎",
+      "url": "https://www.zhihu.com/question/2105966975033635160/answer/2106051884335289331",
+      "content_type": "Answer",
+      "votes": 140
+    },
+    {
+      "id": "shortvideo-S5",
+      "title": "看短视频和短剧对脑子有没有影响欸? - 知乎",
+      "url": "https://www.zhihu.com/question/2074565799885522455/answer/2106710203999834224",
+      "content_type": "Answer",
+      "votes": 20
+    },
+    {
+      "id": "shortvideo-S6",
+      "title": "短剧被指让人越看越「笨」,高密度反转的短剧真的会影响专注力吗?为啥短剧一刷就停不下来? - 知乎",
+      "url": "https://www.zhihu.com/question/2093793245977211953/answer/2093983850099631155",
+      "content_type": "Answer",
+      "votes": 226
+    },
+    {
+      "id": "shortvideo-S7",
+      "title": "每天花 2 小时刷短视频,却挤不出 30 分钟看书,「碎片化娱乐」正在毁掉我的专注力吗?该怎么改善? - 知乎",
+      "url": "https://www.zhihu.com/question/1961025636551337165/answer/2106144403039457644",
+      "content_type": "Answer",
+      "votes": 4
+    },
+    {
+      "id": "shortvideo-S9",
+      "title": "人的专注力为什么会不断下降,短视频的信息输入模式,会如何改变大脑的注意力处理机制? - 知乎",
+      "url": "https://www.zhihu.com/question/2080010682813232162/answer/2081361044983883405",
+      "content_type": "Answer",
+      "votes": 118
+    },
+    {
+      "id": "shortvideo-S10",
+      "title": "短剧被指让人越看越「笨」,高密度反转的短剧真的会影响专注力吗?为啥短剧一刷就停不下来? - 知乎",
+      "url": "https://www.zhihu.com/question/2093793245977211953/answer/2094921743974528216",
+      "content_type": "Answer",
+      "votes": 5
+    }
+  ]
+}

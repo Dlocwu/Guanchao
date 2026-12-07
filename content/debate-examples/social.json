@@ -1,0 +1,128 @@
+{
+  "id": "social",
+  "version": "demo-v1",
+  "title": "线上社交，会蚕食现实关系吗？",
+  "core_question": "线上高频互动在多大程度上替代或削弱了现实中的深度关系？",
+  "status": "demo_draft",
+  "identity_review": "unreviewed",
+  "roles": [
+    {
+      "id": "social-1",
+      "name": "异地恋情侣",
+      "stance": "线上维系感情但难替代见面",
+      "focus": [
+        "亲密关系",
+        "媒介依赖"
+      ],
+      "source_ids": [
+        "social-S6",
+        "social-S10"
+      ],
+      "opening": "异地恋里线上确实能撑住日常联系，但我觉得它替代不了见面。文字语音少了表情和现场感，容易猜错意思；长期只靠屏幕，亲密感会变薄，还是得靠真实相处来补。"
+    },
+    {
+      "id": "social-2",
+      "name": "大学生",
+      "stance": "线上是舒适区线下变陌生",
+      "focus": [
+        "社交练习",
+        "能力退化"
+      ],
+      "source_ids": [
+        "social-S2",
+        "social-S5"
+      ],
+      "opening": "我作为大学生，线上敢聊是因为有缓冲，线下却常不知道怎么接话。不是不想社交，是从小练得少，线上成了舒适区；越躲越生疏，线下能力真会退。"
+    },
+    {
+      "id": "social-3",
+      "name": "小区业主",
+      "stance": "群里熟络见面却只是寒暄",
+      "focus": [
+        "云熟人",
+        "熟络难落地"
+      ],
+      "source_ids": [
+        "social-S1"
+      ],
+      "opening": "小区群里大家聊得热络，见面却只点头寒暄。我觉得这种熟络依赖群聊场景，缺少一起相处的基础，换到线下就加载不出来，礼貌客套反而成了默认。"
+    },
+    {
+      "id": "social-4",
+      "name": "青少年家长",
+      "stance": "担心孩子线上活跃线下退缩",
+      "focus": [
+        "青少年",
+        "共情能力"
+      ],
+      "source_ids": [
+        "social-S5",
+        "social-S9"
+      ],
+      "opening": "我担心孩子线上活跃、线下退缩。线上互动快而浅，习惯标准回复后，面对真实情绪可能不知道怎么陪伴；但也不能全怪线上，关键看有没有线下练习的机会。"
+    }
+  ],
+  "suggestions": [
+    "线上聊得好算亲近吗？",
+    "见面冷场怎么办？",
+    "线下社交会退化吗？"
+  ],
+  "sources": [
+    {
+      "id": "social-S1",
+      "title": "云熟人:线上如老友,碰面像路人 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2010413347431006364",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "social-S2",
+      "title": "调研称大学生在线上敢说敢聊,到了线下却沉默,背后的原因是啥?线上社交正在改变大学生的交往方式吗? - 知乎",
+      "url": "https://www.zhihu.com/question/2110770036960751915/answer/2111154050834224436",
+      "content_type": "Answer",
+      "votes": 23
+    },
+    {
+      "id": "social-S3",
+      "title": "“线上聊得火热,见面就冷成冰?”:别为幻觉买单 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2073582393873675295",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "social-S5",
+      "title": "在数字时代,青少年过度沉迷线上社交,会如何影响他们的线下社交能力? - 知乎",
+      "url": "https://www.zhihu.com/question/2069668489678284293/answer/2071283846964945838",
+      "content_type": "Answer",
+      "votes": 0
+    },
+    {
+      "id": "social-S6",
+      "title": "社交网络对真实生活中的人际关系会有什么影响? - 知乎",
+      "url": "https://www.zhihu.com/question/33505284/answer/149039249",
+      "content_type": "Answer",
+      "votes": 2574
+    },
+    {
+      "id": "social-S8",
+      "title": "靠社交软件真的能交到真心的朋友吗?还是线下交友更靠谱? - 知乎",
+      "url": "https://www.zhihu.com/question/1972984587744461838/answer/1973362921674385313",
+      "content_type": "Answer",
+      "votes": 3
+    },
+    {
+      "id": "social-S9",
+      "title": "社交网络对真实生活中的人际关系会有什么影响? - 知乎",
+      "url": "https://www.zhihu.com/question/33505284/answer/2810649082",
+      "content_type": "Answer",
+      "votes": 4
+    },
+    {
+      "id": "social-S10",
+      "title": "为什么手机上的「虚拟社交」无法替代现实中的面对面交流? - 知乎",
+      "url": "https://www.zhihu.com/question/14726285164/answer/1944258522473796207",
+      "content_type": "Answer",
+      "votes": 5
+    }
+  ]
+}

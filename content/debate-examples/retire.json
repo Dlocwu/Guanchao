@@ -1,0 +1,135 @@
+{
+  "id": "retire",
+  "version": "demo-v1",
+  "title": "延迟退休，对年轻人公平吗？",
+  "core_question": "延迟退休在渐进实施中，会通过哪些具体机制影响年轻人的就业机会与公平感？",
+  "status": "demo_draft",
+  "identity_review": "unreviewed",
+  "roles": [
+    {
+      "id": "retire-1",
+      "name": "应届毕业生",
+      "stance": "担心岗位被挤占",
+      "focus": [
+        "就业挤压",
+        "岗位存量"
+      ],
+      "source_ids": [
+        "retire-S3",
+        "retire-S1"
+      ],
+      "opening": "我担心的是岗位存量被挤占。退休腾出的位置变少，青年竞争会更激烈，这种挤压感很直接。"
+    },
+    {
+      "id": "retire-2",
+      "name": "中年求职者",
+      "stance": "退休线移但就业关未通",
+      "focus": [
+        "年龄门槛",
+        "再就业"
+      ],
+      "source_ids": [
+        "retire-S5"
+      ],
+      "opening": "退休线往后移，可招聘年龄门槛没松动。四五十岁失业后很难再找到稳定工作，就业关没通。"
+    },
+    {
+      "id": "retire-3",
+      "name": "企业老板",
+      "stance": "岗位替代性有限",
+      "focus": [
+        "岗位分层",
+        "用工成本"
+      ],
+      "source_ids": [
+        "retire-S1",
+        "retire-S9"
+      ],
+      "opening": "岗位其实分层，青年多去新业态，大龄多留传统行业，替代性有限。但体制内编制固定，新招和晋升会受影响。"
+    },
+    {
+      "id": "retire-4",
+      "name": "大龄务工人员",
+      "stance": "担心失业后难再就业",
+      "focus": [
+        "大龄就业",
+        "收入断档"
+      ],
+      "source_ids": [
+        "retire-S5",
+        "retire-S6"
+      ],
+      "opening": "我最怕失业后难再就业。大龄务工岗位本就少，收入一断档，社保和家庭开销却不会停。"
+    }
+  ],
+  "suggestions": [
+    "会挤占年轻人岗位吗？",
+    "晋升机会会变少吗？",
+    "大龄失业怎么办？"
+  ],
+  "sources": [
+    {
+      "id": "retire-S1",
+      "title": "最新消息,事关退休年龄延迟! - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/719949283",
+      "content_type": "Article",
+      "votes": 37
+    },
+    {
+      "id": "retire-S3",
+      "title": "专家称延迟退休让年轻人就业困难逻辑不成立,如何解读? - 知乎",
+      "url": "https://www.zhihu.com/question/653429300/answer/3494268233",
+      "content_type": "Answer",
+      "votes": 42
+    },
+    {
+      "id": "retire-S4",
+      "title": "人社部解答:2025年弹性延迟退休新政详解(30问) - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1988019807589781625",
+      "content_type": "Article",
+      "votes": 2
+    },
+    {
+      "id": "retire-S5",
+      "title": "延迟退休被现实狠狠打了一耳光,延迟退休的初衷,是为应对人口老龄化,平衡养老基金,从顶层设计来看无可厚非。 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2108947527315748298",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "retire-S6",
+      "title": "专家称延迟退休让年轻人就业困难逻辑不成立,如何解读? - 知乎",
+      "url": "https://www.zhihu.com/question/653429300/answer/3471875134",
+      "content_type": "Answer",
+      "votes": 8
+    },
+    {
+      "id": "retire-S8",
+      "title": "“延迟退休”和“年轻人就业” 的矛盾与冲突 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/30922565821",
+      "content_type": "Article",
+      "votes": 4
+    },
+    {
+      "id": "retire-S9",
+      "title": "延迟退休来了,你关注哪些热点问题? - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/719514838",
+      "content_type": "Article",
+      "votes": 33
+    },
+    {
+      "id": "retire-S10",
+      "title": "董克用:延迟退休可以缓解养老金压力,但解决不了所有问题 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/676054280",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "retire-O1",
+      "title": "全国人大常委会关于实施渐进式延迟法定退休年龄的决定",
+      "url": "https://www.beijing.gov.cn/zhengce/zhengcefagui/qtwj/202501/t20250102_3979012.html",
+      "content_type": "Official",
+      "votes": null
+    }
+  ]
+}

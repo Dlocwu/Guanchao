@@ -1,0 +1,130 @@
+{
+  "id": "green",
+  "version": "demo-v1",
+  "title": "城市扩容，该优先保障绿地吗？",
+  "core_question": "在土地资源紧约束下，城市扩容时绿地应作为前置约束还是弹性配套？",
+  "status": "demo_draft",
+  "identity_review": "unreviewed",
+  "roles": [
+    {
+      "id": "green-1",
+      "name": "园林养护工",
+      "stance": "绿地要建更要养，不能只图好看",
+      "focus": [
+        "长效运营",
+        "养护成本"
+      ],
+      "source_ids": [
+        "green-S1",
+        "green-S7"
+      ],
+      "opening": "绿地建起来只是开头，后面养护跟不上，两三年就荒了。我赞成建，但更看重长效运营和养护成本，不能只图好看，得让公园一直有人管、有钱养。"
+    },
+    {
+      "id": "green-2",
+      "name": "城市规划师",
+      "stance": "绿地应作为法定前置约束",
+      "focus": [
+        "专项规划",
+        "开发边界"
+      ],
+      "source_ids": [
+        "green-S5",
+        "green-S6",
+        "green-S10"
+      ],
+      "opening": "扩容不能先把绿地当弹性配套往后放。我认为绿地系统专项规划应作为法定前置约束，先划开发边界、定专项规划，再谈开发，否则生态空间很容易被一点点挤掉。"
+    },
+    {
+      "id": "green-3",
+      "name": "老工业区居民",
+      "stance": "盘活闲置地增绿更实际",
+      "focus": [
+        "存量盘活",
+        "低效用地"
+      ],
+      "source_ids": [
+        "green-S3",
+        "green-S9"
+      ],
+      "opening": "我们老工业区边上闲置低效地不少，与其往外摊大饼，不如先把这些地盘活增绿。成本低、落地快，居民出门就能用上，比等新片区配套更实际。"
+    },
+    {
+      "id": "green-4",
+      "name": "社区工作者",
+      "stance": "公园要复合功能、居民共建",
+      "focus": [
+        "公园+",
+        "多元共治"
+      ],
+      "source_ids": [
+        "green-S1",
+        "green-S7"
+      ],
+      "opening": "公园不能只种树看景，得复合功能、居民共建。我关注的是‘公园+’和多元共治，让社区对接需求、居民参与养护，绿地才有人气、不荒废。"
+    }
+  ],
+  "suggestions": [
+    "绿地养护谁出钱？",
+    "开发边界怎么守？",
+    "居民能参与吗？"
+  ],
+  "sources": [
+    {
+      "id": "green-S1",
+      "title": "城市更新背景下,未来五年我们的城市会在哪些具体领域发生显著变化? - 知乎",
+      "url": "https://www.zhihu.com/question/2043494035428487714/answer/2083201609220343513",
+      "content_type": "Answer",
+      "votes": 3
+    },
+    {
+      "id": "green-S3",
+      "title": "从“种公园”到“盘存量”:恩施山城绿色空间品质跃升 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2109299754807182234",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "green-S4",
+      "title": "城市绿色低碳发展之路该如何走?这场会议划出了重点…… - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1944803892463403499",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "green-S5",
+      "title": "城市快速扩张之下该如何保障生态空间不受挤压? - 知乎",
+      "url": "https://www.zhihu.com/question/2032375166727098931/answer/2098011349305635624",
+      "content_type": "Answer",
+      "votes": 0
+    },
+    {
+      "id": "green-S6",
+      "title": "衡阳这片滨水片区控规出炉!实拍公园正在成型 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2093739627370829524",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "green-S7",
+      "title": "专家解读 | 李如生:风景园林在城市更新国家战略中要有新作为 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2049793811652547352",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "green-S9",
+      "title": "大吴泾305平方公里超级规划落地,南部崛起的“胜负手”? - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2010769613575692500",
+      "content_type": "Article",
+      "votes": 2
+    },
+    {
+      "id": "green-S10",
+      "title": "中央定调,关乎2.9亿人口,22个超大城市! - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/25472624907",
+      "content_type": "Article",
+      "votes": 5
+    }
+  ]
+}

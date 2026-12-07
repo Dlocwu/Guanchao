@@ -1,0 +1,136 @@
+{
+  "topic_id": "care",
+  "topic_version": "demo-v1",
+  "status": "demo_draft",
+  "identity_review": "accepted_for_test",
+  "roles": [
+    {
+      "id": "care-role-1",
+      "name": "失能老人子女",
+      "stance": "社区服务能分担照护压力",
+      "focus": [
+        "家庭照护",
+        "上门服务"
+      ],
+      "source_ids": [
+        "care-S1",
+        "care-S5"
+      ]
+    },
+    {
+      "id": "care-role-2",
+      "name": "社区网格员",
+      "stance": "走访能兜底但人力有限",
+      "focus": [
+        "独居走访",
+        "风险排查"
+      ],
+      "source_ids": [
+        "care-S8"
+      ]
+    },
+    {
+      "id": "care-role-3",
+      "name": "养老站护理员",
+      "stance": "基础照料可做，专业照护难",
+      "focus": [
+        "日常照料",
+        "慢病管理"
+      ],
+      "source_ids": [
+        "care-S5",
+        "care-S6"
+      ]
+    },
+    {
+      "id": "care-role-4",
+      "name": "居家老人",
+      "stance": "在家养老更安心但怕突发",
+      "focus": [
+        "居家习惯",
+        "紧急求助"
+      ],
+      "source_ids": [
+        "care-S5",
+        "care-S8"
+      ]
+    },
+    {
+      "id": "care-role-5",
+      "name": "助餐点运营者",
+      "stance": "助餐可持续要靠稳定机制",
+      "focus": [
+        "助餐服务",
+        "运营成本"
+      ],
+      "source_ids": [
+        "care-S1"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "care-S1",
+      "title": "12亿元中央专项彩票公益金助力居家社区养老 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2060030327574341598",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "care-S4",
+      "title": "未来哪一种养老方式更好:抱团,居家,社区,养老院 ? - 知乎",
+      "url": "https://www.zhihu.com/question/606280031/answer/2076616142509052471",
+      "content_type": "Answer",
+      "votes": 1
+    },
+    {
+      "id": "care-S5",
+      "title": "银发浪潮下,让居家养老既有温度也有力度 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2010286047024657395",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "care-S6",
+      "title": "居家照护 vs 养老社区,核心价值是“照护能不能连续” - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2083915060301258915",
+      "content_type": "Article",
+      "votes": 4
+    },
+    {
+      "id": "care-S7",
+      "title": "2026 国家养老新政落地!智慧居家养老成主流,在家就能安享晚年 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2037162954794215153",
+      "content_type": "Article",
+      "votes": 2
+    },
+    {
+      "id": "care-S8",
+      "title": "医养下沉|从家庭独担到社区共护 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2092294523363783816",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "care-S9",
+      "title": "【数据分享】300个城市-社区居家养老试点数据(2013-2025) - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2072686860757996031",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "care-S10",
+      "title": "2026年 中国式养老 公开课No.1:社区化 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1993988721968698705",
+      "content_type": "Article",
+      "votes": 1
+    },
+    {
+      "id": "care-O1",
+      "title": "中共中央 国务院关于深化养老服务改革发展的意见",
+      "url": "https://www.zyshgzb.gov.cn/n1/2025/0108/c459957-40397698.html",
+      "content_type": "Official",
+      "votes": null
+    }
+  ]
+}

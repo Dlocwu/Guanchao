@@ -1,0 +1,78 @@
+{
+  "status": "review_draft",
+  "results": [
+    {
+      "topic_id": "paid",
+      "title": "付费知识，真的值得买单吗？",
+      "run": 1,
+      "original_names": [
+        "买课用户",
+        "课程研发",
+        "平台运营",
+        "知识博主",
+        "行业观察者"
+      ],
+      "roles": [
+        {
+          "name": "买课用户",
+          "stance": "先小钱试水再深入",
+          "focus": [
+            "省时",
+            "可执行"
+          ],
+          "source_ids": [
+            "paid-S3",
+            "paid-S5"
+          ]
+        },
+        {
+          "name": "课程研发",
+          "stance": "看需求验证与完课续费",
+          "focus": [
+            "需求验证",
+            "完课率"
+          ],
+          "source_ids": [
+            "paid-S2"
+          ]
+        },
+        {
+          "name": "平台运营",
+          "stance": "先看红线再谈卖课",
+          "focus": [
+            "平台规则",
+            "选题边界"
+          ],
+          "source_ids": [
+            "paid-S3"
+          ]
+        },
+        {
+          "name": "知识博主",
+          "stance": "卖方法而非卖信息",
+          "focus": [
+            "一手经验",
+            "交付路径"
+          ],
+          "source_ids": [
+            "paid-S1",
+            "paid-S4"
+          ]
+        },
+        {
+          "name": "行业观察者",
+          "stance": "警惕焦虑营销与空话",
+          "focus": [
+            "焦虑营销",
+            "语义空话"
+          ],
+          "source_ids": [
+            "paid-S1",
+            "paid-S7"
+          ]
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

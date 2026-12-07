@@ -1,0 +1,624 @@
+{
+  "status": "review_draft",
+  "results": [
+    {
+      "topic_id": "retire",
+      "title": "延迟退休，对年轻人公平吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "应届毕业生",
+          "stance": "担心岗位被挤占",
+          "focus": [
+            "就业挤压",
+            "岗位存量"
+          ],
+          "source_ids": [
+            "retire-S3",
+            "retire-S1"
+          ]
+        },
+        {
+          "name": "体制内年轻职员",
+          "stance": "编制晋升空间受挤压",
+          "focus": [
+            "编制",
+            "晋升"
+          ],
+          "source_ids": [
+            "retire-S9",
+            "retire-S10"
+          ]
+        },
+        {
+          "name": "中年求职者",
+          "stance": "退休线移但就业关未通",
+          "focus": [
+            "年龄门槛",
+            "再就业"
+          ],
+          "source_ids": [
+            "retire-S5"
+          ]
+        },
+        {
+          "name": "企业老板",
+          "stance": "岗位替代性有限",
+          "focus": [
+            "岗位分层",
+            "用工成本"
+          ],
+          "source_ids": [
+            "retire-S1",
+            "retire-S9"
+          ]
+        },
+        {
+          "name": "大龄务工人员",
+          "stance": "担心失业后难再就业",
+          "focus": [
+            "大龄就业",
+            "收入断档"
+          ],
+          "source_ids": [
+            "retire-S5",
+            "retire-S6"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "green",
+      "title": "城市扩容，该优先保障绿地吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "园林养护工",
+          "stance": "绿地要建更要养，不能只图好看",
+          "focus": [
+            "长效运营",
+            "养护成本"
+          ],
+          "source_ids": [
+            "green-S1",
+            "green-S7"
+          ]
+        },
+        {
+          "name": "城市规划师",
+          "stance": "绿地应作为法定前置约束",
+          "focus": [
+            "专项规划",
+            "开发边界"
+          ],
+          "source_ids": [
+            "green-S5",
+            "green-S6",
+            "green-S10"
+          ]
+        },
+        {
+          "name": "老工业区居民",
+          "stance": "盘活闲置地增绿更实际",
+          "focus": [
+            "存量盘活",
+            "低效用地"
+          ],
+          "source_ids": [
+            "green-S3",
+            "green-S9"
+          ]
+        },
+        {
+          "name": "社区工作者",
+          "stance": "公园要复合功能、居民共建",
+          "focus": [
+            "公园+",
+            "多元共治"
+          ],
+          "source_ids": [
+            "green-S1",
+            "green-S7"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "traffic",
+      "title": "流量营销，毁掉优质内容了吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "短视频创作者",
+          "stance": "投流成本挤压创作收益",
+          "focus": [
+            "投流成本",
+            "平台垄断"
+          ],
+          "source_ids": [
+            "traffic-S1",
+            "traffic-S8"
+          ]
+        },
+        {
+          "name": "广告从业者",
+          "stance": "流量广告挤压品牌内容",
+          "focus": [
+            "广告标准",
+            "转化优先"
+          ],
+          "source_ids": [
+            "traffic-S2"
+          ]
+        },
+        {
+          "name": "深度内容读者",
+          "stance": "算法偏好情绪化内容",
+          "focus": [
+            "算法驯化",
+            "深度边缘化"
+          ],
+          "source_ids": [
+            "traffic-S10",
+            "traffic-S8"
+          ]
+        },
+        {
+          "name": "手作店主",
+          "stance": "长期创作者降低流量依赖",
+          "focus": [
+            "私域运营",
+            "内容资产"
+          ],
+          "source_ids": [
+            "traffic-S4",
+            "traffic-S1"
+          ]
+        },
+        {
+          "name": "影视编剧",
+          "stance": "唯流量论毁灭创作",
+          "focus": [
+            "唯流量论",
+            "创作规训"
+          ],
+          "source_ids": [
+            "traffic-S3",
+            "traffic-S9"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "shortvideo",
+      "title": "短视频，正在降低专注力吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "学生",
+          "stance": "刷多了确实难静下心",
+          "focus": [
+            "注意力",
+            "学习"
+          ],
+          "source_ids": [
+            "shortvideo-S2",
+            "shortvideo-S4"
+          ]
+        },
+        {
+          "name": "上班族",
+          "stance": "碎片娱乐挤占深度时间",
+          "focus": [
+            "时长",
+            "习惯"
+          ],
+          "source_ids": [
+            "shortvideo-S1",
+            "shortvideo-S7"
+          ]
+        },
+        {
+          "name": "家长",
+          "stance": "担心孩子被算法带着走",
+          "focus": [
+            "内容质量",
+            "青少年"
+          ],
+          "source_ids": [
+            "shortvideo-S4",
+            "shortvideo-S6"
+          ]
+        },
+        {
+          "name": "短视频重度用户",
+          "stance": "放松和专注未必对立",
+          "focus": [
+            "情绪调节",
+            "使用模式"
+          ],
+          "source_ids": [
+            "shortvideo-S5",
+            "shortvideo-S4"
+          ]
+        },
+        {
+          "name": "内容创作者",
+          "stance": "节奏设计确实影响观看",
+          "focus": [
+            "内容节奏",
+            "反馈机制"
+          ],
+          "source_ids": [
+            "shortvideo-S7",
+            "shortvideo-S10"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "care",
+      "title": "社区养老，能缓解养老压力吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "独居老人子女",
+          "stance": "社区能补日常照护缺口",
+          "focus": [
+            "日常照料",
+            "家属喘息"
+          ],
+          "source_ids": [
+            "care-S5",
+            "care-S1"
+          ]
+        },
+        {
+          "name": "失能老人家属",
+          "stance": "专业连续照护仍缺位",
+          "focus": [
+            "慢病管理",
+            "失能照护"
+          ],
+          "source_ids": [
+            "care-S6"
+          ]
+        },
+        {
+          "name": "社区网格员",
+          "stance": "共护能分担但人力有限",
+          "focus": [
+            "走访排查",
+            "应急响应"
+          ],
+          "source_ids": [
+            "care-S8"
+          ]
+        },
+        {
+          "name": "社区助餐点经营者",
+          "stance": "助餐可持续性待观察",
+          "focus": [
+            "助餐运营",
+            "设施投入"
+          ],
+          "source_ids": [
+            "care-S1",
+            "care-S9"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "remote",
+      "title": "远程办公，会替代线下办公吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "一线员工",
+          "stance": "远程提升幸福感但需制度保障",
+          "focus": [
+            "幸福感",
+            "考勤考核"
+          ],
+          "source_ids": [
+            "remote-S1",
+            "remote-S10"
+          ]
+        },
+        {
+          "name": "部门主管",
+          "stance": "看不到人难安心，结果导向难转",
+          "focus": [
+            "管控习惯",
+            "沟通成本"
+          ],
+          "source_ids": [
+            "remote-S4"
+          ]
+        },
+        {
+          "name": "远程团队负责人",
+          "stance": "关键在缩小信息差而非工具",
+          "focus": [
+            "信息同步",
+            "协作机制"
+          ],
+          "source_ids": [
+            "remote-S8"
+          ]
+        },
+        {
+          "name": "企业老板",
+          "stance": "按任务拆分岗位，混合长期并存",
+          "focus": [
+            "岗位拆分",
+            "用工成本"
+          ],
+          "source_ids": [
+            "remote-S3"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "social",
+      "title": "线上社交，会蚕食现实关系吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "异地恋情侣",
+          "stance": "线上维系感情但难替代见面",
+          "focus": [
+            "亲密关系",
+            "媒介依赖"
+          ],
+          "source_ids": [
+            "social-S6",
+            "social-S10"
+          ]
+        },
+        {
+          "name": "大学生",
+          "stance": "线上是舒适区线下变陌生",
+          "focus": [
+            "社交练习",
+            "能力退化"
+          ],
+          "source_ids": [
+            "social-S2",
+            "social-S5"
+          ]
+        },
+        {
+          "name": "小区业主",
+          "stance": "群里熟络见面却只是寒暄",
+          "focus": [
+            "云熟人",
+            "熟络难落地"
+          ],
+          "source_ids": [
+            "social-S1"
+          ]
+        },
+        {
+          "name": "青少年家长",
+          "stance": "担心孩子线上活跃线下退缩",
+          "focus": [
+            "青少年",
+            "共情能力"
+          ],
+          "source_ids": [
+            "social-S5",
+            "social-S9"
+          ]
+        },
+        {
+          "name": "线下活动组织者",
+          "stance": "面对面互动有不可替代价值",
+          "focus": [
+            "现场互动",
+            "情感共振"
+          ],
+          "source_ids": [
+            "social-S8",
+            "social-S10"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "paid",
+      "title": "付费知识，真的值得买单吗？",
+      "run": 1,
+      "roles": [
+        {
+          "name": "买过课的人",
+          "stance": "先看免费部分再决定",
+          "focus": [
+            "判断标准",
+            "免费内容"
+          ],
+          "source_ids": [
+            "paid-S1"
+          ]
+        },
+        {
+          "name": "职场新人",
+          "stance": "为省时和方法付费",
+          "focus": [
+            "用户诉求",
+            "省时"
+          ],
+          "source_ids": [
+            "paid-S3",
+            "paid-S4"
+          ]
+        },
+        {
+          "name": "被焦虑营销劝退的人",
+          "stance": "警惕确定感幻觉",
+          "focus": [
+            "风险警示",
+            "焦虑营销"
+          ],
+          "source_ids": [
+            "paid-S1",
+            "paid-S7"
+          ]
+        },
+        {
+          "name": "谨慎的消费者",
+          "stance": "先小钱试水再深入",
+          "focus": [
+            "购买策略",
+            "试水"
+          ],
+          "source_ids": [
+            "paid-S5"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "remote",
+      "title": "远程办公，会替代线下办公吗？",
+      "run": 2,
+      "roles": [
+        {
+          "name": "一线管理者",
+          "stance": "远程难替代现场管控与即时沟通",
+          "focus": [
+            "管理习惯",
+            "沟通成本"
+          ],
+          "source_ids": [
+            "remote-S4"
+          ]
+        },
+        {
+          "name": "远程团队员工",
+          "stance": "远程提升幸福感但需信息同步",
+          "focus": [
+            "员工体验",
+            "信息同步"
+          ],
+          "source_ids": [
+            "remote-S1",
+            "remote-S8"
+          ]
+        },
+        {
+          "name": "企业老板",
+          "stance": "按任务拆分岗位，混合用工更现实",
+          "focus": [
+            "岗位拆分",
+            "用工成本"
+          ],
+          "source_ids": [
+            "remote-S3"
+          ]
+        },
+        {
+          "name": "人力资源专员",
+          "stance": "远程须先定考勤考核制度",
+          "focus": [
+            "制度配套",
+            "绩效考核"
+          ],
+          "source_ids": [
+            "remote-S10"
+          ]
+        },
+        {
+          "name": "新入职员工",
+          "stance": "远程缺少即时带教，上手更慢",
+          "focus": [
+            "新人成长",
+            "团队默契"
+          ],
+          "source_ids": [
+            "remote-S4"
+          ]
+        }
+      ],
+      "issues": []
+    },
+    {
+      "topic_id": "shortvideo",
+      "title": "短视频，正在降低专注力吗？",
+      "run": 2,
+      "roles": [
+        {
+          "name": "学生家长",
+          "stance": "担心孩子刷多了坐不住",
+          "focus": [
+            "注意力",
+            "使用时长"
+          ],
+          "source_ids": [
+            "shortvideo-S4",
+            "shortvideo-S6"
+          ]
+        },
+        {
+          "name": "短视频重度用户",
+          "stance": "刷完确实难静下心",
+          "focus": [
+            "刺激切换",
+            "自我控制"
+          ],
+          "source_ids": [
+            "shortvideo-S1",
+            "shortvideo-S2"
+          ]
+        },
+        {
+          "name": "内容创作者",
+          "stance": "内容质量比时长更关键",
+          "focus": [
+            "内容质量",
+            "算法推送"
+          ],
+          "source_ids": [
+            "shortvideo-S4",
+            "shortvideo-S5"
+          ]
+        },
+        {
+          "name": "中学老师",
+          "stance": "学生深度阅读越来越吃力",
+          "focus": [
+            "深度思考",
+            "认知习惯"
+          ],
+          "source_ids": [
+            "shortvideo-S5",
+            "shortvideo-S9"
+          ]
+        },
+        {
+          "name": "企业老板",
+          "stance": "员工碎片化习惯影响效率",
+          "focus": [
+            "工作效率",
+            "延迟满足"
+          ],
+          "source_ids": [
+            "shortvideo-S7",
+            "shortvideo-S10"
+          ]
+        }
+      ],
+      "issues": []
+    }
+  ]
+}

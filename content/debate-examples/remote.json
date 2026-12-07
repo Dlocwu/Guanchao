@@ -1,0 +1,132 @@
+{
+  "id": "remote",
+  "version": "demo-v1",
+  "title": "远程办公，会替代线下办公吗？",
+  "core_question": "在岗位任务可数字化的前提下，远程办公会取代线下办公，还是长期以混合形态与线下并存？",
+  "status": "demo_draft",
+  "identity_review": "accepted_for_test",
+  "roles": [
+    {
+      "id": "remote-1",
+      "name": "打工人",
+      "stance": "远程省通勤，但怕变相全天待命",
+      "focus": [
+        "通勤便利",
+        "岗位适用"
+      ],
+      "source_ids": [
+        "remote-S1",
+        "remote-S10"
+      ],
+      "opening": "远程确实省了通勤，这点对打工人有吸引力；但我更担心边界模糊，变成全天候待命。岗位能不能远程，也得看任务性质，不能一概而论。"
+    },
+    {
+      "id": "remote-2",
+      "name": "企业老板",
+      "stance": "先拆任务再定岗位，不整岗搬线上",
+      "focus": [
+        "岗位拆分",
+        "人才池"
+      ],
+      "source_ids": [
+        "remote-S3"
+      ],
+      "opening": "我不会把整岗直接搬线上，而是先拆任务：哪些必须线下，哪些能线上交付。拆清楚后再定岗位和人才池，远程才可能成为主动选择，而不是应急平移。"
+    },
+    {
+      "id": "remote-3",
+      "name": "团队主管",
+      "stance": "远程带新人难，默契要靠线下补",
+      "focus": [
+        "新人成长",
+        "团队默契"
+      ],
+      "source_ids": [
+        "remote-S4"
+      ],
+      "opening": "远程带新人确实更难，很多默契和即时答疑靠线下更顺。我的判断是，远程可以保留，但团队默契和新人成长需要线下场景补位，不能全指望线上会议。"
+    },
+    {
+      "id": "remote-4",
+      "name": "异地办公员工",
+      "stance": "不怕距离，怕信息只在线下流转",
+      "focus": [
+        "信息同步",
+        "会议存在感"
+      ],
+      "source_ids": [
+        "remote-S8"
+      ],
+      "opening": "距离本身不是最大问题，我怕的是信息只在线下走廊和茶水间流转，远程成员最后才知道。要同步就同步上下文，让远程在会议里有存在感，决定和背景都留痕。"
+    },
+    {
+      "id": "remote-5",
+      "name": "人事主管",
+      "stance": "远程先定考勤绩效，再谈自由",
+      "focus": [
+        "考勤绩效",
+        "工作条件"
+      ],
+      "source_ids": [
+        "remote-S10"
+      ],
+      "opening": "远程先别谈自由，先把考勤、绩效、监督和成果检验定清楚，再配好设备与工作条件。制度和技术不到位，远程就容易失控，也难让团队真正协作。"
+    }
+  ],
+  "suggestions": [
+    "远程会变全天待命吗？",
+    "哪些岗位适合远程？",
+    "新人怎么带？"
+  ],
+  "sources": [
+    {
+      "id": "remote-S1",
+      "title": "网上(远程)工作和线下(面对面)工作是否互为具有不可替代性的环境依托和依存背景、运作功能特点? - 知乎",
+      "url": "https://www.zhihu.com/question/2078538622354178364/answer/2079521058370107289",
+      "content_type": "Answer",
+      "votes": 31
+    },
+    {
+      "id": "remote-S2",
+      "title": "AI 时代的城市变迁:从通勤内卷到分布式生活 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/1997985383238104590",
+      "content_type": "Article",
+      "votes": 8
+    },
+    {
+      "id": "remote-S3",
+      "title": "企业用工模式五年变迁:从被动远程,到跨境人才主动布局 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2106663968626455872",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "remote-S4",
+      "title": "远程办公为什么不被公司普遍接受? - 知乎",
+      "url": "https://www.zhihu.com/question/333127774/answer/2107423519026041184",
+      "content_type": "Answer",
+      "votes": 28
+    },
+    {
+      "id": "remote-S7",
+      "title": "网上(远程)工作和线下(面对面)工作是否互为具有不可替代性的环境依托和依存背景、运作功能特点? - 知乎",
+      "url": "https://www.zhihu.com/question/2078538622354178364/answer/2080066782820357474",
+      "content_type": "Answer",
+      "votes": 1
+    },
+    {
+      "id": "remote-S8",
+      "title": "远程办公如何高效协作?远程团队保持信息同步的关键方法 - 知乎",
+      "url": "https://zhuanlan.zhihu.com/p/2103232499635770853",
+      "content_type": "Article",
+      "votes": 0
+    },
+    {
+      "id": "remote-S10",
+      "title": "远程办公,如何在给予员工自由的同时确保团队协作效率不受损? - 知乎",
+      "url": "https://www.zhihu.com/question/8710392810/answer/85966516878",
+      "content_type": "Answer",
+      "votes": 1
+    }
+  ]
+}

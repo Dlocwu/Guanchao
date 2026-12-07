@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>观潮｜热点档案与 AI 圆桌</title>
+  <meta name="description" content="看懂热点的来龙去脉，核对观点来源，再进入有依据的 AI 圆桌讨论。">
+  <link rel="stylesheet" href="../common.css">
+  <link rel="stylesheet" href="site.css">
+  <script src="../common.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body class="personas" data-mode="personas">
+  <div class="wrap">
+    <header class="top site-top">
+      <button class="brand" data-site-view="discover" aria-label="观潮，返回热点"><i aria-hidden="true"></i>观潮</button>
+      <nav class="site-nav" aria-label="主导航">
+        <button data-site-view="discover">热点</button>
+        <button data-site-view="library">档案馆</button>
+        <button data-site-view="roundtable">圆桌</button>
+      </nav>
+      <span class="top-note">热点退潮，论证留下</span>
+    </header>
+    <main>
+      <section id="view-discover" class="site-view">
+        <div class="hero home-hero">
+          <span class="eyebrow">AI × 知乎社区讨论</span>
+          <h1>热点退潮，<br><em>论证</em>留下。</h1>
+          <p>从可溯源的档案读懂前情和争点，再听不同观点如何交锋。你也可以随时加入讨论。</p>
+        </div>
+        <section class="panel feature-card" aria-labelledby="feature-title">
+          <div class="feature-meta"><span class="pill">本期演示议题</span><span>档案 v0.2 · 待全文核对</span></div>
+          <h2 id="feature-title">四天工作制，值得扩大试点吗？</h2>
+          <div class="feature-actions"><button class="button secondary" data-site-view="archive">阅读档案</button><button class="button" data-site-view="roundtable">进入圆桌 →</button></div>
+          <div class="brief-list">
+            <p><b>前情</b><span>围绕缩短工作周的探索，讨论逐渐从“多休一天”转向实施条件。</span></p>
+            <p><b>争点</b><span>试点收益能否跨岗位复制？工资和实际工作量怎样保障？</span></p>
+            <p><b>待核实</b><span>不同岗位的长期结果，以及试点选择和配套制度的影响。</span></p>
+          </div>
+          <p class="tiny">演示档案基于有限知乎搜索摘要整理，尚未完成原文及研究数据核查。</p>
+        </section>
+        <section class="panel home-preview" aria-labelledby="preview-title">
+          <div class="section-head"><div><span class="eyebrow">THE ROUNDTABLE</span><h2 id="preview-title">先听一段讨论</h2></div><button class="text-action" data-site-view="roundtable">观看完整圆桌 →</button></div>
+          <div class="preview-turn"><span class="mini-avatar">探</span><div><b>试点探索者</b><p>有保障的试点值得继续验证，但不能把个别结果推广到所有岗位。</p></div></div>
+          <div class="preview-turn"><span class="mini-avatar">岗</span><div><b>岗位现实派</b><p>扩大范围之前，要先分清岗位差异和实施成本。</p></div></div>
+          <button class="preview-ask" data-site-view="roundtable">你怎么看？进入圆桌自由提问 <span>↗</span></button>
+        </section>
+        <section class="hot-section" aria-labelledby="hot-title">
+          <div class="section-head"><div><span class="eyebrow">LIVE PULSE</span><h2 id="hot-title">近期热点</h2></div><span class="tiny" id="hot-updated">知乎热榜 · 读取中</span></div>
+          <div class="panel hot-list" id="hot-items"><p class="tiny">正在读取知乎热榜…</p></div>
+          <p class="tiny">热榜只是发现入口；热榜问题不等于已核实或已入馆的档案。</p>
+        </section>
+      </section>
+
+      <section id="view-library" class="site-view">
+        <div class="page-intro"><span class="eyebrow">THE ARCHIVE</span><h1>热点档案馆</h1><p>把值得回看的讨论整理成有依据、有边界、可以更新的档案。</p></div>
+        <div class="library-toolbar"><label for="archive-search">搜索档案</label><input id="archive-search" type="search" placeholder="搜索议题或争点"><span id="archive-count">1 份演示档案</span></div>
+        <article class="panel library-card" id="library-card">
+          <div class="feature-meta"><span class="pill">工作与生活</span><span>演示档案 · v0.2</span></div>
+          <h2>四天工作制，值得扩大试点吗？</h2>
+          <p>从制度形式、试点收益、岗位差异和劳动保障，梳理这场讨论依赖的前提与依据。</p>
+          <div class="library-tags"><span>制度设计</span><span>岗位差异</span><span>工作量</span></div>
+          <div class="feature-actions"><button class="button" data-site-view="archive">阅读档案 →</button><button class="button secondary" data-site-view="roundtable">观看圆桌</button></div>
+          <p class="tiny">4 条知乎搜索摘要 · 待全文核对 · 不代表社区全貌</p>
+        </article>
+        <p class="panel empty-result" id="library-empty" hidden>没有匹配的档案。当前原型仅开放一份演示档案。</p>
+      </section>
+
+      <section id="view-archive" class="site-view">
+        <div class="breadcrumb"><button data-site-view="library">档案馆</button><span>／档案 001</span></div>
+        <div class="archive-title"><span class="eyebrow">ARCHIVE 001</span><h1>四天工作制，<br>值得扩大试点吗？</h1><p>整理有限知乎搜索摘要中的主要关切，不代表完整社区讨论。</p><div class="archive-meta"><span>演示版本 v0.2</span><span>4 条来源摘要</span><span>待全文核对</span></div></div>
+        <div class="archive-layout"><div class="archive-main">
+          <section class="panel archive-block" aria-labelledby="quick-title"><div class="block-heading"><span>01</span><h2 id="quick-title">30 秒看懂</h2></div><div class="brief-list"><p><b>问题边界</b><span>“四天工作制”可能指缩短总工时，也可能只是把原有工时压缩到四天。</span></p><p><b>主要争点</b><span>试点的积极结果能否推广，以及不同岗位、工资与工作量如何处理。</span></p><p><b>仍待回答</b><span>哪些条件让员工真正受益？不同岗位的长期结果又是什么？</span></p></div><button class="source-link" data-source="forms">核对制度形式来源 →</button></section>
+          <section class="panel archive-block" aria-labelledby="claims-title"><div class="block-heading"><span>02</span><h2 id="claims-title">观点与依据</h2></div>
+            <div class="claim"><span class="claim-tag">试点探索</span><div><h3>有保障的试点值得继续验证</h3><p>来源摘要介绍部分试点的积极结果；原型尚未独立核查研究全文，不能直接推广到所有岗位。</p><button class="source-link" data-source="study">查看来源 →</button></div></div>
+            <div class="claim"><span class="claim-tag">岗位现实</span><div><h3>岗位差异影响可行性</h3><p>社区回答摘要区分了一线与办公室岗位，提醒我们关注产出方式和实施成本。</p><button class="source-link" data-source="job">查看来源 →</button></div></div>
+            <div class="claim"><span class="claim-tag">劳动保障</span><div><h3>多休一天不等于负担必然减轻</h3><p>答主担忧工作任务被压缩、收入下降；这是落地风险判断，不是普遍事实。</p><button class="source-link" data-source="risk">查看来源 →</button></div></div>
+          </section>
+          <section class="panel archive-block" aria-labelledby="tensions-title"><div class="block-heading"><span>03</span><h2 id="tensions-title">交集、分歧与未解问题</h2></div><div class="tension-grid"><div><b>可能的交集</b><p>先说明工时、收入、任务量和适用岗位，再讨论扩大范围。</p></div><div><b>关键分歧</b><p>已有试点信息是否足以支持更大范围、更快速度的推广？</p></div><div><b>仍待核实</b><p>长期效果、试点选择偏差，以及不同岗位的实际任务变化。</p></div></div></section>
+          <section class="panel archive-block" aria-labelledby="sources-title"><div class="block-heading"><span>04</span><h2 id="sources-title">回到来源</h2></div><div class="source-grid"><button data-source="study"><b>试点结果解读</b><span>知乎文章搜索摘要 ↗</span></button><button data-source="job"><b>岗位差异讨论</b><span>知乎回答搜索摘要 ↗</span></button><button data-source="risk"><b>工作量与收入担忧</b><span>知乎回答搜索摘要 ↗</span></button><button data-source="forms"><b>制度形式梳理</b><span>知乎文章搜索摘要 ↗</span></button></div></section>
+        </div><aside class="archive-aside"><div class="panel aside-card"><span class="eyebrow">VERSION HISTORY</span><h2>档案如何生长</h2><div class="version-tabs"><button data-version="2" class="active">v0.2 论证整理</button><button data-version="1">v0.1 资料收集</button></div><p id="version-detail"></p><p class="tiny">版本为原型整理过程示例，尚非正式发布记录。</p></div><div class="panel aside-card"><span class="eyebrow">NEXT STEP</span><h2>有了依据，<br>再听观点交锋。</h2><button class="button" data-site-view="roundtable">进入 AI 圆桌 →</button></div></aside></div>
+      </section>
+
+      <section id="view-roundtable" class="site-view">
+        <div class="hero roundtable-hero"><span class="eyebrow">THE ROUNDTABLE / 观点有面孔</span><h1>一场热点，<br>不止<em>两种</em>看法。</h1><p>从档案中提取不同的论证关注点，让合成 AI 角色坐到同一张圆桌前。你可以听，也可以随时发问。</p></div>
+        <div class="context"><b>本场议题</b><p>四天工作制是否值得扩大试点？角色由有限档案观点合成，不对应真实知乎答主。</p><button class="text-action" data-site-view="archive">查看本题档案 →</button></div>
+        <section class="persona-grid" aria-label="本场角色"><article class="panel persona"><div class="avatar" aria-hidden="true">探</div><h2>试点探索者</h2><p>“值得在有保障的条件下继续扩大验证。”</p><small>关注：试点收益、员工状态和可复制条件</small><button class="source-link" data-source="study">观点来源</button></article><article class="panel persona"><div class="avatar" aria-hidden="true">岗</div><h2>岗位现实派</h2><p>“有些岗位不能照搬办公室经验。”</p><small>关注：岗位差异、产出方式和实施成本</small><button class="source-link" data-source="job">观点来源</button></article><article class="panel persona"><div class="avatar" aria-hidden="true">保</div><h2>劳动保障派</h2><p>“先确认工资和工作量，再谈多休一天。”</p><small>关注：实际工时、收入与员工压力</small><button class="source-link" data-source="risk">观点来源</button></article></section>
+        <section class="panel table-stage"><span class="pill">三人圆桌 · 实时 AI</span><h2 class="section-title">圆桌正在讨论</h2><p class="persona-disclaimer">圆桌依据演示档案摘要生成；插话优先搜索知乎，额度不足时使用当前议题的回答摘要缓存。搜索片段不是完整原文，也未经人工审核。</p><div class="tools"><button class="button small" id="auto">开始 AI 圆桌</button><button class="button secondary small" id="next">下一段</button><button class="button secondary small" id="restart">重新开始</button><button class="button secondary small" id="regenerate">重新生成 AI</button><span class="progress" id="progress"></span></div><p id="sample-status" class="tiny" role="status"></p><div id="transcript" class="transcript" aria-live="polite"></div><div class="interject"><label for="question">围绕这个话题自由提问或追问</label><div class="choices"><button class="choice" data-choice="工资会不会降低？">工资会不会降低？</button><button class="choice" data-choice="效率真的会提高吗？">效率真的会提高吗？</button><button class="choice" data-choice="哪些岗位适合？">哪些岗位适合？</button></div><textarea id="question" maxlength="300" placeholder="例如：企业为什么可能反对四天工作制？"></textarea><div class="form-foot"><span class="tiny" id="quota-status">正在检查 AI 配置…</span><button class="button small" id="ask">向圆桌发问</button></div></div></section>
+        <section class="panel note-area"><label for="note">保存一条思辨记录</label><p>记下改变你想法的论点，或仍然没有答案的问题。记录仅保存在当前浏览器。</p><textarea id="note" placeholder="例如：我原本只想到多休一天，现在会先问收入和工作量会不会变化。"></textarea><button class="button" id="save-note">保存记录</button><span id="note-status" class="tiny" role="status"></span></section>
+      </section>
+    </main>
+    <footer class="foot">观潮交互原型 · 档案依据有限知乎搜索摘要，尚待人工核对原文。AI 圆桌为模拟讨论，不代表真实知乎答主发言。</footer>
+  </div>
+  <div id="source-back" class="drawer-back"><div class="drawer" role="dialog" aria-modal="true" aria-labelledby="source-title"><button class="close" id="source-close">关闭</button><span class="pill">来源溯源</span><h2 id="source-title"></h2><div id="source-body"></div></div></div>
+  <div id="toast" class="toast" role="status"></div>
+</body>
+</html>
