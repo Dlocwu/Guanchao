@@ -25,4 +25,4 @@ node preview.mjs
 
 ## 项目文档
 
-产品规格、任务记录和验收清单见 [spec/](spec/)；专题字段见 [DATA_FIELDS.md](spec/DATA_FIELDS.md)。
+最新产品文档：[产品决策记录](spec/产品决策记录.md)。功能要求、任务、验收和字段说明见 [spec/](spec/)。
