@@ -31,4 +31,4 @@ node preview.mjs
 
 ## 项目文档
 
-最新产品文档：[产品决策记录](spec/产品决策记录.md)。功能要求、任务、验收和字段说明见 [spec/](spec/)。
+完整产品说明见 [PRODUCT.md](PRODUCT.md)。功能要求、任务、验收和字段说明见 [00-spec/](00-spec/)。
