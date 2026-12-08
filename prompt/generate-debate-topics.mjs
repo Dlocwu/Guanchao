@@ -1,5 +1,7 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 
+// 字段映射（对应简历口径）：Opening = openings（开场白），suggestions = 建议提问
+
 const base = new URL('../', import.meta.url);
 const topics = JSON.parse(await readFile(new URL('./dist/data/topics.json', base), 'utf8')).topics;
 const tested = JSON.parse(await readFile(new URL('./content/role-identity-test.json', base), 'utf8')).results;

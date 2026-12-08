@@ -59,7 +59,7 @@
 使用 Node.js 运行项目根目录的服务：
 
 ```bash
-node preview.mjs
+node server/preview.mjs
 ```
 
 打开 [发现页](http://127.0.0.1:4173/discover-v2/)。专题页位于 `/topic-v2/`，会谈室位于 `/personas-v1/`。
@@ -68,4 +68,4 @@ node preview.mjs
 
 ## 项目文档
 
-完整产品说明见 [PRODUCT.md](PRODUCT.md)。功能要求、任务、验收和字段说明见 [Analysis & Debating-agent](.trae/specs/Analysis%20%26%20Debating-agent/)。
+完整产品说明见 [PRODUCT.md](PRODUCT.md)。功能要求见 [SPEC.md](SPEC.md)，任务分解见 [TASKS.md](TASKS.md)，验收标准见 [checklist.md](checklist.md)，字段说明见 [DATA_FIELDS.md](DATA_FIELDS.md)。

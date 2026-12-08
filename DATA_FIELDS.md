@@ -7,10 +7,10 @@
 | `content/topic-packs/<id>.raw.json` | 知乎接口返回的原始搜索材料 |
 | `content/topic-packs/<id>.json` | 整理后的候选材料、筛选结果与来源信息 |
 | `content/background-sources.json` | 专题背景使用的补充来源 |
-| `content/generate-topic-packs.mjs` | 专题材料筛选、字段生成与提示词 |
-| `content/generate-debate-topics.mjs`、`content/generate-debate-pilot.mjs` | 会谈角色、开场与提问内容生成 |
-| `content/test-role-identities.mjs`、`content/role-identity-test*.json` | 角色身份测试脚本与结果 |
-| `content/debate-examples/<id>.json`、`content/create-debate-session.mjs` | 会谈示例与会话组装 |
+| `prompt/generate-topic-packs.mjs` | 专题材料筛选、字段生成与提示词 |
+| `prompt/generate-debate-topics.mjs`、`prompt/generate-debate-pilot.mjs` | 会谈角色、开场与提问内容生成 |
+| `prompt/test-role-identities.mjs`、`content/role-identity-test*.json` | 角色身份测试脚本与结果 |
+| `content/debate-examples/<id>.json`、`prompt/create-debate-session.mjs` | 会谈示例与会话组装 |
 
 `<id>` 为话题 ID，例如 `care`。同一 ID 用于材料包、专题数据及网页入口。
 

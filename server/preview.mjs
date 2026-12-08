@@ -7,26 +7,17 @@ import { promisify } from 'node:util';
 
 if (fs.existsSync('.env.local')) process.loadEnvFile('.env.local');
 
+// ===================== 一、公共工具 =====================
 const run = promisify(execFile);
 const cli = path.join(process.env.LOCALAPPDATA, 'ZhihuCLI', 'current', 'zhihu-cli.exe');
-const roleNames = new Set(['试点探索者', '岗位现实派', '劳动保障派', '制度形式派', '企业经营派']);
-const roleBrief = '试点探索者关注试点收益与可复制条件，岗位现实派关注岗位差异与产出方式，劳动保障派关注工资与工作量，制度形式派关注缩短工时/压缩工时/按比例减薪的制度区别，企业经营派关注交付节奏、人力配置与成本';
-const sourceNames = new Set(['study', 'job', 'risk', 'forms']);
 const hotCacheFile = path.join('dist', 'hot-cache.json');
-const debateCacheFile = path.join('dist', 'personas', 'ai-sample.json');
 const sourceCacheFile = '.zhihu-source-cache.json';
+// 注意：questionUrl 是早期 demo 写死的知乎问题链接，questionAnswers() 检索时使用
 const questionUrl = 'https://www.zhihu.com/question/2016480539100586712';
-let aiRunning = false;
 let hotCache = null;
 let sourceCache = { search: {}, answers: null };
 try { hotCache = JSON.parse(fs.readFileSync(hotCacheFile, 'utf8')); } catch {}
 try { sourceCache = JSON.parse(fs.readFileSync(sourceCacheFile, 'utf8')); } catch {}
-const evidence = [
-  { id: 'study', text: '知乎文章摘要介绍多国四天工作制试点，称员工幸福感、倦怠和工作表现有所改善；没有独立复核论文。' },
-  { id: 'job', text: '知乎答主认为一线岗位与办公室岗位的产出方式不同，岗位差异会影响可行性。' },
-  { id: 'risk', text: '知乎答主担忧四天完成五天任务或薪资下降，这是一种风险判断，并非普遍事实。' },
-  { id: 'forms', text: '知乎文章摘要区分缩短工时、压缩工时及按比例减少薪资等制度形式。' },
-];
 const context = items => items.map(item => `${item.id}：${item.text}`).join('\n');
 function sourceQuote(text, quote) {
   if (typeof quote !== 'string' || quote.length < 12 || quote.length > 240) return null;
@@ -41,6 +32,7 @@ function sourceQuote(text, quote) {
 const fresh = entry => entry && Date.now() - entry.fetchedAt < 24 * 60 * 60 * 1000;
 const saveSources = () => fs.writeFileSync(sourceCacheFile, JSON.stringify(sourceCache));
 
+// ===================== 二、知乎实时检索 =====================
 async function questionAnswers() {
   if (fresh(sourceCache.answers)) return sourceCache.answers.items.slice(0, 5);
   const result = await run(cli, ['question', 'answers', '--question-url', questionUrl, '--limit', '12'], { timeout: 30000, maxBuffer: 2 * 1024 * 1024 });
@@ -88,6 +80,7 @@ async function searchZhihu(question, history) {
   }
 }
 
+// ===================== 三、模型与 IO 工具 =====================
 function json(res, status, value) {
   res.writeHead(status, { 'Content-Type': 'application/json; charset=utf-8', 'Cache-Control': 'no-store' });
   res.end(JSON.stringify(value));
@@ -117,6 +110,20 @@ async function answer(prompt, maxTokens = 1400) {
   if (typeof content !== 'string' || !content.trim()) throw new Error('模型没有返回可用内容');
   return JSON.parse(content);
 }
+
+// ===================== 四、旧版圆桌 demo（/api/personas，保留）=====================
+// 早期「四天工作制」五角色圆桌 demo，新版会谈室 /api/talk 不使用；按需求保留全部功能。
+const roleNames = new Set(['试点探索者', '岗位现实派', '劳动保障派', '制度形式派', '企业经营派']);
+const roleBrief = '试点探索者关注试点收益与可复制条件，岗位现实派关注岗位差异与产出方式，劳动保障派关注工资与工作量，制度形式派关注缩短工时/压缩工时/按比例减薪的制度区别，企业经营派关注交付节奏、人力配置与成本';
+const sourceNames = new Set(['study', 'job', 'risk', 'forms']);
+const debateCacheFile = path.join('dist', 'personas', 'ai-sample.json');
+let aiRunning = false;
+const evidence = [
+  { id: 'study', text: '知乎文章摘要介绍多国四天工作制试点，称员工幸福感、倦怠和工作表现有所改善；没有独立复核论文。' },
+  { id: 'job', text: '知乎答主认为一线岗位与办公室岗位的产出方式不同，岗位差异会影响可行性。' },
+  { id: 'risk', text: '知乎答主担忧四天完成五天任务或薪资下降，这是一种风险判断，并非普遍事实。' },
+  { id: 'forms', text: '知乎文章摘要区分缩短工时、压缩工时及按比例减少薪资等制度形式。' },
+];
 
 async function ai(req, res) {
   try {
@@ -175,6 +182,7 @@ async function ai(req, res) {
   }
 }
 
+// ===================== 五、新会谈室（/api/talk）=====================
 async function talk(req, res) {
   try {
     const input = await readBody(req);
@@ -211,6 +219,7 @@ async function talk(req, res) {
   }
 }
 
+// ===================== 六、知乎热榜与额度 =====================
 async function hot(res) {
   if (hotCache && Date.now() - hotCache.fetchedAt < 10 * 60 * 1000) {
     json(res, 200, { items: hotCache.items });
@@ -238,9 +247,9 @@ async function quota(res) {
   json(res, 200, { available: Boolean(process.env.DEEPSEEK_API_KEY) });
 }
 
+// ===================== 七、路由与服务启动 =====================
 const files = {
   '/': 'index.html',
-  '/debate/': 'debate/index.html',
   '/personas/': 'personas/index.html',
   '/personas/ai-sample.json': 'personas/ai-sample.json',
   '/personas/site.css': 'personas/site.css',
@@ -261,9 +270,6 @@ const files = {
   '/data/debate-care-roles.json': 'data/debate-care-roles.json',
   '/data/debate-topics.json': 'data/debate-topics.json',
   '/personas-v1/ai-sample.json': 'personas-v1/ai-sample.json',
-  '/custom/': 'custom/index.html',
-  '/custom/app.css': 'custom/app.css',
-  '/custom/app.js': 'custom/app.js',
   '/common.css': 'common.css',
   '/common.js': 'common.js',
 };

@@ -68,4 +68,4 @@
 - [ ] 页面支持键盘操作，按钮状态和错误提示清楚。
 - [ ] 模型密钥不进入前端文件，服务端接口能够正常响应。
 
-字段定义见 [DATA_FIELDS.md](DATA_FIELDS.md)，行为要求见 [.spec.md](.spec.md)。
+字段定义见 [DATA_FIELDS.md](DATA_FIELDS.md)，行为要求见 [SPEC.md](SPEC.md)。

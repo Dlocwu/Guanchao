@@ -1,6 +1,14 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 
-const packDir = new URL('./topic-packs/', import.meta.url);
+// 字段映射（对应简历口径，详见 FIELD_CLASSIFICATION.md）：
+//   Topic = topics[].id / homepage_title / page.topic_title / version
+//   Claim = page.view_cards[].title（tag=关注点，one_liner=概括）
+//   Evidence = page.view_cards[].reasons[].text
+//   Source = topics[].sources[] / reasons[].source_ids / background_source_ids
+//   Coverage = coverage_gaps（覆盖缺口）
+//   生产选材 = selected_ids（入选）/ rejected（落选）
+
+const packDir = new URL('../content/topic-packs/', import.meta.url);
 const publicDir = new URL('../dist/data/', import.meta.url);
 const topics = [
   ['retire', '延迟退休，对年轻人公平吗？'],
@@ -16,7 +24,7 @@ const topics = [
 const env = await readFile(new URL('../.env.local', import.meta.url), 'utf8');
 const key = env.match(/^DEEPSEEK_API_KEY=(.+)$/m)?.[1]?.trim();
 if (!key) throw new Error('DEEPSEEK_API_KEY is missing');
-const backgroundSources = JSON.parse(await readFile(new URL('./background-sources.json', import.meta.url), 'utf8'));
+const backgroundSources = JSON.parse(await readFile(new URL('../content/background-sources.json', import.meta.url), 'utf8'));
 
 async function askModel(prompt) {
   const response = await fetch('https://api.deepseek.com/chat/completions', {

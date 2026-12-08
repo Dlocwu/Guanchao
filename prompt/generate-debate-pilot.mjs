@@ -1,5 +1,9 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
+// 字段映射（对应简历口径）：Position = roles[].name，Stance = roles[].stance，
+//   Focus = roles[].focus，Source = roles[].source_ids，Opening = opening，
+//   Faithfulness = review_flags（来源错误/编造标记）
+
 const base = new URL('../', import.meta.url);
 const data = JSON.parse(await readFile(new URL('./dist/data/topics.json', base), 'utf8'));
 const topic = data.topics.find(item => item.id === 'remote');

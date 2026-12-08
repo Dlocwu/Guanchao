@@ -1,5 +1,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 
+// 字段映射（对应简历口径）：Position = name，Stance = stance，Focus = focus，Source = source_ids
+
 const base = new URL('../', import.meta.url);
 const topics = JSON.parse(await readFile(new URL('./dist/data/topics.json', base), 'utf8')).topics;
 const env = await readFile(new URL('./.env.local', base), 'utf8');
