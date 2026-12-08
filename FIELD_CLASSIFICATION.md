@@ -1,12 +1,10 @@
-# 观潮 · 字段分类（对应简历口径）
+# 观潮 · 字段分类
 
-观潮的数据字段按**三层职责**组织，分别对应简历中的三组英文词，便于面试/评审时逐条对照代码。
 
 ## 1. 档案 Schema —— Topic / Claim / Evidence / Source
 
 热点内容归档为「话题 → 观点主张 → 论据 → 来源」四类实体。
 
-| 简历词 | 含义 | 实际字段 |
 | --- | --- | --- |
 | **Topic** | 话题标识与正文 | `topics[].id`、`homepage_title`、`page.topic_title`、`version`；正文 `page.lead` / `page.background` / `page.core_question` / `page.closing` / `page.uncertainties` |
 | **Claim** | 观点主张 | `page.view_cards[].title`（配套 `tag` 关注点、`one_liner` 概括） |
@@ -17,7 +15,6 @@
 
 ## 2. 辩论角色 —— Position / Stance / Focus / Source
 
-| 简历词 | 含义 | 实际字段 |
 | --- | --- | --- |
 | **Position** | 身份 | `roles[].name` |
 | **Stance** | 立场 | `roles[].stance` |
@@ -29,7 +26,6 @@
 
 ## 3. 模型测评 —— Coverage / Faithfulness / Verification / Identity
 
-| 简历词 | 含义 | 实际字段 |
 | --- | --- | --- |
 | **Coverage** | 覆盖缺口 | `coverage_gaps` |
 | **Faithfulness** | 审核标记（来源错误/编造/遗漏） | `review_flags` |
@@ -40,7 +36,6 @@
 
 ## 4. 生产与选材（辅助，不写入简历主线）
 
-| 字段 | 用途 |
 | --- | --- |
 | `status` | 发布状态 |
 | `material_pack` | 材料包标识 |
