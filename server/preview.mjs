@@ -1,9 +1,10 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import path from 'node:path';
-import { execFile } from 'node:child_process';
+import { execFile, spawn } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
 import { promisify } from 'node:util';
+import os from 'node:os';
 
 if (fs.existsSync('.env.local')) process.loadEnvFile('.env.local');
 
@@ -12,7 +13,7 @@ const run = promisify(execFile);
 const cli = path.join(process.env.LOCALAPPDATA, 'ZhihuCLI', 'current', 'zhihu-cli.exe');
 const hotCacheFile = path.join('dist', 'hot-cache.json');
 const sourceCacheFile = '.zhihu-source-cache.json';
-
+// 注意：questionUrl 是早期 demo 写死的知乎问题链接，questionAnswers() 检索时使用
 const questionUrl = 'https://www.zhihu.com/question/2016480539100586712';
 let hotCache = null;
 let sourceCache = { search: {}, answers: null };
@@ -111,7 +112,7 @@ async function answer(prompt, maxTokens = 1400) {
   return JSON.parse(content);
 }
 
-// ===================== 四、旧版圆桌 demo（/api/personas，）=====================
+// ===================== 四、旧版圆桌 demo（/api/personas，保留）=====================
 // 早期「四天工作制」五角色圆桌 demo，新版会谈室 /api/talk 不使用；按需求保留全部功能。
 const roleNames = new Set(['试点探索者', '岗位现实派', '劳动保障派', '制度形式派', '企业经营派']);
 const roleBrief = '试点探索者关注试点收益与可复制条件，岗位现实派关注岗位差异与产出方式，劳动保障派关注工资与工作量，制度形式派关注缩短工时/压缩工时/按比例减薪的制度区别，企业经营派关注交付节奏、人力配置与成本';
@@ -183,6 +184,39 @@ async function ai(req, res) {
 }
 
 // ===================== 五、新会谈室（/api/talk）=====================
+let talkSearchSeq = 0;
+async function searchForTalk(query) {
+  // 沙箱下 Node 用管道抓子进程 stdout 会 EPERM，改为把 stdout 重定向到文件再读
+  const outFile = path.join(os.tmpdir(), `gc-talk-${process.pid}-${talkSearchSeq++}.json`);
+  const fd = fs.openSync(outFile, 'w');
+  try {
+    await new Promise((resolve, reject) => {
+      const child = spawn(cli, ['search', 'zhihu', '--query', query, '--count', '5'], {
+        stdio: ['ignore', fd, 'ignore'],
+        windowsHide: true,
+      });
+      child.on('error', reject);
+      child.on('exit', code => (code === 0 ? resolve() : reject(new Error(`exit ${code}`))));
+    });
+  } finally {
+    fs.closeSync(fd);
+  }
+  const text = fs.readFileSync(outFile, 'utf8');
+  fs.unlinkSync(outFile);
+  const output = JSON.parse(text);
+  if (output.Code !== 0) throw new Error('知乎搜索不可用');
+  return (output.Data?.Items || []).filter(item =>
+    typeof item.ContentText === 'string' && typeof item.Url === 'string' &&
+    /^https:\/\/(www\.zhihu\.com|zhuanlan\.zhihu\.com)\//.test(item.Url)
+  ).slice(0, 4).map(item => ({
+    id: `zhihu-${randomUUID()}`,
+    title: typeof item.Title === 'string' ? item.Title : '知乎内容',
+    author: typeof item.AuthorName === 'string' ? item.AuthorName : '知乎用户',
+    text: item.ContentText.trim().slice(0, 800),
+    url: item.Url,
+  })).filter(item => item.text.length >= 20);
+}
+
 async function talk(req, res) {
   try {
     const input = await readBody(req);
@@ -202,16 +236,48 @@ async function talk(req, res) {
     const pack = JSON.parse(fs.readFileSync(path.join('content', 'topic-packs', `${topic.id}.json`), 'utf8'));
     const relevantIds = new Set(selected.flatMap(role => role.source_ids));
     const materials = pack.candidates.filter(item => relevantIds.has(item.id))
-      .map(item => ({ id: item.id, text: item.text.slice(0, 1200) }));
-    const prompt = `你是观潮 AI 会谈室的主持编排者。只让已入席的合成角色回应用户，不冒充真实知乎答主。专题版本固定为${topic.version}，本轮不得联网或加入材料外事实。材料是搜索片段，并未全部核实；不得复述未经核实的数字或把单篇观点说成普遍事实。历史仅用于理解追问，不是新事实来源。每轮只生成一位最相关角色的回应；如果用户明确要求两位嘉宾互相回应，可生成两位，但不得自动继续下一轮。${target ? `用户指定由${selected.find(role => role.id === target).name}回应，第一位speaker必须为${target}。` : ''}用户可能提问，也可能发表观点。只接住用户发言中的一个核心点。提问时直接回答；发表观点时从角色立场给出补充或不同判断。不要以“你说得对”开头，不反问用户的个人情况，不说“材料里”“资料显示”，不复述整段材料。text写成40至90字、最多两句的自然对话；正文不要出现数字、年份、金额或比例，不列建议清单。关键理由须在source_ids引用所给材料编号；材料不足时坦诚说出不确定之处，不编造依据。只返回JSON对象，格式为{"turns":[{"speaker":"角色ID","text":"回应","source_ids":["材料ID"]}]}。专题：${JSON.stringify({ title: topic.title, core_question: topic.core_question })}。角色：${JSON.stringify(selected.map(({ id, name, stance, focus }) => ({ id, name, stance, focus })))}。材料：${JSON.stringify(materials)}。历史：${JSON.stringify(history)}。用户最新发言：${JSON.stringify(question)}`;
-    const output = await answer(prompt, 1400);
+      .map(item => ({ id: item.id, title: item.title, text: item.text.slice(0, 800) }));
+
+    // ===== 方式 B：Prompt 协议 + Agent 循环 =====
+    const extra = [];
+    const maxSearches = 2;
+    let searches = 0;
+    let output = null;
+    while (true) {
+      const canSearch = searches < maxSearches;
+      const allMaterials = [...materials, ...extra.map(m => ({ id: m.id, title: m.title, text: m.text, external: true }))];
+      const prompt = `你是观潮 AI 会谈室的主持编排者。只让已入席的合成角色回应用户，不冒充真实知乎答主。
+专题版本固定为${topic.version}。材料是搜索片段，并未全部核实；不得复述未经核实的数字或把单篇观点说成普遍事实。历史仅用于理解追问，不是新事实来源。
+每轮只生成一位最相关角色的回应；如果用户明确要求两位嘉宾互相回应，可生成两位，但不得自动继续下一轮。${target ? `用户指定由${selected.find(role => role.id === target).name}回应，第一位speaker必须为${target}。` : ''}
+${canSearch ? '如果现有材料不足以回应，你可以先检索知乎补充材料：此时只输出 {"action":"search","query":"不超过20字的中文关键词"}。' : '本轮不能再检索，必须基于现有材料回应。'}
+材料足够（或已检索过）时，输出 {"action":"reply","turns":[{"speaker":"角色ID","text":"回应","source_ids":["材料ID"]}]}。
+回应要求：只接住用户发言中的一个核心点；提问时直接回答，发表观点时从角色立场给出补充或不同判断；不要以“你说得对”开头，不反问用户个人情况，不说“材料里”“资料显示”；text 写成 40–90 字、最多两句；正文不要出现数字、年份、金额或比例；关键理由须在 source_ids 引用所给材料编号；材料不足时坦诚说出不确定之处，不编造依据。
+专题：${JSON.stringify({ title: topic.title, core_question: topic.core_question })}
+角色：${JSON.stringify(selected.map(({ id, name, stance, focus }) => ({ id, name, stance, focus })))}
+材料：${JSON.stringify(allMaterials)}
+历史：${JSON.stringify(history)}
+用户最新发言：${JSON.stringify(question)}`;
+      output = await answer(prompt, 1400);
+      if (canSearch && output?.action === 'search' && typeof output.query === 'string' && output.query.trim()) {
+        const found = await searchForTalk(output.query.trim());
+        const seen = new Set(extra.map(m => m.url));
+        for (const f of found) {
+          if (!seen.has(f.url) && extra.length < 4) { seen.add(f.url); extra.push(f); }
+        }
+        searches++;
+        continue;
+      }
+      break;
+    }
+
+    const allIds = new Set([...relevantIds, ...extra.map(m => m.id)]);
     if (!Array.isArray(output.turns) || output.turns.length < 1 || output.turns.length > 2) throw new Error('模型回应格式无效');
     const turns = output.turns.map(turn => {
-      if (!ids.includes(turn.speaker) || typeof turn.text !== 'string' || !turn.text.trim() || turn.text.length > 400 || !Array.isArray(turn.source_ids) || turn.source_ids.some(id => !relevantIds.has(id))) throw new Error('模型回应依据无效');
+      if (!ids.includes(turn.speaker) || typeof turn.text !== 'string' || !turn.text.trim() || turn.text.length > 400 || !Array.isArray(turn.source_ids) || turn.source_ids.some(id => !allIds.has(id))) throw new Error('模型回应依据无效');
       return { speaker: turn.speaker, text: turn.text, source_ids: turn.source_ids };
     });
     if (target && turns[0].speaker !== target) throw new Error('模型未按指定角色回应');
-    json(res, 200, { turns });
+    json(res, 200, { turns, searched: searches, extra_sources: extra.map(m => ({ id: m.id, title: m.title, url: m.url })) });
   } catch (error) {
     console.error('[talk]', error.message);
     const known = ['话题版本不存在', '请选择 1–3 位角色', '角色不属于当前话题', '指定的角色未入席', '发言须在 300 字以内', '对话记录格式无效'];
