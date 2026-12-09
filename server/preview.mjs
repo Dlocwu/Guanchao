@@ -12,7 +12,7 @@ const run = promisify(execFile);
 const cli = path.join(process.env.LOCALAPPDATA, 'ZhihuCLI', 'current', 'zhihu-cli.exe');
 const hotCacheFile = path.join('dist', 'hot-cache.json');
 const sourceCacheFile = '.zhihu-source-cache.json';
-// 注意：questionUrl 是早期 demo 写死的知乎问题链接，questionAnswers() 检索时使用
+
 const questionUrl = 'https://www.zhihu.com/question/2016480539100586712';
 let hotCache = null;
 let sourceCache = { search: {}, answers: null };
@@ -111,7 +111,7 @@ async function answer(prompt, maxTokens = 1400) {
   return JSON.parse(content);
 }
 
-// ===================== 四、旧版圆桌 demo（/api/personas，保留）=====================
+// ===================== 四、旧版圆桌 demo（/api/personas，）=====================
 // 早期「四天工作制」五角色圆桌 demo，新版会谈室 /api/talk 不使用；按需求保留全部功能。
 const roleNames = new Set(['试点探索者', '岗位现实派', '劳动保障派', '制度形式派', '企业经营派']);
 const roleBrief = '试点探索者关注试点收益与可复制条件，岗位现实派关注岗位差异与产出方式，劳动保障派关注工资与工作量，制度形式派关注缩短工时/压缩工时/按比例减薪的制度区别，企业经营派关注交付节奏、人力配置与成本';
