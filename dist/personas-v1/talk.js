@@ -1,5 +1,5 @@
 const $ = selector => document.querySelector(selector);
-const state = { topic: null, selected: [], started: false, target: null, transcript: [], busy: false, waiting: false };
+const state = { topic: null, selected: [], started: false, target: null, transcript: [], busy: false, waiting: false, extraSources: [] };
 const tones = ['#ff8e9e', '#58cc02', '#a18cd1', '#f2a65a', '#5b8def'];
 let toastTimer;
 let revealTimer;
@@ -32,7 +32,8 @@ function sourceButton(ids) {
 }
 
 function openSources(ids) {
-  const found = [...new Set(ids)].map(id => state.topic.sources.find(source => source.id === id)).filter(Boolean);
+  const pool = [...state.topic.sources, ...state.extraSources];
+  const found = [...new Set(ids)].map(id => pool.find(source => source.id === id)).filter(Boolean);
   if (!found.length) return;
   $('#source-title').textContent = found.length === 1 ? found[0].title : '观点依据';
   const body = $('#source-body');
@@ -244,6 +245,12 @@ async function ask() {
     });
     const data = await response.json();
     if (!response.ok) throw new Error(data.error || '回应生成失败');
+    if (Array.isArray(data.extra_sources)) {
+      for (const source of data.extra_sources) {
+        if (source?.id && source?.url && !state.extraSources.some(item => item.id === source.id)) state.extraSources.push(source);
+      }
+    }
+    if (data.searched > 0) toast('已自动检索 ' + (data.extra_sources?.length || 0) + ' 条新材料');
     state.target = null;
     $('#question').value = '';
     renderSeats();
