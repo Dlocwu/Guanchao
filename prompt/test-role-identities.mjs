@@ -18,7 +18,30 @@ async function generate({ topic, run }) {
   const pack = JSON.parse(await readFile(new URL(`./content/topic-packs/${topic.id}.json`, base), 'utf8'));
   const sources = pack.candidates.filter(source => pack.selected_ids.includes(source.id))
     .map(({ id, title, text }) => ({ id, title, text: text.slice(0, 1100) }));
-  const prompt = `按观潮产品Spec，为同一版专题生成1至5位合成辩论嘉宾。只做角色建模，不写开场。每位角色的name必须是6个汉字以内、具体自然、一眼能懂的社会身份标签，例如“打工人”“一线员工”“企业老板”，不能是人名、抽象立场、态度描述或“某某视角”；身份要贴合这个话题。名称尽量用日常称呼，不照搬文章里的营销术语或生僻岗位名；不写“买过课的人”“被焦虑营销劝退的人”等暗示真实经历的身份；不能仅因材料提到某项研究，就虚构研究者或专家资历。先找材料中不同的社会位置，例如购买者、课程制作者、授课者、平台人员；只有材料支持时才选，不要生成多个只是购买态度不同的消费者。每人有实质不同的关注问题与材料依据，材料不足不凑满五人，不能把同一立场换职业重复。stance不超过15字，focus是最多两个短词的数组，source_ids只能引用下列材料编号。不要冒充真实答主、把虚构经历说成事实，或用未经核实的数据支撑身份。只输出JSON对象，包含roles数组，每项为name、stance、focus、source_ids。专题：${JSON.stringify({ title: topic.homepage_title, version: topic.version, core_question: topic.page.core_question, view_cards: topic.page.view_cards })}。材料：${JSON.stringify(sources)}`;
+  const prompt = `【角色】
+你是观潮的角色建模员，为同一版专题生成合成辩论嘉宾（只做角色建模，不写开场）。
+
+【硬规则】
+1. 角色数量由材料里的社会位置数量决定：材料里只有 2 类社会位置就生成 2 位，最多 5 位，不为凑数补满。
+2. 先从材料里找出不同的社会位置（谁出钱、谁提供服务、谁受影响、谁做决定），再按这些位置建模；不要套用其他话题的身份。
+3. 每位角色的 name 必须是 6 个汉字以内、具体自然、一眼能懂的社会身份标签（如“打工人”“一线员工”“企业老板”），不能是人名、抽象立场、态度描述或“某某视角”；不写暗示真实经历的身份，不虚构研究者/专家资历。
+4. 每人有实质不同的关注问题与材料依据；若两个角色的关注点或立场高度重叠，只保留一个；名字不同但立场相同的算重复。
+5. 每个角色应大致对应一张观点卡片（或一个社会位置），保证角色与观点不脱节。
+6. stance 不超过 15 字，且要能与别人形成对比。
+7. focus 是最多两个短词的数组，每词 2–4 字（如 ["效率","协作"]）。
+8. source_ids 只能引用给定材料编号，不得编造。
+9. 角色是合成身份，不冒充真实答主、不声称任职于某公司、不把虚构经历说成事实。
+
+【输出】
+只输出一个 JSON 对象，不要 markdown 代码块：
+{"roles":[{"name":"…","stance":"…","focus":["…","…"],"source_ids":["…"]}]}
+
+【示例】
+{"roles":[{"name":"适龄儿童家长","stance":"长线不买学区房","focus":["溢价","入学"],"source_ids":["S1","S3"]},{"name":"房产中介","stance":"刚需照买","focus":["成交","政策"],"source_ids":["S2"]}]}
+
+【数据】
+专题：${JSON.stringify({ title: topic.homepage_title, version: topic.version, core_question: topic.page.core_question, view_cards: topic.page.view_cards })}
+材料：${JSON.stringify(sources)}`;
   const response = await fetch('https://api.deepseek.com/chat/completions', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', Authorization: `Bearer ${key}` },
