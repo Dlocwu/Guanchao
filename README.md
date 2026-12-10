@@ -4,7 +4,7 @@
 
 观潮把同一议题的背景、核心问题和社区论证组织成可回看的专题，帮助读者理解不同观点的来由，并形成有依据的独立判断。
 
-在线体验网页：[https://cdek7sk5a94z.aiworks.site/](https://cdek7sk5a94z.aiworks.site/)
+在线体验网页：[https://09pv87fvs81y.aiworks.site/discover-v2/](https://09pv87fvs81y.aiworks.site/discover-v2/)
 
 ## 产品概述
 
