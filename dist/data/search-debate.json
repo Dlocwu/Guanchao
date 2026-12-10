@@ -1,0 +1,832 @@
+{
+  "topics": [
+    {
+      "id": "search-6a00f19b16",
+      "version": "search-v1",
+      "title": "学区房还值得买吗？",
+      "core_question": "在入学人口下降和政策调整的背景下，为入学资格支付学区溢价是否还划算？",
+      "status": "demo_draft",
+      "identity_review": "未审核",
+      "roles": [
+        {
+          "id": "search-6a00f19b16-1",
+          "name": "适龄儿童家长",
+          "stance": "孩子要上学，时间等不起",
+          "focus": [
+            "入学紧迫",
+            "落户排序"
+          ],
+          "source_ids": [
+            "search-6a00f19b16-S15",
+            "search-6a00f19b16-S7"
+          ],
+          "opening": "孩子马上要报名，等不起政策慢慢变。热门学校还有落户年限和排序，早准备才稳妥，纠结溢价可能耽误入学。"
+        },
+        {
+          "id": "search-6a00f19b16-2",
+          "name": "长期持有购房者",
+          "stance": "人口下降，溢价长期看跌",
+          "focus": [
+            "人口趋势",
+            "政策均衡"
+          ],
+          "source_ids": [
+            "search-6a00f19b16-S1",
+            "search-6a00f19b16-S2"
+          ],
+          "opening": "人口下降是长期趋势，学龄儿童减少会改变供需。加上教师轮岗、多校划片推进，学区溢价长期看跌，不值得追高。"
+        },
+        {
+          "id": "search-6a00f19b16-3",
+          "name": "换房改善家庭",
+          "stance": "学区加自住，才更抗风险",
+          "focus": [
+            "居住属性",
+            "流通性"
+          ],
+          "source_ids": [
+            "search-6a00f19b16-S3",
+            "search-6a00f19b16-S2"
+          ],
+          "opening": "换房不能只看学区，居住属性才是底。户型、配套、物业好的房子，将来政策变了也更容易转手，抗风险更强。"
+        },
+        {
+          "id": "search-6a00f19b16-4",
+          "name": "预算有限家长",
+          "stance": "普通学区溢价正在被摊薄",
+          "focus": [
+            "总价门槛",
+            "分化选择"
+          ],
+          "source_ids": [
+            "search-6a00f19b16-S7",
+            "search-6a00f19b16-S3"
+          ],
+          "opening": "预算有限就别硬追顶级学区。普通学区的溢价正在被摊薄，总价可控、住得舒服的房子，性价比反而更实在。"
+        },
+        {
+          "id": "search-6a00f19b16-5",
+          "name": "焦虑型父母",
+          "stance": "买学区是买情绪保险",
+          "focus": [
+            "确定感",
+            "消费心态"
+          ],
+          "source_ids": [
+            "search-6a00f19b16-S11",
+            "search-6a00f19b16-S15"
+          ],
+          "opening": "买学区房更像是买一份情绪保险，图个确定感。但结果没法验证，溢价能不能收回也不确定，得想清楚再掏钱。"
+        }
+      ],
+      "suggestions": [
+        "入学急，现在该不该出手？",
+        "普通学区溢价真在降吗？",
+        "换房怎么兼顾自住和学区？"
+      ],
+      "sources": [
+        {
+          "id": "search-6a00f19b16-S1",
+          "title": "未来要“高中直升”?天津学区房风向,变了! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113294213894903792",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-6a00f19b16-S2",
+          "title": "学区房时代终结!新政落地后,天价学区房“神话”或一夜归零! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114305747303585762",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-6a00f19b16-S3",
+          "title": "学区房进入4.0时代:这一轮价值重估,比以往都更彻底! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2099098884878485225",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-6a00f19b16-S4",
+          "title": "还在冲青二锦二?成都学区房的规则已经变了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2062558273652494594",
+          "content_type": "Article",
+          "votes": 35
+        },
+        {
+          "id": "search-6a00f19b16-S6",
+          "title": "中考取消、集团登记入学落地,学区房要凉?西城的虹吸效应,没变 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2103524733534856962",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-6a00f19b16-S7",
+          "title": "2026年南京市多区初中入学取消提前一年落户与学籍占用的限制,会对后续择校与学区房有怎样的影响? - 知乎",
+          "url": "https://www.zhihu.com/question/2036185202565834346/answer/2111917118077788510",
+          "content_type": "Answer",
+          "votes": 0
+        },
+        {
+          "id": "search-6a00f19b16-S11",
+          "title": "2026年了,学区房还有必要买吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2021950372881671499/answer/2085709744195555658",
+          "content_type": "Answer",
+          "votes": 110
+        },
+        {
+          "id": "search-6a00f19b16-S15",
+          "title": "上海的学区房还值得买吗? - 知乎",
+          "url": "https://www.zhihu.com/question/458803869/answer/2107118057512621821",
+          "content_type": "Answer",
+          "votes": 107
+        }
+      ]
+    },
+    {
+      "id": "search-f55df589fc",
+      "version": "search-v1",
+      "title": "股票还值得买吗？",
+      "core_question": "在指数回调、估值分位与资金流向信号相互矛盾的情况下，普通投资者应依据什么判断股票是否值得配置？",
+      "status": "demo_draft",
+      "identity_review": "未审核",
+      "roles": [
+        {
+          "id": "search-f55df589fc-1",
+          "name": "定投上班族",
+          "stance": "低估值分批买，不猜底",
+          "focus": [
+            "估值分位",
+            "持有期限"
+          ],
+          "source_ids": [
+            "search-f55df589fc-S1",
+            "search-f55df589fc-S8"
+          ],
+          "opening": "我定投上班族看估值分位和持有期限，部分宽基确实回落到历史偏低区域，但信号出现后短期还可能跌，所以我分批买、不猜底，用时间换空间。"
+        },
+        {
+          "id": "search-f55df589fc-2",
+          "name": "老股民",
+          "stance": "多数指数不便宜，别急着抄",
+          "focus": [
+            "估值中枢",
+            "套牢盘"
+          ],
+          "source_ids": [
+            "search-f55df589fc-S5",
+            "search-f55df589fc-S6"
+          ],
+          "opening": "老股民说句实在话，多数指数估值分位并不低，只是从高位回落，套牢盘也没消化完，跌得深不等于见底，别急着抄。"
+        },
+        {
+          "id": "search-f55df589fc-3",
+          "name": "ETF观察者",
+          "stance": "看资金承接，长期资金在进场",
+          "focus": [
+            "ETF净流入",
+            "资金面"
+          ],
+          "source_ids": [
+            "search-f55df589fc-S2",
+            "search-f55df589fc-S3"
+          ],
+          "opening": "ETF观察者更看资金承接，宽基ETF净流入和长期资金进场是实打实的信号，但资金面改善不等于马上涨，得看能否持续。"
+        },
+        {
+          "id": "search-f55df589fc-4",
+          "name": "债基转投者",
+          "stance": "股债性价比高，值得配置",
+          "focus": [
+            "股债性价比",
+            "风险溢价"
+          ],
+          "source_ids": [
+            "search-f55df589fc-S3",
+            "search-f55df589fc-S4"
+          ],
+          "opening": "债基转投者算的是股债性价比，盈利收益率对国债的溢价处在历史较高区间，股票相对债券有吸引力，值得逐步配置。"
+        }
+      ],
+      "suggestions": [
+        "估值分位到底怎么算？",
+        "ETF净流入能持续吗？",
+        "现在分批买还是再等等？"
+      ],
+      "sources": [
+        {
+          "id": "search-f55df589fc-S1",
+          "title": "现在的A股,值得拿住了! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109745505110586505",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-f55df589fc-S2",
+          "title": "该拿住还是卖出?看完这6组数据再做决定 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2108203717799450325",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-f55df589fc-S3",
+          "title": "风云君论市(下):A股正在经历一次历史性的“再定位” - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110445910459262052",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-f55df589fc-S4",
+          "title": "股市已经到一年一见的合理位置 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2103158537744663728",
+          "content_type": "Article",
+          "votes": 16
+        },
+        {
+          "id": "search-f55df589fc-S5",
+          "title": "为什么有人觉得现在是底部? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113353136157075220",
+          "content_type": "Article",
+          "votes": 14
+        },
+        {
+          "id": "search-f55df589fc-S6",
+          "title": "全崩了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2106783862789510549",
+          "content_type": "Article",
+          "votes": 8
+        },
+        {
+          "id": "search-f55df589fc-S8",
+          "title": "三个数据,都指向市场正在接近底部区域 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2107960816318400480",
+          "content_type": "Article",
+          "votes": 6
+        },
+        {
+          "id": "search-f55df589fc-S15",
+          "title": "孟岩《投资第1课》内容精华全梳理(一) - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2098344706702943080",
+          "content_type": "Article",
+          "votes": 89
+        }
+      ]
+    },
+    {
+      "id": "search-2d37831295",
+      "version": "search-v1",
+      "title": "AI 会取代程序员吗？",
+      "core_question": "AI编程工具在多大程度上替代程序员的编码执行，又对判断、验证与担责提出什么新要求？",
+      "status": "demo_draft",
+      "identity_review": "未审核",
+      "roles": [
+        {
+          "id": "search-2d37831295-1",
+          "name": "一线程序员",
+          "stance": "编码被替代，判断与担责更贵",
+          "focus": [
+            "编码执行",
+            "验证担责"
+          ],
+          "source_ids": [
+            "search-2d37831295-S12",
+            "search-2d37831295-S16"
+          ],
+          "opening": "编码执行确实被拉平了，但写什么、怎么验、谁担责反而更贵。我的时间从写代码转向审查和返工，替代的是纯翻译需求那部分工作。"
+        },
+        {
+          "id": "search-2d37831295-2",
+          "name": "企业技术负责人",
+          "stance": "岗位被重写，考核标准全换",
+          "focus": [
+            "岗位重写",
+            "质量验收"
+          ],
+          "source_ids": [
+            "search-2d37831295-S20",
+            "search-2d37831295-S16"
+          ],
+          "opening": "岗位没消失，是输入产出和考核标准全换了。验收和集成联调的成本还在，端到端周期难有质变，团队得重新定义什么叫干得好。"
+        },
+        {
+          "id": "search-2d37831295-3",
+          "name": "企业老板",
+          "stance": "企业级系统仍需专业团队兜底",
+          "focus": [
+            "商用系统",
+            "责任合规"
+          ],
+          "source_ids": [
+            "search-2d37831295-S16",
+            "search-2d37831295-S6"
+          ],
+          "opening": "局部编码提速我认，但商用和企业级系统要的是稳定、可维护、能担责。责任合规风险目前AI接不住，专业团队还得兜底。"
+        },
+        {
+          "id": "search-2d37831295-4",
+          "name": "独立开发者",
+          "stance": "AI催生增量需求，普通人也能搭",
+          "focus": [
+            "增量需求",
+            "自用工具"
+          ],
+          "source_ids": [
+            "search-2d37831295-S16",
+            "search-2d37831295-S12"
+          ],
+          "opening": "AI催生了过去难满足的增量需求，普通人能低成本搭自用工具，碎片化需求也能自己解决。这块是新蛋糕，不是抢存量。"
+        },
+        {
+          "id": "search-2d37831295-5",
+          "name": "代码审查员",
+          "stance": "采用率高但信任不足，核查有限",
+          "focus": [
+            "信任落差",
+            "全面核查"
+          ],
+          "source_ids": [
+            "search-2d37831295-S5"
+          ],
+          "opening": "采用率高不等于信任高，很多生成代码没被全面核查就提交了。信任落差是眼下最实际的风险点，核查环节不能省。"
+        }
+      ],
+      "suggestions": [
+        "AI写的代码谁来担责？",
+        "企业为啥不敢全用AI？",
+        "普通人真能自己搭工具？"
+      ],
+      "sources": [
+        {
+          "id": "search-2d37831295-S1",
+          "title": "AI编程将如何影响软件行业生态? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2032819097155676089",
+          "content_type": "Article",
+          "votes": 25
+        },
+        {
+          "id": "search-2d37831295-S2",
+          "title": "从代码补全到多Agent协同:2026 AI编程工具四层能力演进 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2079633442266936959",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-2d37831295-S5",
+          "title": "2026年AI编程助手工具发展趋势报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2048342722692505673",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-2d37831295-S6",
+          "title": "AI 编程工具的格局正在被三条裂痕重画 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2049947222662550682",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-2d37831295-S8",
+          "title": "对话阿里云通义灵码技术负责人陈鑫:AI编程的现状与未来 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1907749729959379307",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-2d37831295-S12",
+          "title": "AI 编程普及到底是替代程序员,还是把创造力平权给普通人? - 知乎",
+          "url": "https://www.zhihu.com/question/2091803976455013001/answer/2109334814339883063",
+          "content_type": "Answer",
+          "votes": 0
+        },
+        {
+          "id": "search-2d37831295-S16",
+          "title": "AI 编程普及到底是替代程序员,还是把创造力平权给普通人? - 知乎",
+          "url": "https://www.zhihu.com/question/2091803976455013001/answer/2103782992506263319",
+          "content_type": "Answer",
+          "votes": 13
+        },
+        {
+          "id": "search-2d37831295-S20",
+          "title": "一大批程序员正在被 AI 挤下牌桌?我核对了所有数据,结论比标题复杂 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111176556873781902",
+          "content_type": "Article",
+          "votes": 3
+        }
+      ]
+    },
+    {
+      "id": "search-e9e478d9ff",
+      "version": "search-v1",
+      "title": "考研还有必要吗？",
+      "core_question": "在报名人数下降、就业形势变化的背景下，个人该依据什么判断自己要不要考研？",
+      "status": "demo_draft",
+      "identity_review": "未审核",
+      "roles": [
+        {
+          "id": "search-e9e478d9ff-1",
+          "name": "应届本科生",
+          "stance": "先看目标岗位是否卡学历",
+          "focus": [
+            "学历门槛",
+            "就业选择"
+          ],
+          "source_ids": [
+            "search-e9e478d9ff-S12",
+            "search-e9e478d9ff-S17"
+          ],
+          "opening": "我先看目标岗位卡不卡学历。卡硕士的，读研是入场券；不卡、更看实战的，三年经验可能更值。别把考研当默认选项。"
+        },
+        {
+          "id": "search-e9e478d9ff-2",
+          "name": "二战考生",
+          "stance": "算清时间成本再决定",
+          "focus": [
+            "机会成本",
+            "二战风险"
+          ],
+          "source_ids": [
+            "search-e9e478d9ff-S12",
+            "search-e9e478d9ff-S1"
+          ],
+          "opening": "我会先算时间成本。二战多压一年，没收入还在花钱，若院校层次没明显提升、目标也不卡学历，这笔账往往不划算。"
+        },
+        {
+          "id": "search-e9e478d9ff-3",
+          "name": "专硕在读生",
+          "stance": "学费学制上涨要算回报",
+          "focus": [
+            "读研成本",
+            "专业回报"
+          ],
+          "source_ids": [
+            "search-e9e478d9ff-S10",
+            "search-e9e478d9ff-S12"
+          ],
+          "opening": "专硕学费涨、学制延长，成本端确实变了。我会看专业回报：理工科、金融类门槛跳得明显，部分文科硕士和本科起薪拉不开，就得重算。"
+        },
+        {
+          "id": "search-e9e478d9ff-4",
+          "name": "普通家庭家长",
+          "stance": "考研是低成本的翻身路",
+          "focus": [
+            "家庭负担",
+            "上升通道"
+          ],
+          "source_ids": [
+            "search-e9e478d9ff-S16"
+          ],
+          "opening": "对我们普通家庭来说，考研仍是成本较低、相对公平的路，不用拼人脉资源，能抬高就业门槛和收入上限。但我也知道上岸的是少数，不能盲目砸钱。"
+        },
+        {
+          "id": "search-e9e478d9ff-5",
+          "name": "高校就业指导老师",
+          "stance": "降温是理性挤出，别盲从",
+          "focus": [
+            "报考趋势",
+            "理性选择"
+          ],
+          "source_ids": [
+            "search-e9e478d9ff-S4",
+            "search-e9e478d9ff-S1"
+          ],
+          "opening": "我倾向于把这轮降温看作理性挤出，跟风水分退了，不代表考研没价值。学生该看目标岗位、专业回报和自身底子，别因为别人不考就跟着放弃。"
+        }
+      ],
+      "suggestions": [
+        "目标岗位卡学历吗？",
+        "二战一年值不值？",
+        "专硕学费涨了还读吗？"
+      ],
+      "sources": [
+        {
+          "id": "search-e9e478d9ff-S1",
+          "title": "2025 年考研报名人数为 388 万,比去年减少 50 万,考研人数连续两年大降,反映了什么趋势? - 知乎",
+          "url": "https://www.zhihu.com/question/4736912829/answer/37289224750",
+          "content_type": "Answer",
+          "votes": 60
+        },
+        {
+          "id": "search-e9e478d9ff-S2",
+          "title": "新东方:考研“上岸”难度走低,但扩招节奏开始放缓 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1888913121785124236",
+          "content_type": "Article",
+          "votes": 4
+        },
+        {
+          "id": "search-e9e478d9ff-S4",
+          "title": "2025全国研招调查报告发布 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/13924606708",
+          "content_type": "Article",
+          "votes": 7
+        },
+        {
+          "id": "search-e9e478d9ff-S10",
+          "title": "25考研人数骤降!?学历信仰崩塌?考研难度会下降吗? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/10239873351",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-e9e478d9ff-S12",
+          "title": "如今的就业环境下,考研真的值得吗,读研的意义何在? - 知乎",
+          "url": "https://www.zhihu.com/question/2020094605987717320/answer/2072286984366823319",
+          "content_type": "Answer",
+          "votes": 16
+        },
+        {
+          "id": "search-e9e478d9ff-S16",
+          "title": "如今的就业环境下,考研真的值得吗,读研的意义何在? - 知乎",
+          "url": "https://www.zhihu.com/question/2020094605987717320/answer/2022037892768220075",
+          "content_type": "Answer",
+          "votes": 98
+        },
+        {
+          "id": "search-e9e478d9ff-S17",
+          "title": "考研在普通人的生活里究竟有什么意义? - 知乎",
+          "url": "https://www.zhihu.com/question/649216782/answer/3450670918",
+          "content_type": "Answer",
+          "votes": 12
+        },
+        {
+          "id": "search-e9e478d9ff-S18",
+          "title": "考研 vs 直接就业:3 年后薪资差距大揭秘,不同专业怎么选不后悔? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1982046489535608706",
+          "content_type": "Article",
+          "votes": 0
+        }
+      ]
+    },
+    {
+      "id": "search-4cccdd66db",
+      "version": "search-v1",
+      "title": "考公还是考研？",
+      "core_question": "在考研报名降温、考公竞争加剧的情况下，个人应依据哪些条件判断先走哪条路？",
+      "status": "demo_draft",
+      "identity_review": "未审核",
+      "roles": [
+        {
+          "id": "search-4cccdd66db-1",
+          "name": "应届毕业生",
+          "stance": "先占应届身份考公",
+          "focus": [
+            "应届",
+            "容错"
+          ],
+          "source_ids": [
+            "search-4cccdd66db-S12",
+            "search-4cccdd66db-S11"
+          ],
+          "opening": "我会先占住应届身份考公。应届岗位窗口不可逆，错过就没了；考研以后还能再考，容错更高。先锁定岗位，再谈学历提升。"
+        },
+        {
+          "id": "search-4cccdd66db-2",
+          "name": "本科冷门专业生",
+          "stance": "先考研换赛道",
+          "focus": [
+            "专业",
+            "换道"
+          ],
+          "source_ids": [
+            "search-4cccdd66db-S11",
+            "search-4cccdd66db-S12"
+          ],
+          "opening": "我倾向先考研换赛道。本科专业在市场上认可度有限，直接考公能报的岗位也窄；读研更像换一个起点，把专业和方向重新选一次。"
+        },
+        {
+          "id": "search-4cccdd66db-3",
+          "name": "工科求职学生",
+          "stance": "读研冲研发岗",
+          "focus": [
+            "学历",
+            "起薪"
+          ],
+          "source_ids": [
+            "search-4cccdd66db-S10",
+            "search-4cccdd66db-S1"
+          ],
+          "opening": "工科这边我会读研冲研发岗。研发类岗位对学历卡得比较明显，本科容易落到实施或测试；读研主要是为了够到门槛和起薪空间。"
+        },
+        {
+          "id": "search-4cccdd66db-4",
+          "name": "普通家庭考生",
+          "stance": "算清供养成本再选",
+          "focus": [
+            "成本",
+            "风险"
+          ],
+          "source_ids": [
+            "search-4cccdd66db-S11",
+            "search-4cccdd66db-S6"
+          ],
+          "opening": "我得先算清家里能供养多久。读研是两三年投入加不确定回报，考公考不上也是大概率；哪条路家里兜得住、风险能承受，才谈得上选。"
+        }
+      ],
+      "suggestions": [
+        "应届身份到底多值钱？",
+        "冷门专业该先换赛道吗？",
+        "家里能兜多久怎么算？"
+      ],
+      "sources": [
+        {
+          "id": "search-4cccdd66db-S1",
+          "title": "讨论一下现在年轻人的情况 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2106424095743264594",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-4cccdd66db-S2",
+          "title": "考研人数暴跌131万以后…… - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094358597501183093",
+          "content_type": "Article",
+          "votes": 3
+        },
+        {
+          "id": "search-4cccdd66db-S5",
+          "title": "考研Vs考公,你怎么看? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/5064507000",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-4cccdd66db-S6",
+          "title": "388万!考研人数为什么下降了? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/8448859443",
+          "content_type": "Article",
+          "votes": 3
+        },
+        {
+          "id": "search-4cccdd66db-S8",
+          "title": "考公考编与考研相比,未来到底该如何选择? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1889968825727972493",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-4cccdd66db-S10",
+          "title": "就业、考研、考公,哪一个才是普通人的最优解?考研电子科技大学的投入产出比是多少? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1910993159481168772",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-4cccdd66db-S11",
+          "title": "死磕考公还是考研? - 知乎",
+          "url": "https://www.zhihu.com/question/1940429888717821668/answer/2107601974304695307",
+          "content_type": "Answer",
+          "votes": 2
+        },
+        {
+          "id": "search-4cccdd66db-S12",
+          "title": "考公和考研,我该如何选择? - 知乎",
+          "url": "https://www.zhihu.com/question/2087751872597837497/answer/2109910834591819383",
+          "content_type": "Answer",
+          "votes": 1
+        }
+      ]
+    },
+    {
+      "id": "search-7643599b89",
+      "version": "search-v1",
+      "title": "新能源汽车还会降价吗？",
+      "core_question": "在成本下降与利润承压并存的局面下，新能源车价格还有多少下探空间？",
+      "status": "demo_draft",
+      "identity_review": "未审核",
+      "roles": [
+        {
+          "id": "search-7643599b89-1",
+          "name": "车企老板",
+          "stance": "降价换量，先活下来",
+          "focus": [
+            "份额",
+            "利润"
+          ],
+          "source_ids": [
+            "search-7643599b89-S1",
+            "search-7643599b89-S9"
+          ],
+          "opening": "我的判断是还得降，但先活下来比利润重要。份额丢了就出局，所以宁可压供应商账期、砍配置，也要把量撑住。"
+        },
+        {
+          "id": "search-7643599b89-2",
+          "name": "电池供应商",
+          "stance": "成本降了，但账期更紧",
+          "focus": [
+            "成本",
+            "账期"
+          ],
+          "source_ids": [
+            "search-7643599b89-S2",
+            "search-7643599b89-S4"
+          ],
+          "opening": "成本确实降了，电池原材料往下走，可车企压价和拉长账期一起压过来，我们两头受挤，日子并不轻松。"
+        },
+        {
+          "id": "search-7643599b89-3",
+          "name": "购车消费者",
+          "stance": "降价欢迎，但怕减配",
+          "focus": [
+            "价格",
+            "安全"
+          ],
+          "source_ids": [
+            "search-7643599b89-S11",
+            "search-7643599b89-S13"
+          ],
+          "opening": "降价我当然欢迎，能省一笔是一笔。但我最担心的是看不见的地方被减配，价格低了，安全不能跟着缩水。"
+        },
+        {
+          "id": "search-7643599b89-4",
+          "name": "二手车商",
+          "stance": "新车一降，二手就砸手里",
+          "focus": [
+            "保值",
+            "库存"
+          ],
+          "source_ids": [
+            "search-7643599b89-S3",
+            "search-7643599b89-S11"
+          ],
+          "opening": "新车一降，我手里的库存就跟着贬值，收车价和卖价全乱套，保值率往下掉，砸在手里就是亏。"
+        },
+        {
+          "id": "search-7643599b89-5",
+          "name": "汽车经销商",
+          "stance": "价格倒挂，卖一辆亏一辆",
+          "focus": [
+            "倒挂",
+            "客流"
+          ],
+          "source_ids": [
+            "search-7643599b89-S4",
+            "search-7643599b89-S9"
+          ],
+          "opening": "现在卖一辆亏一辆，价格倒挂压得人喘不过气，客流是来了，可成交越多亏得越多，这生意难做。"
+        }
+      ],
+      "suggestions": [
+        "还会再降多少？",
+        "降价会不会减配？",
+        "现在买车保值吗？"
+      ],
+      "sources": [
+        {
+          "id": "search-7643599b89-S1",
+          "title": "近 70 款车集体降价,新能源平均降 3.8 万,长安汽车总经理称车企仅靠卖车已无法盈利,真是这样吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2029614261630935945/answer/2030048381167513983",
+          "content_type": "Answer",
+          "votes": 20
+        },
+        {
+          "id": "search-7643599b89-S2",
+          "title": "2025年,新能源汽车还会继续降价吗? - 知乎",
+          "url": "https://www.zhihu.com/question/6547849413/answer/54853358056",
+          "content_type": "Answer",
+          "votes": 0
+        },
+        {
+          "id": "search-7643599b89-S3",
+          "title": "新能源车平均降三万,引发的连锁反应在加剧 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/31871795073",
+          "content_type": "Article",
+          "votes": 2
+        },
+        {
+          "id": "search-7643599b89-S4",
+          "title": "新能源汽车降价潮给汽车产业带来了什么? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/32712516436",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-7643599b89-S6",
+          "title": "为何电动汽车电池中的锂、镍金属产能过剩,价格低迷看不到底? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1954316889049273175",
+          "content_type": "Article",
+          "votes": 16
+        },
+        {
+          "id": "search-7643599b89-S9",
+          "title": "超 20 家车企卷入降价促销潮,特斯拉 0 息购,比亚迪下探至 8 万区间,如何看待这一现象? - 知乎",
+          "url": "https://www.zhihu.com/question/1993366922465658486/answer/1993402012671447674",
+          "content_type": "Answer",
+          "votes": 294
+        },
+        {
+          "id": "search-7643599b89-S11",
+          "title": "董明珠说家里进老鼠打掉就好,汽车不是快消品,产业害虫该灭就灭 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109565158121128604",
+          "content_type": "Article",
+          "votes": 61
+        },
+        {
+          "id": "search-7643599b89-S13",
+          "title": "乘联分会崔东树「9 月中国新能源汽车均价跌破 16 万元」,能够说明什么?均价还会继续降吗? - 知乎",
+          "url": "https://www.zhihu.com/question/1963637287859516444/answer/1963984564096595595",
+          "content_type": "Answer",
+          "votes": 13
+        }
+      ]
+    }
+  ]
+}
