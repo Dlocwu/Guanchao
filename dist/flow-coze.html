@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>观潮 · 产品逻辑（Coze 风格）</title>
+<style>
+  :root { --llm:#ff8e9e; --api:#58cc02; --code:#5b8def; --store:#f2a65a; --ink:#1f2328; --muted:#8a8f98; --edge:#b9b9b3; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f4f4f0; color:var(--ink);
+    font-family: system-ui,-apple-system,"PingFang SC","Microsoft YaHei",sans-serif; padding:28px 20px 56px; }
+  .wrap { max-width: 980px; margin: 0 auto; }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  .sub { color: var(--muted); font-size: 13px; margin: 0 0 18px; }
+  .legend { display:flex; gap:16px; flex-wrap:wrap; margin-bottom:18px; font-size:12.5px; color:var(--muted); }
+  .legend i { display:inline-block; width:11px; height:11px; border-radius:3px; margin-right:5px; vertical-align:-1px; }
+  .panel { background:#fff; border:1px solid #e6e6e0; border-radius:14px; padding:16px 16px 6px; margin-bottom:26px; box-shadow:0 2px 10px rgba(0,0,0,.03); }
+  .panel h2 { font-size:15px; margin:0 0 6px; padding-left:2px; }
+  svg { width:100%; height:auto; display:block; }
+  .n-tag { font-size:10px; font-weight:800; letter-spacing:.6px; }
+  .n-name { font-size:14px; font-weight:700; fill:var(--ink); }
+  .e { fill:none; stroke:var(--edge); stroke-width:1.6; }
+  .e-label { font-size:11px; font-weight:700; fill:#8a8f98; }
+  .port { fill:#cfcfc8; }
+  .node.llm rect { stroke:var(--llm); } .node.llm .n-tag { fill:var(--llm); }
+  .node.api rect { stroke:var(--api); } .node.api .n-tag { fill:var(--api); }
+  .node.code rect { stroke:var(--code); } .node.code .n-tag { fill:var(--code); }
+  .node.store rect { stroke:var(--store); } .node.store .n-tag { fill:var(--store); }
+  .node.decision rect { stroke-dasharray:5 4; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>观潮 · 产品逻辑（Coze 风格）</h1>
+  <p class="sub">画布式节点图：矩形是步骤，虚线矩形是判断，曲线是连线，小圆点是端口。</p>
+  <div class="legend">
+    <span><i style="background:#ff8e9e"></i>大模型</span>
+    <span><i style="background:#58cc02"></i>知乎接口</span>
+    <span><i style="background:#5b8def"></i>代码</span>
+    <span><i style="background:#f2a65a"></i>存储</span>
+  </div>
+
+  <!-- ========== 内容生产 ========== -->
+  <div class="panel">
+    <h2>内容生产（离线）</h2>
+    <svg viewBox="0 0 900 1060" role="img" aria-label="内容生产流程图">
+      <defs>
+        <pattern id="grid1" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="1" cy="1" r="1" fill="#e8e8e2"/>
+        </pattern>
+        <marker id="arr1" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#b9b9b3"/>
+        </marker>
+      </defs>
+      <rect width="900" height="1060" fill="url(#grid1)"/>
+
+      <!-- 连线 -->
+      <path class="e" d="M210 90 L210 140" marker-end="url(#arr1)"/>
+      <path class="e" d="M210 200 L210 250" marker-end="url(#arr1)"/>
+      <path class="e" d="M210 310 L210 360" marker-end="url(#arr1)"/>
+      <path class="e" d="M210 420 L210 470" marker-end="url(#arr1)"/>
+      <path class="e" d="M210 530 L210 610" marker-end="url(#arr1)"/>
+      <text class="e-label" x="216" y="578">够了</text>
+      <path class="e" d="M320 500 C 400 500, 480 498, 580 498" marker-end="url(#arr1)"/>
+      <text class="e-label" x="430" y="490">不够</text>
+      <path class="e" d="M680 470 C 680 330, 560 280, 320 280" marker-end="url(#arr1)"/>
+      <text class="e-label" x="500" y="300">补搜后回到搜索</text>
+
+      <!-- 端口 -->
+      <circle class="port" cx="210" cy="90" r="3.5"/><circle class="port" cx="210" cy="140" r="3.5"/>
+      <circle class="port" cx="210" cy="200" r="3.5"/><circle class="port" cx="210" cy="250" r="3.5"/>
+      <circle class="port" cx="210" cy="310" r="3.5"/><circle class="port" cx="210" cy="360" r="3.5"/>
+      <circle class="port" cx="210" cy="420" r="3.5"/><circle class="port" cx="210" cy="470" r="3.5"/>
+      <circle class="port" cx="320" cy="500" r="3.5"/><circle class="port" cx="580" cy="498" r="3.5"/>
+      <circle class="port" cx="210" cy="530" r="3.5"/><circle class="port" cx="210" cy="610" r="3.5"/>
+      <circle class="port" cx="320" cy="280" r="3.5"/><circle class="port" cx="680" cy="470" r="3.5"/>
+
+      <!-- 节点 -->
+      <g class="node code"><rect x="100" y="30" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="52" text-anchor="middle">CODE</text><text class="n-name" x="210" y="73" text-anchor="middle">选题</text></g>
+      <g class="node llm"><rect x="100" y="140" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="162" text-anchor="middle">LLM</text><text class="n-name" x="210" y="183" text-anchor="middle">① 规划</text></g>
+      <g class="node api"><rect x="100" y="250" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="272" text-anchor="middle">API</text><text class="n-name" x="210" y="293" text-anchor="middle">② 知乎搜索</text></g>
+      <g class="node llm"><rect x="100" y="360" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="382" text-anchor="middle">LLM</text><text class="n-name" x="210" y="403" text-anchor="middle">③ 材料筛选</text></g>
+      <g class="node code decision"><rect x="100" y="470" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="492" text-anchor="middle">CODE</text><text class="n-name" x="210" y="513" text-anchor="middle">④ 缺口判断</text></g>
+      <g class="node llm"><rect x="580" y="470" width="200" height="56" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="680" y="491" text-anchor="middle">LLM</text><text class="n-name" x="680" y="512" text-anchor="middle">补搜</text></g>
+      <g class="node llm"><rect x="100" y="610" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="632" text-anchor="middle">LLM</text><text class="n-name" x="210" y="653" text-anchor="middle">⑤ 专题编辑</text></g>
+      <g class="node llm"><rect x="100" y="720" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="742" text-anchor="middle">LLM</text><text class="n-name" x="210" y="763" text-anchor="middle">⑥ 角色建模</text></g>
+      <g class="node llm"><rect x="100" y="830" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="852" text-anchor="middle">LLM</text><text class="n-name" x="210" y="873" text-anchor="middle">⑦ 开场文案</text></g>
+      <g class="node store"><rect x="100" y="940" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="962" text-anchor="middle">STORE</text><text class="n-name" x="210" y="983" text-anchor="middle">⑧ 落库</text></g>
+    </svg>
+  </div>
+
+  <!-- ========== 运行时会谈 ========== -->
+  <div class="panel">
+    <h2>运行时 · 会谈室（在线）</h2>
+    <svg viewBox="0 0 900 600" role="img" aria-label="会谈室流程图">
+      <defs>
+        <pattern id="grid2" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="1" cy="1" r="1" fill="#e8e8e2"/>
+        </pattern>
+        <marker id="arr2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="#b9b9b3"/>
+        </marker>
+      </defs>
+      <rect width="900" height="600" fill="url(#grid2)"/>
+
+      <!-- 连线 -->
+      <path class="e" d="M210 90 L210 140" marker-end="url(#arr2)"/>
+      <path class="e" d="M210 200 L210 250" marker-end="url(#arr2)"/>
+      <path class="e" d="M210 310 L210 390" marker-end="url(#arr2)"/>
+      <text class="e-label" x="216" y="355">够</text>
+      <path class="e" d="M320 280 C 400 280, 480 278, 580 278" marker-end="url(#arr2)"/>
+      <text class="e-label" x="440" y="270">不够</text>
+      <path class="e" d="M680 250 C 680 120, 560 170, 320 170" marker-end="url(#arr2)"/>
+      <text class="e-label" x="500" y="190">检索后回到编排</text>
+      <path class="e" d="M210 450 L210 500" marker-end="url(#arr2)"/>
+
+      <!-- 端口 -->
+      <circle class="port" cx="210" cy="90" r="3.5"/><circle class="port" cx="210" cy="140" r="3.5"/>
+      <circle class="port" cx="210" cy="200" r="3.5"/><circle class="port" cx="210" cy="250" r="3.5"/>
+      <circle class="port" cx="320" cy="280" r="3.5"/><circle class="port" cx="580" cy="278" r="3.5"/>
+      <circle class="port" cx="210" cy="310" r="3.5"/><circle class="port" cx="210" cy="390" r="3.5"/>
+      <circle class="port" cx="680" cy="250" r="3.5"/><circle class="port" cx="320" cy="170" r="3.5"/>
+      <circle class="port" cx="210" cy="450" r="3.5"/><circle class="port" cx="210" cy="500" r="3.5"/>
+
+      <!-- 节点 -->
+      <g class="node code"><rect x="100" y="30" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="52" text-anchor="middle">CODE</text><text class="n-name" x="210" y="73" text-anchor="middle">用户发言</text></g>
+      <g class="node llm"><rect x="100" y="140" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="162" text-anchor="middle">LLM</text><text class="n-name" x="210" y="183" text-anchor="middle">主持编排</text></g>
+      <g class="node code decision"><rect x="100" y="250" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="272" text-anchor="middle">CODE</text><text class="n-name" x="210" y="293" text-anchor="middle">材料够不够？</text></g>
+      <g class="node api"><rect x="580" y="250" width="200" height="56" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="680" y="271" text-anchor="middle">API</text><text class="n-name" x="680" y="292" text-anchor="middle">检索知乎</text></g>
+      <g class="node llm"><rect x="100" y="390" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="412" text-anchor="middle">LLM</text><text class="n-name" x="210" y="433" text-anchor="middle">角色回应</text></g>
+      <g class="node code"><rect x="100" y="500" width="220" height="60" rx="10" fill="#fff" stroke-width="1.5"/>
+        <text class="n-tag" x="210" y="522" text-anchor="middle">CODE</text><text class="n-name" x="210" y="543" text-anchor="middle">返回前端</text></g>
+    </svg>
+  </div>
+
+  <p class="sub" style="margin:0">矩形=步骤，虚线矩形=判断，曲线=连线，小圆点=端口；绿色=知乎接口，粉色=大模型，蓝色=代码，橙色=存储。</p>
+</div>
+</body>
+</html>
