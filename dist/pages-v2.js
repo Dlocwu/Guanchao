@@ -84,8 +84,29 @@
       }
       const id = matchTopic(value);
       if (!id) {
-        feedback.textContent = '还没有这个话题的演示专题。';
-        toast('暂无匹配档案');
+        // 任意关键词 → 实时生成专题
+        const btn = $('#search-go');
+        const originalText = btn ? btn.textContent : '';
+        if (btn) { btn.disabled = true; btn.textContent = '正在检索…'; }
+        feedback.textContent = '正在检索并整理专题，可能需要 1–2 分钟…';
+        fetch('/api/search', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ query: value }),
+        })
+          .then(async response => {
+            const data = await response.json().catch(() => ({}));
+            if (!response.ok) throw new Error(data.error || '生成失败');
+            feedback.textContent = '已生成专题，正在打开…';
+            location.href = data.url;
+          })
+          .catch(error => {
+            feedback.textContent = error.message;
+            toast(error.message);
+          })
+          .finally(() => {
+            if (btn) { btn.disabled = false; btn.textContent = originalText; }
+          });
         return;
       }
       openTopic(id, ready[id].title);
@@ -130,12 +151,14 @@
       $('#topic-debate-link').href = '../personas-v1/?id=' + id;
       $('#nav-debate-link').href = '../personas-v1/?id=' + id;
       const page = topic.page;
-      const [main, question] = page.topic_title.split(/，(.+)/);
-      $('.topic .hero .t-main').textContent = main + '，';
+      const parts = page.topic_title.split(/，(.+)/);
+      const main = parts[0];
+      const question = parts[1] || '';
+      $('.topic .hero .t-main').textContent = question ? main + '，' : main;
       const emphasis = document.createElement('span');
       emphasis.className = 'underlined';
-      emphasis.textContent = question.replace(/吗？$/, '');
-      $('.topic .hero h1 em').replaceChildren(emphasis, document.createTextNode(question.endsWith('吗？') ? '吗？' : ''));
+      emphasis.textContent = question ? question.replace(/吗？$/, '') : '';
+      $('.topic .hero h1 em').replaceChildren(emphasis, document.createTextNode(question && question.endsWith('吗？') ? '吗？' : ''));
       $('.topic .hero > p').textContent = page.lead;
       $('.what-card .body').textContent = page.background;
       $('.core-q span').textContent = page.core_question;
