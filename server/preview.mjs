@@ -5,6 +5,7 @@ import { execFile, spawn } from 'node:child_process';
 import { createHash, randomUUID } from 'node:crypto';
 import { promisify } from 'node:util';
 import os from 'node:os';
+import { buildTopicFromQuery } from './agent-search.mjs';
 
 if (fs.existsSync('.env.local')) process.loadEnvFile('.env.local');
 
@@ -217,10 +218,17 @@ async function searchForTalk(query) {
   })).filter(item => item.text.length >= 20);
 }
 
+function loadDebateTopics() {
+  const data = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'debate-topics.json'), 'utf8'));
+  let extra = { topics: [] };
+  try { extra = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'search-debate.json'), 'utf8')); } catch {}
+  return { ...data, topics: [...data.topics, ...(extra.topics || [])] };
+}
+
 async function talk(req, res) {
   try {
     const input = await readBody(req);
-    const data = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'debate-topics.json'), 'utf8'));
+    const data = loadDebateTopics();
     const topic = data.topics.find(item => item.id === input.topic_id && item.version === input.version);
     if (!topic) throw new Error('话题版本不存在');
     const ids = input.selected_role_ids;
@@ -346,6 +354,25 @@ http.createServer((req, res) => {
     talk(req, res);
     return;
   }
+  if (req.url === '/api/search' && req.method === 'POST') {
+    if (req.headers.origin !== 'http://127.0.0.1:4173') { json(res, 403, { error: '来源不允许' }); return; }
+    (async () => {
+      try {
+        const input = await readBody(req);
+        const query = typeof input.query === 'string' ? input.query.trim() : '';
+        if (!query || query.length > 40) { json(res, 400, { error: '请输入 1–40 字的关键词' }); return; }
+        const key = process.env.DEEPSEEK_API_KEY;
+        if (!key) { json(res, 503, { error: '未配置 DeepSeek 密钥' }); return; }
+        const entry = await buildTopicFromQuery(query, key);
+        json(res, 200, { id: entry.id, title: entry.page?.topic_title || query, url: `/topic-v2/?id=${entry.id}` });
+      } catch (error) {
+        console.error('[search]', error.message);
+        const known = error.message === '没有搜到足够相关的材料，换个关键词试试';
+        json(res, known ? 422 : 503, { error: known ? error.message : '搜索生成失败，请稍后重试' });
+      }
+    })();
+    return;
+  }
   if (req.url === '/api/personas/quota' && req.method === 'GET') {
     quota(res);
     return;
@@ -365,6 +392,20 @@ http.createServer((req, res) => {
     }
     aiRunning = true;
     ai(req, res).finally(() => { aiRunning = false; });
+    return;
+  }
+  if (new URL(req.url, 'http://localhost').pathname === '/data/topics.json') {
+    const base = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'topics.json'), 'utf8'));
+    let extra = { topics: [] };
+    try { extra = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'search-topics.json'), 'utf8')); } catch {}
+    json(res, 200, { ...base, topics: [...base.topics, ...(extra.topics || [])] });
+    return;
+  }
+  if (new URL(req.url, 'http://localhost').pathname === '/data/debate-topics.json') {
+    const base = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'debate-topics.json'), 'utf8'));
+    let extra = { topics: [] };
+    try { extra = JSON.parse(fs.readFileSync(path.join('dist', 'data', 'search-debate.json'), 'utf8')); } catch {}
+    json(res, 200, { ...base, topics: [...base.topics, ...(extra.topics || [])] });
     return;
   }
   const file = files[new URL(req.url, 'http://localhost').pathname];
