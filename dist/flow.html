@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>观潮 · 产品逻辑图</title>
+<style>
+  :root {
+    --llm: #ff8e9e; --api: #58cc02; --code: #5b8def; --store: #f2a65a;
+    --ink: #1f2328; --muted: #6b7280; --line: #d6d6d0; --bg: #f6f6f2;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+    padding: 32px 20px 64px;
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; }
+  h1 { font-size: 26px; margin: 0 0 6px; letter-spacing: .5px; }
+  .sub { color: var(--muted); font-size: 14px; margin: 0 0 22px; }
+  .legend { display: flex; gap: 18px; flex-wrap: wrap; margin-bottom: 26px; font-size: 13px; color: var(--muted); }
+  .legend i { display: inline-block; width: 12px; height: 12px; border-radius: 4px; margin-right: 6px; vertical-align: -1px; }
+  .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
+  .col { display: flex; flex-direction: column; align-items: center; }
+  .col-title {
+    font-size: 15px; font-weight: 700; padding: 6px 16px; border-radius: 999px;
+    background: #fff; border: 1px solid var(--line); margin-bottom: 18px;
+  }
+  .node {
+    width: 100%; max-width: 340px; background: #fff; border: 1.5px solid var(--line);
+    border-radius: 12px; padding: 12px 16px; box-shadow: 0 1px 2px rgba(0,0,0,.04);
+  }
+  .node .tag { font-size: 11px; font-weight: 700; letter-spacing: .5px; margin-bottom: 3px; }
+  .node .name { font-size: 15px; font-weight: 700; }
+  .node .desc { font-size: 12.5px; color: var(--muted); margin-top: 3px; line-height: 1.5; }
+  .node.llm { border-color: var(--llm); } .node.llm .tag { color: var(--llm); }
+  .node.api { border-color: var(--api); } .node.api .tag { color: var(--api); }
+  .node.code { border-color: var(--code); } .node.code .tag { color: var(--code); }
+  .node.store { border-color: var(--store); } .node.store .tag { color: var(--store); }
+  .node.decision { border-style: dashed; }
+  .arrow { width: 2px; height: 26px; background: var(--line); position: relative; }
+  .arrow::after {
+    content: ""; position: absolute; left: 50%; bottom: -1px; transform: translateX(-50%);
+    border-left: 5px solid transparent; border-right: 5px solid transparent; border-top: 7px solid var(--line);
+  }
+  .loop {
+    width: 100%; max-width: 340px; margin-top: 2px; border: 1px dashed var(--llm);
+    border-radius: 10px; padding: 8px 14px; font-size: 12px; color: #b4435a;
+    background: #fff6f7; text-align: center;
+  }
+  .foot { margin-top: 40px; border-top: 1px solid var(--line); padding-top: 22px; }
+  .foot h2 { font-size: 16px; margin: 0 0 12px; }
+  .stores { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+  .store-card {
+    background: #fff; border: 1.5px solid var(--store); border-radius: 10px; padding: 10px 12px;
+    font-size: 12.5px; line-height: 1.5;
+  }
+  .store-card b { display: block; font-size: 13px; margin-bottom: 2px; }
+  .note { margin-top: 22px; font-size: 13px; color: var(--muted); line-height: 1.7; }
+  .note b { color: var(--ink); }
+  @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } .stores { grid-template-columns: 1fr 1fr; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>观潮 · 产品逻辑图</h1>
+  <p class="sub">两条链路：<b>内容生产</b>（离线，把知乎材料变成专题 + 角色 + 开场）和 <b>运行时会谈</b>（在线对话，材料不够会自己检索）。</p>
+
+  <div class="legend">
+    <span><i style="background:#ff8e9e"></i>大模型（DeepSeek）</span>
+    <span><i style="background:#58cc02"></i>知乎接口</span>
+    <span><i style="background:#5b8def"></i>代码</span>
+    <span><i style="background:#f2a65a"></i>存储 / 数据</span>
+  </div>
+
+  <div class="grid">
+    <!-- 左：内容生产 -->
+    <div class="col">
+      <div class="col-title">内容生产（离线）</div>
+
+      <div class="node code"><div class="tag">CODE</div><div class="name">选题</div><div class="desc">8 个演示话题，或发现栏任意关键词</div></div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">① 规划</div><div class="desc">生成 4 个互补搜索词：事实/观点/反例/数据</div></div>
+      <div class="arrow"></div>
+
+      <div class="node api"><div class="tag">API</div><div class="name">② 知乎搜索</div><div class="desc">每条搜索词取 top 10，按 URL 去重</div></div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">③ 材料筛选</div><div class="desc">选 ≤8 条、覆盖不同论证方向，记录 rejected + coverage_gaps</div></div>
+      <div class="arrow"></div>
+
+      <div class="node code decision"><div class="tag">CODE</div><div class="name">④ 缺口判断</div><div class="desc">缺口 ≤1 → 停止；否则生成补搜词，回到 ②（最多 2–3 轮）</div></div>
+      <div class="loop">↺ 补搜：LLM 生成 2 个补缺口的关键词 → 回到 ② 知乎搜索</div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">⑤ 专题编辑</div><div class="desc">生成专题页：背景 / 核心问题 / 2–4 张观点卡片 / 收尾 / 待核对</div></div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">⑥ 角色建模</div><div class="desc">按材料里的社会位置生成 1–5 位辩论角色（name / stance / focus / source_ids）</div></div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">⑦ 开场文案</div><div class="desc">每位角色一段 40–90 字开场 + 3 条建议提问</div></div>
+      <div class="arrow"></div>
+
+      <div class="node store"><div class="tag">STORE</div><div class="name">⑧ 落库</div><div class="desc">写入 topic-packs / topics.json / debate-topics.json</div></div>
+    </div>
+
+    <!-- 右：运行时会谈 -->
+    <div class="col">
+      <div class="col-title">运行时 · 会谈室（在线）</div>
+
+      <div class="node code"><div class="tag">CODE</div><div class="name">用户发言</div><div class="desc">1–3 位角色入席，可选指定谁回应</div></div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">主持编排</div><div class="desc">读专题 + 角色 + 材料 + 历史，判断「材料够不够」</div></div>
+      <div class="arrow"></div>
+
+      <div class="node code decision"><div class="tag">CODE</div><div class="name">材料够不够？</div><div class="desc">模型输出 action=search 或 action=reply</div></div>
+      <div class="loop">↺ 不够：输出 {"action":"search","query":"…"} → 检索知乎 → 新材料回填 → 再编排（最多 2 次）</div>
+      <div class="arrow"></div>
+
+      <div class="node llm"><div class="tag">LLM</div><div class="name">角色回应</div><div class="desc">40–90 字自然对话，source_ids 引用材料编号</div></div>
+      <div class="arrow"></div>
+
+      <div class="node code"><div class="tag">CODE</div><div class="name">返回前端</div><div class="desc">turns + extra_sources，前端展示「查看更多」来源</div></div>
+
+      <div style="height: 28px"></div>
+      <div class="node store" style="max-width:340px"><div class="tag">STORE</div><div class="name">运行时数据</div><div class="desc">话题页：dist/data/topics.json；会谈角色：debate-topics.json；搜索专题：search-*.json</div></div>
+    </div>
+  </div>
+
+  <div class="foot">
+    <h2>存储层</h2>
+    <div class="stores">
+      <div class="store-card"><b>知乎 API</b>search / hot（CLI 调用）</div>
+      <div class="store-card"><b>content/topic-packs/</b>材料包：候选 / 选中 / 缺口</div>
+      <div class="store-card"><b>dist/data/topics.json</b>专题页数据（话题 → page + sources）</div>
+      <div class="store-card"><b>dist/data/debate-topics.json</b>会谈角色 + 开场 + 建议提问</div>
+      <div class="store-card"><b>dist/data/search-topics.json</b>任意关键词实时生成的专题</div>
+      <div class="store-card"><b>dist/data/search-debate.json</b>搜索专题的会谈角色</div>
+      <div class="store-card"><b>server/agent-search.mjs</b>关键词 → 专题的整条流水线</div>
+      <div class="store-card"><b>server/preview.mjs</b>本地服务 + 会谈 API + 搜索 API</div>
+    </div>
+    <p class="note">
+      <b>一句话：</b>内容生产是「<b>规划 → 搜 → 筛 → 补搜</b>」的循环，把材料整理成专题；会谈室是「<b>够就答、不够就自己搜</b>」的运行时循环。
+      两条链路共用同一份材料包和同一个知乎搜索接口。
+    </p>
+  </div>
+</div>
+</body>
+</html>
