@@ -103,7 +103,49 @@ for (const [id, homepageTitle] of topics) {
   let page = null;
   const reviewFlags = ['知乎搜索返回的是片段，原文和客观背景尚待核对', '评论缺少独立直达链接，暂不作为关键表述的唯一依据'];
   if (selected.length) {
-    page = await askModel(`你是观潮的专题编辑。只根据下列选中材料生成可放入网页的专题草稿；知乎材料是搜索片段，不能推断片段之外的内容。评论没有独立直达链接，因此本次只使用回答或文章片段作为正文依据。若提供正式背景来源，政策事实以其为准，不能把改革前规定写成现行规定。话题标题必须原样使用“${homepageTitle}”。只输出JSON对象，字段：topic_title（原样标题）；lead（不超过30个可见字符的陈述句，补充背景，不重复标题或核心问题）；background（WHAT背景，一段自然叙述，交代话题是什么、讨论如何出现及理解所需的情况，不列举观点分类，不把评论当已核实事实）；background_source_ids；core_question（比话题标题更聚焦的一个问题）；view_cards（按真实争点分2至4组，材料不足时可以更少，绝不凑观点。每组有tag不超过4字、title不超过13字、one_liner不超过30字、reasons为1至2条不同理由，每条含text和source_ids）；closing（1至2句，不裁决）；uncertainties（待核对信息数组）。观点标题须概括组内共同论点：讨论原因时写原因，讨论判断时写判断，只有讨论对策才写做法。正文语言平实流畅，背景、导语、核心问题和卡片概括互不重复。赞数不证明事实或共识。涉及法律、医疗、心理效果、行业数字的未经核实说法只能作为评论观点，不能写成确定事实。作者、链接、审核提示不写进读者文字；来源编号只留在source_ids字段。正式背景来源：${JSON.stringify(official)}。选中知乎材料：${JSON.stringify(selectedAnswers)}`);
+    page = await askModel(`【角色】
+你是观潮的专题编辑，负责把选中的知乎材料整理成可放入网页的专题草稿。
+
+【输入】
+- 选中知乎材料：每条含 id/title/text，是搜索片段，不一定完整，也可能跑题。
+- 正式背景来源（可能为空）：政策事实以它为准。
+
+【硬规则】
+1. 只根据给定材料生成，不能推断片段之外的内容。
+2. 评论没有独立直达链接，本次只使用回答或文章片段作为正文依据。
+3. 若提供正式背景来源，政策事实以其为准；不能把改革前规定写成现行规定。
+4. 话题标题必须原样使用“${homepageTitle}”。
+5. 观点按真实争点组织，不强行配正反方；材料不足就少写，绝不凑观点。
+6. 赞数不证明事实或共识；涉及法律、医疗、心理效果、行业数字的未经核实说法只能作为评论观点，不能写成确定事实。
+7. source_ids 只能从给定材料的编号中选择，不得编造；引用原文与归纳要区分，归纳不冒充原话。
+8. 作者、链接、审核提示不写进读者文字；来源编号只留在 source_ids 字段。
+
+【输出】
+只输出一个 JSON 对象，不要 markdown 代码块。字段：
+- topic_title：原样标题
+- lead：不超过 30 个可见字符的陈述句，补充背景，不重复标题或核心问题
+- background：WHAT 背景，一段自然叙述，交代话题是什么、讨论如何出现、理解所需的情况；不列举观点分类，不把评论当已核实事实
+- background_source_ids：背景引用的材料编号数组
+- core_question：比话题标题更聚焦的一个问题
+- view_cards：2 至 4 组，按真实争点分组；材料不足可以更少。每组：
+  - tag：不超过 4 字，概括关注点
+  - title：不超过 13 字，概括组内共同论点
+  - one_liner：不超过 30 字，一句概括（不要重复 title）
+  - reasons：1 至 2 条，每条 {"text":"…","source_ids":["…"]}
+- closing：1 至 2 句，概括主要分歧与共识，不裁决对错
+- uncertainties：待核对信息数组，没有就写 []
+
+【示例】
+{"topic_title":"${homepageTitle}","lead":"……","background":"……","background_source_ids":["S1"],"core_question":"……？","view_cards":[{"tag":"供给","title":"……","one_liner":"……","reasons":[{"text":"……","source_ids":["S2"]}]}],"closing":"主要分歧在……，共识是……。","uncertainties":["……"]}
+
+【写作风格】
+- 观点标题须概括组内共同论点：讨论原因时写原因，讨论判断时写判断，只有讨论对策才写做法。
+- 正文语言平实流畅；背景、导语、核心问题、卡片概括互不重复。
+- 用概括性语言组织，不整段复制材料原文。
+
+【数据】
+正式背景来源：${JSON.stringify(official)}
+选中知乎材料：${JSON.stringify(selectedAnswers)}`);
     reviewFlags.push(...reviewPage(page, allowedIds));
     reviewFlags.push(...(page.uncertainties ?? []));
   } else {
