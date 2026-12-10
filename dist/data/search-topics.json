@@ -1,0 +1,1428 @@
+{
+  "topics": [
+    {
+      "id": "search-c7fcf3db08",
+      "version": "search-v1",
+      "homepage_title": "预制菜进校园，家长该担心吗？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-c7fcf3db08.json",
+      "page": {
+        "topic_title": "预制菜进校园，家长该担心吗？",
+        "lead": "多地校园供餐引入预制菜，家长反应强烈。",
+        "background": "预制菜进校园的讨论源于2023年秋季开学后，江西等地部分学校由第三方公司配送预制菜，家长反映饭菜质量、口感、配送等问题，引发广泛关注。教育部有关司局负责人随后表示，鉴于预制菜尚无统一的标准体系、认证体系、追溯体系，对“预制菜进校园”应持十分审慎态度，不宜推广。2024年3月，市场监管总局等六部门印发通知，推进预制菜标准体系建设并加强监管；2026年2月，国家卫生健康委发布《食品安全国家标准 预制菜》征求意见稿。讨论中，家长对校园餐食的知情权、选择权以及监管有效性等问题持续受到关注。",
+        "background_source_ids": [
+          "search-c7fcf3db08-S1",
+          "search-c7fcf3db08-S3",
+          "search-c7fcf3db08-S10",
+          "search-c7fcf3db08-S17"
+        ],
+        "core_question": "在标准与监管尚在完善的过程中，校园引入预制菜应如何保障家长的知情与选择？",
+        "view_cards": [
+          {
+            "tag": "健康担忧",
+            "title": "营养与添加剂顾虑",
+            "one_liner": "家长担心预制菜营养流失、添加剂多，影响孩子健康。",
+            "reasons": [
+              {
+                "text": "预制菜经过加工和再加热，蔬菜类营养流失较多，且可能依赖复合添加剂来保鲜和调味，长期摄入对儿童健康的影响尚不明确。",
+                "source_ids": [
+                  "search-c7fcf3db08-S10",
+                  "search-c7fcf3db08-S11"
+                ]
+              },
+              {
+                "text": "家长普遍认为现做餐食更新鲜、更放心，对预制菜的营养保留和添加剂使用存在不信任感。",
+                "source_ids": [
+                  "search-c7fcf3db08-S16"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "监管疑虑",
+            "title": "标准与监管待完善",
+            "one_liner": "预制菜标准体系不健全，监管能否到位存疑。",
+            "reasons": [
+              {
+                "text": "教育部曾指出预制菜尚无统一的标准体系、认证体系、追溯体系，对进校园应持审慎态度。",
+                "source_ids": [
+                  "search-c7fcf3db08-S1",
+                  "search-c7fcf3db08-S3"
+                ]
+              },
+              {
+                "text": "有观点认为，即便有国家标准，添加剂实际投放量难以核验，监管抽查难以完全消除家长对长期健康风险的担忧。",
+                "source_ids": [
+                  "search-c7fcf3db08-S11"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "知情选择",
+            "title": "家长知情权与选择权",
+            "one_liner": "家长要求公开预制菜信息，并拥有选择权利。",
+            "reasons": [
+              {
+                "text": "许多家长是事后才得知食堂使用预制菜，菜单未标注制作方式，家长无法确认原料来源、配料和添加剂情况，知情权缺失催生不信任。",
+                "source_ids": [
+                  "search-c7fcf3db08-S17"
+                ]
+              },
+              {
+                "text": "家长渴望的是一种“选择权”，希望校园供餐能提供现做或预制菜的明确选项，而非被动接受。",
+                "source_ids": [
+                  "search-c7fcf3db08-S16"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "现实考量",
+            "title": "供餐压力与安全对比",
+            "one_liner": "学校供餐有现实困难，预制菜或提升安全水平。",
+            "reasons": [
+              {
+                "text": "部分学校因场地、人力限制难以自建食堂，中央厨房或预制菜可保障按时供餐，缓解供餐压力。",
+                "source_ids": [
+                  "search-c7fcf3db08-S8",
+                  "search-c7fcf3db08-S17"
+                ]
+              },
+              {
+                "text": "有观点认为，相比小规模食堂可能存在的设备不足、食材变质等问题，标准化生产的预制菜在食品安全上反而可能更有保障。",
+                "source_ids": [
+                  "search-c7fcf3db08-S16"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "预制菜进校园的争议，既关乎食品安全与营养，也牵动家长对知情与选择的期待。在标准与监管逐步完善的过程中，如何平衡供餐现实与家长关切，仍需持续对话。",
+        "uncertainties": [
+          "预制菜国家标准征求意见稿的具体内容及实施时间尚未最终确定。",
+          "各地学校使用预制菜的实际情况和监管执行力度存在差异，缺乏系统数据。",
+          "家长对预制菜的态度可能因地区、学校供餐模式不同而有差异，现有材料不能代表全部家长意见。"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-c7fcf3db08-S1",
+          "title": "教育部对「预制菜进校园」持审慎态度,不宜推广进校园,有哪些信息值得关注? - 知乎",
+          "url": "https://www.zhihu.com/question/623350866/answer/2094572758659344212",
+          "content_type": "Answer",
+          "votes": 1
+        },
+        {
+          "id": "search-c7fcf3db08-S3",
+          "title": "该遵从什么样的思路去解读政策? - 知乎",
+          "url": "https://www.zhihu.com/question/329365774/answer/2033689921496556494",
+          "content_type": "Answer",
+          "votes": 348
+        },
+        {
+          "id": "search-c7fcf3db08-S8",
+          "title": "媒体称「预制菜进校走错了赛道,家长的担忧必须重视」,「预制菜进校园」令人谈及色变,背后反映出哪些问题? - 知乎",
+          "url": "https://www.zhihu.com/question/622726614/answer/3218788990",
+          "content_type": "Answer",
+          "votes": 110
+        },
+        {
+          "id": "search-c7fcf3db08-S10",
+          "title": "子午|我为什么坚决反对“预制菜进校园”? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/656651796",
+          "content_type": "Article",
+          "votes": 25
+        },
+        {
+          "id": "search-c7fcf3db08-S11",
+          "title": "如何看待预制菜进入校园? - 知乎",
+          "url": "https://www.zhihu.com/question/620586432/answer/2070787100212044809",
+          "content_type": "Answer",
+          "votes": 4
+        },
+        {
+          "id": "search-c7fcf3db08-S12",
+          "title": "为什么家长们会以“监管不行”为由抵制预制菜进校园呢? - 知乎",
+          "url": "https://www.zhihu.com/question/622976361/answer/3222339182",
+          "content_type": "Answer",
+          "votes": 259
+        },
+        {
+          "id": "search-c7fcf3db08-S16",
+          "title": "如何看待预制菜进入校园? - 知乎",
+          "url": "https://www.zhihu.com/question/620586432/answer/3219510791",
+          "content_type": "Answer",
+          "votes": 5
+        },
+        {
+          "id": "search-c7fcf3db08-S17",
+          "title": "预制菜进校园引发家长争议:校园食堂,知情权不该变成选择题 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109272985043464312",
+          "content_type": "Article",
+          "votes": 0
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "预制菜国家标准征求意见稿的具体内容及实施时间尚未最终确定。",
+        "各地学校使用预制菜的实际情况和监管执行力度存在差异，缺乏系统数据。",
+        "家长对预制菜的态度可能因地区、学校供餐模式不同而有差异，现有材料不能代表全部家长意见。"
+      ],
+      "coverage_gaps": [
+        "缺乏预制菜进校园对学生健康影响的可靠实证研究或营养学共识材料",
+        "缺乏学校/供餐企业成本与运营现实的一手数据",
+        "缺乏家长知情权、公示制度的具体政策文本与执行案例",
+        "缺乏对'中央厨房当日配送'与'工业化料理包'区分标准的权威界定",
+        "缺乏支持预制菜进校园的家长/学校正面案例与论证"
+      ]
+    },
+    {
+      "id": "search-ff5f0f0db4",
+      "version": "search-v1",
+      "homepage_title": "预制菜",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-ff5f0f0db4.json",
+      "page": {
+        "topic_title": "预制菜",
+        "lead": "预制菜从产业概念走进日常餐桌，定义与知情权争议随之升温。",
+        "background": "预制菜指经工业化预加工、加热或熟制后方可食用的预包装菜肴。2024年市场监管总局等六部门发布通知，首次在国家层面明确其定义，将中央厨房制作的菜肴、净菜、主食类食品等排除在外，并规定不添加防腐剂。此后，预制菜被写入中央一号文件，多地推进餐饮环节明示试点，国家标准草案也于近期公开征求意见。与此同时，消费者对食材新鲜度、添加剂使用和加工卫生的关注持续上升，围绕“什么算预制菜”“商家该不该告知”的讨论在网络上广泛展开。",
+        "background_source_ids": [
+          "search-ff5f0f0db4-S3",
+          "search-ff5f0f0db4-S4",
+          "search-ff5f0f0db4-S5",
+          "search-ff5f0f0db4-S6"
+        ],
+        "core_question": "当官方定义与大众认知存在差异时，预制菜如何在餐饮环节做到既讲清身份又保障知情权？",
+        "view_cards": [
+          {
+            "tag": "定义分歧",
+            "title": "官方定义与大众认知有落差",
+            "one_liner": "标准用排除法划界，消费者仍按直觉判断。",
+            "reasons": [
+              {
+                "text": "现行通知将中央厨房制作的菜肴、净菜、主食类食品等排除在预制菜之外，而大众普遍认为带包装、经过预加工的食品就是预制菜。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S5",
+                  "search-ff5f0f0db4-S6"
+                ]
+              },
+              {
+                "text": "预制菜概念此前较为宽泛，即食、即热、即烹、即配四类都被归入，2024年通知才在国家层面做“减法”明确边界。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S5",
+                  "search-ff5f0f0db4-S3"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "知情选择",
+            "title": "商家应明示使用预制菜",
+            "one_liner": "消费者不抵触预制菜，但要求亮明身份。",
+            "reasons": [
+              {
+                "text": "不少消费者表示自己不抵触餐厅使用预制菜，但必须给预制菜“亮明身份”，保障知情权和选择权。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S5"
+                ]
+              },
+              {
+                "text": "多地已在推进预制菜明示试点，如广东对预制菜包装标识作出规定，上海、湖南等地也在探索告知方式。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S5"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "产业价值",
+            "title": "预制菜有标准化与效率优势",
+            "one_liner": "集中生产可溯源，规模化降低成本。",
+            "reasons": [
+              {
+                "text": "预制菜把火候、调味、分拣、杀菌、锁鲜做成数据包，为连锁餐饮和外卖提供标准化方案，车间集中生产使原料可溯源、农残批批检。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S12"
+                ]
+              },
+              {
+                "text": "规模化采购和错峰加工可降低综合成本，消费者能以较低价格获得餐厅级口味，同时减少门店厨余垃圾和油烟排放。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S12"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "信任博弈",
+            "title": "透明化是行业信任关键",
+            "one_liner": "消费者最关注新鲜度、添加剂与卫生。",
+            "reasons": [
+              {
+                "text": "近八成消费者会主动搜索预制菜相关信息，食材新鲜度、添加剂使用、加工卫生是三大关注点，部分消费者直言反感的是商家隐瞒行为。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S1"
+                ]
+              },
+              {
+                "text": "国家标准草案从原料、工艺、标识等方面建立统一标准，并要求对食用方式作出明确标示，行业规范化进程正在加速。",
+                "source_ids": [
+                  "search-ff5f0f0db4-S1",
+                  "search-ff5f0f0db4-S4"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "预制菜的定义之争与明示之需，折射出产业标准化与消费者信任之间的磨合。标准落地与告知方式仍在推进，讨论也将继续。",
+        "uncertainties": [
+          "2025年春节预制菜销售额同比激增的具体数据来源和统计口径待核实。",
+          "预制菜相关企业超7.7万家、2025年新增超1.2万余家的工商数据时效性待确认。",
+          "消费者关注度“近八成”的调查样本和发布机构需进一步核实。",
+          "《食品安全国家标准 预制菜》征求意见稿的后续进展和正式发布时间待跟踪。"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-ff5f0f0db4-S1",
+          "title": "千亿预制菜抢滩年夜饭:消费升级下的产业升级与信任博弈 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2000559755178026446",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-ff5f0f0db4-S3",
+          "title": "预制菜大讨论|巨潮 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1950896343108281097",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-ff5f0f0db4-S4",
+          "title": "预制菜将迎国标,看点有哪些 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2004213854931001838",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-ff5f0f0db4-S5",
+          "title": "关于预制菜,必须厘清的几个问题 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1951224540526019016",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-ff5f0f0db4-S6",
+          "title": "预制菜之争:从模糊到清晰,物流人也有话说 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1953861640865940717",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-ff5f0f0db4-S10",
+          "title": "到底什么是预制菜?这个行业怎么样? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1950641708338503687",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-ff5f0f0db4-S12",
+          "title": "说实话,我一直没搞懂,为什么要推广预制菜? - 知乎",
+          "url": "https://www.zhihu.com/question/623661192/answer/1951586579979146215",
+          "content_type": "Answer",
+          "votes": 30
+        },
+        {
+          "id": "search-ff5f0f0db4-S17",
+          "title": "预制菜首次写入中央一号文件,以后预制菜会经常出现在我们的餐桌,从普通人的角度,我们接纳与否? - 知乎",
+          "url": "https://www.zhihu.com/question/620725781/answer/3225991700",
+          "content_type": "Answer",
+          "votes": 349
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "2025年春节预制菜销售额同比激增的具体数据来源和统计口径待核实。",
+        "预制菜相关企业超7.7万家、2025年新增超1.2万余家的工商数据时效性待确认。",
+        "消费者关注度“近八成”的调查样本和发布机构需进一步核实。",
+        "《食品安全国家标准 预制菜》征求意见稿的后续进展和正式发布时间待跟踪。"
+      ],
+      "coverage_gaps": [
+        "缺乏消费者对预制菜营养流失、添加剂与长期健康影响的具体科学证据或研究材料",
+        "缺乏B端餐饮企业使用预制菜的成本账与经营决策一手案例（如连锁餐企后厨成本结构）",
+        "缺乏预制菜在校园、机关食堂等公共供餐场景的争议与监管材料",
+        "缺乏对预制菜标识明示制度落地效果、地方试点执行情况的评估材料",
+        "缺乏预制菜与现制菜在价格、口感、营养上的对比实验或第三方测评数据"
+      ]
+    },
+    {
+      "id": "search-6a00f19b16",
+      "version": "search-v1",
+      "homepage_title": "学区房还值得买吗？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-6a00f19b16.json",
+      "page": {
+        "topic_title": "学区房还值得买吗？",
+        "lead": "入学人口下降与政策调整并行，学区房逻辑正在变化。",
+        "background": "学区房长期被视为获取优质教育资源的途径，家长购买时常将入学资格与房产价值绑定。近年来，多地出现入学人口减少、教师轮岗、多校划片、集团化办学等变化，部分城市还调整了落户年限和学位使用规则。与此同时，一些地方探索贯通培养或直升试点，但具体政策与执行范围差异较大。这些变化让学区房的不确定性增加，讨论从“能不能上好学校”扩展到持有成本、居住价值和未来流动性。",
+        "background_source_ids": [
+          "search-6a00f19b16-S1",
+          "search-6a00f19b16-S2",
+          "search-6a00f19b16-S3",
+          "search-6a00f19b16-S7"
+        ],
+        "core_question": "在入学人口下降和政策调整的背景下，为入学资格支付学区溢价是否还划算？",
+        "view_cards": [
+          {
+            "tag": "长期看淡",
+            "title": "学区溢价将逐渐减小",
+            "one_liner": "人口减少与资源均衡化，长期压低学区溢价。",
+            "reasons": [
+              {
+                "text": "新生儿数量下降，学龄儿童减少，学区房供需关系发生变化。",
+                "source_ids": [
+                  "search-6a00f19b16-S1",
+                  "search-6a00f19b16-S15"
+                ]
+              },
+              {
+                "text": "教师轮岗、多校划片等政策推进，弱化房产与特定学校的绑定。",
+                "source_ids": [
+                  "search-6a00f19b16-S2"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "短期刚需",
+            "title": "孩子要上学就别等",
+            "one_liner": "着急入学时，时间成本比纠结溢价更重要。",
+            "reasons": [
+              {
+                "text": "孩子临近报名，等待政策或市场变化可能耽误入学安排。",
+                "source_ids": [
+                  "search-6a00f19b16-S15"
+                ]
+              },
+              {
+                "text": "部分热门学校仍有落户年限和排序要求，提前准备更稳妥。",
+                "source_ids": [
+                  "search-6a00f19b16-S7"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "消费心态",
+            "title": "把学区当消费而非投资",
+            "one_liner": "学区房不保证结果，更像缓解焦虑的支出。",
+            "reasons": [
+              {
+                "text": "购买学区房无法验证孩子成长结果，更多是家长寻求确定感。",
+                "source_ids": [
+                  "search-6a00f19b16-S11"
+                ]
+              },
+              {
+                "text": "持有周期长，溢价能否收回取决于多年后的政策和市场。",
+                "source_ids": [
+                  "search-6a00f19b16-S15"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "分化选择",
+            "title": "顶级与普通学区将分化",
+            "one_liner": "稀缺组合仍有需求，普通学区溢价被摊薄。",
+            "reasons": [
+              {
+                "text": "顶级学区组合稀缺性较强，但门槛降低后竞争可能更激烈。",
+                "source_ids": [
+                  "search-6a00f19b16-S7"
+                ]
+              },
+              {
+                "text": "居住属性强、总价可控的房子更易流通，单纯挂户的老破小风险更高。",
+                "source_ids": [
+                  "search-6a00f19b16-S2",
+                  "search-6a00f19b16-S3"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "学区房是否值得买，越来越取决于家庭的孩子年龄、预算和所在城市的具体政策。没有统一答案，只有适合各自情况的权衡。",
+        "uncertainties": [
+          "天津“推荐生”政策是否已有官方文件及具体执行范围",
+          "滨海新区“十五五教育规划（征求意见稿）”的审议进展和最终内容",
+          "各地教师轮岗、多校划片政策的实际覆盖范围和执行力度",
+          "南京取消落户与学籍占用限制后，各学区实际供需和价格变化",
+          "上海新生儿数量下降对学区溢价的传导速度和幅度"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-6a00f19b16-S1",
+          "title": "未来要“高中直升”?天津学区房风向,变了! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113294213894903792",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-6a00f19b16-S2",
+          "title": "学区房时代终结!新政落地后,天价学区房“神话”或一夜归零! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2114305747303585762",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-6a00f19b16-S3",
+          "title": "学区房进入4.0时代:这一轮价值重估,比以往都更彻底! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2099098884878485225",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-6a00f19b16-S4",
+          "title": "还在冲青二锦二?成都学区房的规则已经变了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2062558273652494594",
+          "content_type": "Article",
+          "votes": 35
+        },
+        {
+          "id": "search-6a00f19b16-S6",
+          "title": "中考取消、集团登记入学落地,学区房要凉?西城的虹吸效应,没变 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2103524733534856962",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-6a00f19b16-S7",
+          "title": "2026年南京市多区初中入学取消提前一年落户与学籍占用的限制,会对后续择校与学区房有怎样的影响? - 知乎",
+          "url": "https://www.zhihu.com/question/2036185202565834346/answer/2111917118077788510",
+          "content_type": "Answer",
+          "votes": 0
+        },
+        {
+          "id": "search-6a00f19b16-S11",
+          "title": "2026年了,学区房还有必要买吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2021950372881671499/answer/2085709744195555658",
+          "content_type": "Answer",
+          "votes": 110
+        },
+        {
+          "id": "search-6a00f19b16-S15",
+          "title": "上海的学区房还值得买吗? - 知乎",
+          "url": "https://www.zhihu.com/question/458803869/answer/2107118057512621821",
+          "content_type": "Answer",
+          "votes": 107
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "天津“推荐生”政策是否已有官方文件及具体执行范围",
+        "滨海新区“十五五教育规划（征求意见稿）”的审议进展和最终内容",
+        "各地教师轮岗、多校划片政策的实际覆盖范围和执行力度",
+        "南京取消落户与学籍占用限制后，各学区实际供需和价格变化",
+        "上海新生儿数量下降对学区溢价的传导速度和幅度"
+      ],
+      "coverage_gaps": [
+        "缺少从租购同权/租房入学实际落地效果角度的材料",
+        "缺少学区房价格与租金回报率、持有成本的量化对比数据",
+        "缺少对'教育均衡政策长期能否真正缩小校际差距'的反方或怀疑论材料",
+        "缺少非一线/非新一线城市（三四线）学区房走势的样本",
+        "缺少从孩子心理健康、家庭负债风险角度的反面案例（除个案外）"
+      ]
+    },
+    {
+      "id": "search-f55df589fc",
+      "version": "search-v1",
+      "homepage_title": "股票还值得买吗？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-f55df589fc.json",
+      "page": {
+        "topic_title": "股票还值得买吗？",
+        "lead": "近期A股回调后，估值与资金面成为讨论焦点。",
+        "background": "近期A股主要指数出现明显回调，市场成交一度萎缩，投资者在继续持有、卖出还是加仓之间反复权衡。围绕这一话题，讨论集中在几个可观察的维度：主要宽基指数的市盈率、市净率处于自身历史的什么分位，股票型ETF等资金是否在净流入，以及政策层面对资本市场的表态。需要说明的是，不同材料采用的统计口径、时间区间和指数样本并不一致，对“估值高低”“是否见底”的判断因此存在分歧；相关数据与说法均来自公开文章，尚未逐项核实。",
+        "background_source_ids": [
+          "search-f55df589fc-S1",
+          "search-f55df589fc-S2",
+          "search-f55df589fc-S3",
+          "search-f55df589fc-S5",
+          "search-f55df589fc-S6"
+        ],
+        "core_question": "在指数回调、估值分位与资金流向信号相互矛盾的情况下，普通投资者应依据什么判断股票是否值得配置？",
+        "view_cards": [
+          {
+            "tag": "估值偏低",
+            "title": "部分指数估值处历史低位",
+            "one_liner": "回调后部分宽基指数估值分位明显回落。",
+            "reasons": [
+              {
+                "text": "有文章称，截至2026年11月，创业板指市盈率处于历史极低分位，中证1000市净率也处于历史较低分位，长期配置的历史性价比可能改善。",
+                "source_ids": [
+                  "search-f55df589fc-S1",
+                  "search-f55df589fc-S2"
+                ]
+              },
+              {
+                "text": "另有观点以沪深300盈利收益率与十年期国债收益率之差衡量，认为股债性价比处于历史较高区间。",
+                "source_ids": [
+                  "search-f55df589fc-S4",
+                  "search-f55df589fc-S3"
+                ]
+              }
+            ],
+            "source_ids": [
+              "search-f55df589fc-S1",
+              "search-f55df589fc-S2",
+              "search-f55df589fc-S3",
+              "search-f55df589fc-S4"
+            ]
+          },
+          {
+            "tag": "估值不低",
+            "title": "整体估值仅算合理",
+            "one_liner": "有观点认为多数指数估值并不便宜。",
+            "reasons": [
+              {
+                "text": "有文章统计称，多数主要指数估值分位高于历史一半以上时间，只有少数指数处于历史后20%分位，因此判断整体估值算不上低估。",
+                "source_ids": [
+                  "search-f55df589fc-S5",
+                  "search-f55df589fc-S6"
+                ]
+              },
+              {
+                "text": "同一材料还提出，创业板市盈率与纳斯达克接近，但公司质量与成长性存在差距，估值中枢可能下移。",
+                "source_ids": [
+                  "search-f55df589fc-S6"
+                ]
+              }
+            ],
+            "source_ids": [
+              "search-f55df589fc-S5",
+              "search-f55df589fc-S6"
+            ]
+          },
+          {
+            "tag": "资金承接",
+            "title": "长期资金借ETF流入",
+            "one_liner": "宽基ETF净流入被视为资金面支撑信号。",
+            "reasons": [
+              {
+                "text": "有文章称，2026年7月以来股票型ETF净申购规模接近万亿元，超过此前一段时期水平，大资金借道ETF进场痕迹明显。",
+                "source_ids": [
+                  "search-f55df589fc-S2",
+                  "search-f55df589fc-S3"
+                ]
+              },
+              {
+                "text": "另有观点认为，杠杆资金出清与长期资金承接形成换手，叠加融资保证金比例下调等举措，资金供需天平在回摆。",
+                "source_ids": [
+                  "search-f55df589fc-S3"
+                ]
+              }
+            ],
+            "source_ids": [
+              "search-f55df589fc-S2",
+              "search-f55df589fc-S3"
+            ]
+          },
+          {
+            "tag": "底部未明",
+            "title": "低位不等于已经见底",
+            "one_liner": "跌得深只是前提，底部需时间与筹码验证。",
+            "reasons": [
+              {
+                "text": "有文章强调，真正的底部要看估值是否被严重低估、低位震荡是否足够久以消化套牢盘，仅凭跌幅大不能判断见底。",
+                "source_ids": [
+                  "search-f55df589fc-S5"
+                ]
+              },
+              {
+                "text": "另有材料在给出低估信号的同时提醒，信号出现后短期仍可能继续下跌，历史最深浮亏曾达两位数百分比。",
+                "source_ids": [
+                  "search-f55df589fc-S8"
+                ]
+              }
+            ],
+            "source_ids": [
+              "search-f55df589fc-S5",
+              "search-f55df589fc-S8"
+            ]
+          }
+        ],
+        "closing": "估值分位、资金流向与底部判断各有口径，结论并不一致。对普通投资者而言，先明确自己的投资期限和可承受波动，或许比猜测点位更实际。",
+        "uncertainties": [
+          "各材料引用的指数估值数据日期、统计区间与分位口径不统一，部分数值需以官方或数据商最新披露核对。",
+          "材料中关于ETF净流入规模、政策举措及宏观数据的表述来自公开文章，尚未逐项核实。",
+          "“底部”“低估”等判断属于作者观点，不构成事实结论或投资建议。"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-f55df589fc-S1",
+          "title": "现在的A股,值得拿住了! - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109745505110586505",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-f55df589fc-S2",
+          "title": "该拿住还是卖出?看完这6组数据再做决定 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2108203717799450325",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-f55df589fc-S3",
+          "title": "风云君论市(下):A股正在经历一次历史性的“再定位” - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2110445910459262052",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-f55df589fc-S4",
+          "title": "股市已经到一年一见的合理位置 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2103158537744663728",
+          "content_type": "Article",
+          "votes": 16
+        },
+        {
+          "id": "search-f55df589fc-S5",
+          "title": "为什么有人觉得现在是底部? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2113353136157075220",
+          "content_type": "Article",
+          "votes": 14
+        },
+        {
+          "id": "search-f55df589fc-S6",
+          "title": "全崩了 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2106783862789510549",
+          "content_type": "Article",
+          "votes": 8
+        },
+        {
+          "id": "search-f55df589fc-S8",
+          "title": "三个数据,都指向市场正在接近底部区域 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2107960816318400480",
+          "content_type": "Article",
+          "votes": 6
+        },
+        {
+          "id": "search-f55df589fc-S15",
+          "title": "孟岩《投资第1课》内容精华全梳理(一) - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2098344706702943080",
+          "content_type": "Article",
+          "votes": 89
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "各材料引用的指数估值数据日期、统计区间与分位口径不统一，部分数值需以官方或数据商最新披露核对。",
+        "材料中关于ETF净流入规模、政策举措及宏观数据的表述来自公开文章，尚未逐项核实。",
+        "“底部”“低估”等判断属于作者观点，不构成事实结论或投资建议。"
+      ],
+      "coverage_gaps": [
+        "缺乏看空/谨慎方的系统性论证（如盈利下行、人口与地产拖累、估值中枢下移的完整逻辑）",
+        "缺乏对'股票vs债券/存款/房产'等大类资产横向比较的量化材料",
+        "缺乏普通投资者行为与择时风险的实证数据",
+        "缺乏对政策'再定位'可持续性的反面或质疑材料"
+      ]
+    },
+    {
+      "id": "search-2d37831295",
+      "version": "search-v1",
+      "homepage_title": "AI 会取代程序员吗？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-2d37831295.json",
+      "page": {
+        "topic_title": "AI 会取代程序员吗？",
+        "lead": "AI编程工具快速普及，讨论已从效率转向职业影响。",
+        "background": "AI编程工具从代码补全发展到能自主执行任务的Agent形态，在开发者中快速扩散。多份调查显示采用率已较高，同时AI生成代码比例持续上升。工具能力提升的同时，开发者对AI生成代码的信任度并不高，企业出于安全合规考虑对工具使用也有不同限制。这些变化引发了关于程序员职业前景的讨论。",
+        "background_source_ids": [
+          "search-2d37831295-S1",
+          "search-2d37831295-S2",
+          "search-2d37831295-S5",
+          "search-2d37831295-S6"
+        ],
+        "core_question": "AI编程工具在多大程度上替代程序员的编码执行，又对判断、验证与担责提出什么新要求？",
+        "view_cards": [
+          {
+            "tag": "替代边界",
+            "title": "替代的是编码执行环节",
+            "one_liner": "AI拉平“把想法写成代码”，但判断与担责更贵。",
+            "reasons": [
+              {
+                "text": "有开发者认为，AI编程拉平的是把想法写成代码这一段执行，替代的也是这一段；写什么、怎么验、谁负责反而更贵。",
+                "source_ids": [
+                  "search-2d37831295-S12"
+                ]
+              },
+              {
+                "text": "有观点指出，AI显著提升编码、样板实现等局部环节速度，但需求对齐、方案设计、集成联调、质量验收等环节成本仍在，端到端周期难现质变。",
+                "source_ids": [
+                  "search-2d37831295-S16"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "岗位重写",
+            "title": "岗位被重写而非消失",
+            "one_liner": "岗位还在，但输入、产出和考核标准全换了。",
+            "reasons": [
+              {
+                "text": "有文章核对多方数据后认为，AI对程序员岗位的真实影响不是取代而是重写，岗位的输入、产出和考核标准都在变化。",
+                "source_ids": [
+                  "search-2d37831295-S20"
+                ]
+              },
+              {
+                "text": "该文同时指出，部分流传的岗位优化数据来自平台样本，存在口径和平台偏差，需谨慎引用。",
+                "source_ids": [
+                  "search-2d37831295-S20"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "增量需求",
+            "title": "AI催生增量开发需求",
+            "one_liner": "普通人可低成本搭建自用工具，但企业级系统仍需专业团队。",
+            "reasons": [
+              {
+                "text": "有观点认为，AI催生了过去难以满足的增量需求，普通人可低成本实现个性化自用工具，碎片化需求也能自行搭建。",
+                "source_ids": [
+                  "search-2d37831295-S16"
+                ]
+              },
+              {
+                "text": "但对安全性、稳定性、可维护性、长期维保有硬性要求的商用和企业级系统，仍离不开专业研发团队兜底，责任、合规、风险目前AI无法承接。",
+                "source_ids": [
+                  "search-2d37831295-S16"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "信任落差",
+            "title": "采用率高但信任不足",
+            "one_liner": "多数开发者不完全信任AI生成代码，全面核查比例有限。",
+            "reasons": [
+              {
+                "text": "有报告引用调查称，96%的开发者不完全信任AI生成代码的功能正确性，且仅48%会在提交前进行全面核查。",
+                "source_ids": [
+                  "search-2d37831295-S5"
+                ]
+              },
+              {
+                "text": "同一报告还提到，开发者对AI工具的高度信任率从2023年的40%降至2025年的29%。",
+                "source_ids": [
+                  "search-2d37831295-S5"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "讨论的共识是AI已深度进入编码环节，分歧在于替代边界：是替代编码执行、重写岗位要求，还是催生增量需求。信任与责任如何分配，仍是未定之题。",
+        "uncertainties": [
+          "各调查的样本范围、统计口径和发布时间不同，采用率与信任度数据不宜直接横向比较。",
+          "部分岗位优化和转型数据来自招聘平台样本，存在平台偏差，具体幅度需核对原始报告。",
+          "企业级系统中AI无法承接责任、合规、风险的说法属于观点归纳，尚无统一评估标准。",
+          "AI生成代码比例等数据来自不同分析机构，统计方法未在材料中详述。"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-2d37831295-S1",
+          "title": "AI编程将如何影响软件行业生态? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2032819097155676089",
+          "content_type": "Article",
+          "votes": 25
+        },
+        {
+          "id": "search-2d37831295-S2",
+          "title": "从代码补全到多Agent协同:2026 AI编程工具四层能力演进 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2079633442266936959",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-2d37831295-S5",
+          "title": "2026年AI编程助手工具发展趋势报告 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2048342722692505673",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-2d37831295-S6",
+          "title": "AI 编程工具的格局正在被三条裂痕重画 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2049947222662550682",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-2d37831295-S8",
+          "title": "对话阿里云通义灵码技术负责人陈鑫:AI编程的现状与未来 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1907749729959379307",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-2d37831295-S12",
+          "title": "AI 编程普及到底是替代程序员,还是把创造力平权给普通人? - 知乎",
+          "url": "https://www.zhihu.com/question/2091803976455013001/answer/2109334814339883063",
+          "content_type": "Answer",
+          "votes": 0
+        },
+        {
+          "id": "search-2d37831295-S16",
+          "title": "AI 编程普及到底是替代程序员,还是把创造力平权给普通人? - 知乎",
+          "url": "https://www.zhihu.com/question/2091803976455013001/answer/2103782992506263319",
+          "content_type": "Answer",
+          "votes": 13
+        },
+        {
+          "id": "search-2d37831295-S20",
+          "title": "一大批程序员正在被 AI 挤下牌桌?我核对了所有数据,结论比标题复杂 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2111176556873781902",
+          "content_type": "Article",
+          "votes": 3
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "各调查的样本范围、统计口径和发布时间不同，采用率与信任度数据不宜直接横向比较。",
+        "部分岗位优化和转型数据来自招聘平台样本，存在平台偏差，具体幅度需核对原始报告。",
+        "企业级系统中AI无法承接责任、合规、风险的说法属于观点归纳，尚无统一评估标准。",
+        "AI生成代码比例等数据来自不同分析机构，统计方法未在材料中详述。"
+      ],
+      "coverage_gaps": [
+        "缺少从企业招聘/岗位结构变化角度的系统性数据（如初级vs资深岗位需求变化）",
+        "缺少程序员群体自身对AI工具信任度、工作满意度变化的深入材料",
+        "缺少AI生成代码质量/缺陷率对生产影响的实证材料",
+        "缺少从经济学角度分析AI对程序员薪资与就业均衡影响的材料"
+      ]
+    },
+    {
+      "id": "search-e9e478d9ff",
+      "version": "search-v1",
+      "homepage_title": "考研还有必要吗？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-e9e478d9ff.json",
+      "page": {
+        "topic_title": "考研还有必要吗？",
+        "lead": "2025年考研报名人数连续两年下降，引发对读研价值的重新讨论。",
+        "background": "2025年全国硕士研究生报名人数为388万，较上年减少50万，这已是连续两年明显下降。与此同时，统考计划招生人数仍在增长，报录比有所走低。围绕这一变化，讨论从报考人数本身延伸到读研的成本、就业回报和专业差异，人们开始重新衡量考研对个人是否划算。",
+        "background_source_ids": [
+          "search-e9e478d9ff-S1",
+          "search-e9e478d9ff-S2",
+          "search-e9e478d9ff-S4"
+        ],
+        "core_question": "在报名人数下降、就业形势变化的背景下，个人该依据什么判断自己要不要考研？",
+        "view_cards": [
+          {
+            "tag": "报考降温",
+            "title": "人数回落是理性挤出",
+            "one_liner": "跟风者退潮，考研热进入降温阶段。",
+            "reasons": [
+              {
+                "text": "有回答认为，考研并非考上即上岸，毕业后仍要择业，不适合每个人，高峰过后跟风者会退潮。",
+                "source_ids": [
+                  "search-e9e478d9ff-S1"
+                ]
+              },
+              {
+                "text": "有文章把降温归因于考研难度增加、盲从水分被挤出，以及考生更理性看待学历对就业的影响。",
+                "source_ids": [
+                  "search-e9e478d9ff-S4"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "成本回报",
+            "title": "读研性价比需分专业算",
+            "one_liner": "扩招稀释稀缺性，不同专业回报差别大。",
+            "reasons": [
+              {
+                "text": "有回答指出，硕士持续扩招使学历稀缺性下降，入学时的溢价未必等于毕业时的行情，理工科与部分文科的回报差距明显。",
+                "source_ids": [
+                  "search-e9e478d9ff-S12"
+                ]
+              },
+              {
+                "text": "有文章提到专硕学费上涨、学制延长，读研成本增加，使考研吸引力下降。",
+                "source_ids": [
+                  "search-e9e478d9ff-S10"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "就业门槛",
+            "title": "卡学历的岗位仍值得读",
+            "one_liner": "目标岗位是否要求硕士，是判断关键。",
+            "reasons": [
+              {
+                "text": "有回答建议看目标岗位是否卡学历，卡则读，不卡且更看重实战经验的岗位，三年工作经验可能更值。",
+                "source_ids": [
+                  "search-e9e478d9ff-S12"
+                ]
+              },
+              {
+                "text": "有回答列举研究生在考公、教师评职称、进科研单位和高校等方面的学历优势。",
+                "source_ids": [
+                  "search-e9e478d9ff-S17"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "普通家庭",
+            "title": "考研仍是低成本的上升路径",
+            "one_liner": "对普通家庭而言，考研被视为公平的翻身机会。",
+            "reasons": [
+              {
+                "text": "有回答认为考研是普通家庭成本较低、较公平的路径，能提升就业门槛和家庭收入上限。",
+                "source_ids": [
+                  "search-e9e478d9ff-S16"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "分歧在于读研的回报是否还配得上时间与金钱投入，共识是值不值得要结合个人本科背景、目标岗位和专业来算。",
+        "uncertainties": [
+          "材料中引用的就业率、薪资差距等数据来自不同报告，具体口径和时效需核对",
+          "专硕学费、学制等成本信息为个别院校举例，不能代表整体",
+          "研究生起薪与晋升优势的表述多为观点归纳，缺乏统一数据支撑"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-e9e478d9ff-S1",
+          "title": "2025 年考研报名人数为 388 万,比去年减少 50 万,考研人数连续两年大降,反映了什么趋势? - 知乎",
+          "url": "https://www.zhihu.com/question/4736912829/answer/37289224750",
+          "content_type": "Answer",
+          "votes": 60
+        },
+        {
+          "id": "search-e9e478d9ff-S2",
+          "title": "新东方:考研“上岸”难度走低,但扩招节奏开始放缓 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1888913121785124236",
+          "content_type": "Article",
+          "votes": 4
+        },
+        {
+          "id": "search-e9e478d9ff-S4",
+          "title": "2025全国研招调查报告发布 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/13924606708",
+          "content_type": "Article",
+          "votes": 7
+        },
+        {
+          "id": "search-e9e478d9ff-S10",
+          "title": "25考研人数骤降!?学历信仰崩塌?考研难度会下降吗? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/10239873351",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-e9e478d9ff-S12",
+          "title": "如今的就业环境下,考研真的值得吗,读研的意义何在? - 知乎",
+          "url": "https://www.zhihu.com/question/2020094605987717320/answer/2072286984366823319",
+          "content_type": "Answer",
+          "votes": 16
+        },
+        {
+          "id": "search-e9e478d9ff-S16",
+          "title": "如今的就业环境下,考研真的值得吗,读研的意义何在? - 知乎",
+          "url": "https://www.zhihu.com/question/2020094605987717320/answer/2022037892768220075",
+          "content_type": "Answer",
+          "votes": 98
+        },
+        {
+          "id": "search-e9e478d9ff-S17",
+          "title": "考研在普通人的生活里究竟有什么意义? - 知乎",
+          "url": "https://www.zhihu.com/question/649216782/answer/3450670918",
+          "content_type": "Answer",
+          "votes": 12
+        },
+        {
+          "id": "search-e9e478d9ff-S18",
+          "title": "考研 vs 直接就业:3 年后薪资差距大揭秘,不同专业怎么选不后悔? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1982046489535608706",
+          "content_type": "Article",
+          "votes": 0
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "材料中引用的就业率、薪资差距等数据来自不同报告，具体口径和时效需核对",
+        "专硕学费、学制等成本信息为个别院校举例，不能代表整体",
+        "研究生起薪与晋升优势的表述多为观点归纳，缺乏统一数据支撑"
+      ],
+      "coverage_gaps": [
+        "缺少从用人单位/招聘方视角说明硕士学历实际筛选价值的材料",
+        "缺少对专硕学费、学制延长、读研总成本进行量化比较的材料",
+        "缺少对“考研失败后二战三战”机会成本与心理成本的系统讨论",
+        "缺少不同学科（理工 vs 文科）读研回报差异的对比数据",
+        "缺少关于推免比例上升对统考名额挤压的具体分析",
+        "缺少对“考研作为延缓就业避风港”这一动机的批判性讨论"
+      ]
+    },
+    {
+      "id": "search-4cccdd66db",
+      "version": "search-v1",
+      "homepage_title": "考公还是考研？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-4cccdd66db.json",
+      "page": {
+        "topic_title": "考公还是考研？",
+        "lead": "两条路径的报名人数近年出现反向变化。",
+        "background": "在就业压力与学历竞争并存的背景下，考公与考研成为不少毕业生的两条主要去向。材料显示，考研报名人数从2023年的474万连续下降至2026年的343万，而国考报名人数同期持续走高，两者合计规模大致稳定。与此同时，青年失业率、毕业生起薪、推免比例与岗位学历要求等数据被反复引用，讨论由此从“哪个考试更容易”延伸到路径性质、成本与个人条件的比较。",
+        "background_source_ids": [
+          "S1",
+          "S2",
+          "S5",
+          "S6"
+        ],
+        "core_question": "在考研报名降温、考公竞争加剧的情况下，个人应依据哪些条件判断先走哪条路？",
+        "view_cards": [
+          {
+            "tag": "路径性质",
+            "title": "一个是投资学历，一个是锁定岗位",
+            "one_liner": "两者被看作不同维度的选择，而非同一考试的难易比较。",
+            "reasons": [
+              {
+                "text": "有观点把考研视为学历投资，需要计算时间与家庭供养成本，并承担毕业后学历贬值的风险；考公则被视为直接获得确定性的工作。",
+                "source_ids": [
+                  "S11"
+                ]
+              },
+              {
+                "text": "另一种表述是考公属于“选一份工作”，考研属于“换一个起点”，选择的是进入社会的方式。",
+                "source_ids": [
+                  "S12"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "竞争成本",
+            "title": "考公报录比高，考研整体录取率更高",
+            "one_liner": "材料普遍认为考公竞争更激烈，但考研备考周期更长。",
+            "reasons": [
+              {
+                "text": "材料称2025年国考平均竞争比约86:1，而考研整体报录比约4:1，部分名校热门专业可达10:1甚至40:1。",
+                "source_ids": [
+                  "S5",
+                  "S8"
+                ]
+              },
+              {
+                "text": "考研需备考约一年再加读研三年，考公备考约3至6个月且一年有多次考试机会，但考公考不上是大概率事件。",
+                "source_ids": [
+                  "S8",
+                  "S12"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "人数变化",
+            "title": "考研降温与考公升温同时出现",
+            "one_liner": "报名人数此消彼长，被归因于留学回流与直接考公分流。",
+            "reasons": [
+              {
+                "text": "材料将考研人数下降归因于出国留学重新活跃、考公考编人数增多，以及推免比例提高、学硕缩招。",
+                "source_ids": [
+                  "S2",
+                  "S6"
+                ]
+              },
+              {
+                "text": "国考报名人数增速自2022年超过考研后持续领先，两者合计报名规模大致稳定在720万至730万左右。",
+                "source_ids": [
+                  "S2",
+                  "S5"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "选择条件",
+            "title": "先看专业、家庭与应届身份",
+            "one_liner": "判断顺序被建议按不可逆程度和个人缺口来排。",
+            "reasons": [
+              {
+                "text": "有观点建议先问本科专业市场是否认可、家庭能支持多久、能否接受35岁后重新开始，再决定方向。",
+                "source_ids": [
+                  "S12"
+                ]
+              },
+              {
+                "text": "另有观点认为只有本科专业过冷或目标岗位明确要求硕士时，先考研才值得，否则应趁应届身份直接考公。",
+                "source_ids": [
+                  "S11"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "主要分歧在于考研是值得的长期投资还是延迟就业，以及考公的稳定性是否值得其竞争烈度；较一致的看法是选择应结合专业、家庭条件与应届身份等个人情况，而非只看考试难易。",
+        "uncertainties": [
+          "材料中2025年国考过审人数出现341.6万、371.8万等不同数字，口径与年份需核对",
+          "考研整体报录比存在4:1与约3:1等不同说法",
+          "青年失业率、毕业生起薪等数据来自材料转述，原始统计口径未在片段中完整呈现"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-4cccdd66db-S1",
+          "title": "讨论一下现在年轻人的情况 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2106424095743264594",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-4cccdd66db-S2",
+          "title": "考研人数暴跌131万以后…… - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2094358597501183093",
+          "content_type": "Article",
+          "votes": 3
+        },
+        {
+          "id": "search-4cccdd66db-S5",
+          "title": "考研Vs考公,你怎么看? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/5064507000",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-4cccdd66db-S6",
+          "title": "388万!考研人数为什么下降了? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/8448859443",
+          "content_type": "Article",
+          "votes": 3
+        },
+        {
+          "id": "search-4cccdd66db-S8",
+          "title": "考公考编与考研相比,未来到底该如何选择? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1889968825727972493",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-4cccdd66db-S10",
+          "title": "就业、考研、考公,哪一个才是普通人的最优解?考研电子科技大学的投入产出比是多少? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1910993159481168772",
+          "content_type": "Article",
+          "votes": 1
+        },
+        {
+          "id": "search-4cccdd66db-S11",
+          "title": "死磕考公还是考研? - 知乎",
+          "url": "https://www.zhihu.com/question/1940429888717821668/answer/2107601974304695307",
+          "content_type": "Answer",
+          "votes": 2
+        },
+        {
+          "id": "search-4cccdd66db-S12",
+          "title": "考公和考研,我该如何选择? - 知乎",
+          "url": "https://www.zhihu.com/question/2087751872597837497/answer/2109910834591819383",
+          "content_type": "Answer",
+          "votes": 1
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "材料中2025年国考过审人数出现341.6万、371.8万等不同数字，口径与年份需核对",
+        "考研整体报录比存在4:1与约3:1等不同说法",
+        "青年失业率、毕业生起薪等数据来自材料转述，原始统计口径未在片段中完整呈现"
+      ],
+      "coverage_gaps": [
+        "缺少从‘先工作/直接就业’作为第三条路径与考公考研对比的系统材料",
+        "缺少研究生学历在体制内晋升、定级、岗位选择上的具体制度性差异材料",
+        "缺少考公失败后转向考研或就业的容错/备选方案实证材料",
+        "缺少不同专业（文科vs理工科）在两条路径上性价比差异的分专业对比",
+        "缺少读研经济成本（学费、住宿、机会成本）的量化测算材料"
+      ]
+    },
+    {
+      "id": "search-7643599b89",
+      "version": "search-v1",
+      "homepage_title": "新能源汽车还会降价吗？",
+      "status": "demo_draft",
+      "verification_status": "unreviewed",
+      "material_pack": "content/topic-packs/search-7643599b89.json",
+      "page": {
+        "topic_title": "新能源汽车还会降价吗？",
+        "lead": "近两年车市价格调整频繁，降价成为行业绕不开的话题。",
+        "background": "从2023年起，多家车企陆续下调新能源车型价格，降价车型数量和幅度在随后两年持续扩大。进入2025年，一季度出现近70款车集中降价、新能源车平均降约3.8万元的说法，行业利润率走低、经销商承压、电池原材料价格下行等情况也被反复提及。围绕降价能否延续、钱从哪里来、代价由谁承担，讨论随之展开。",
+        "background_source_ids": [
+          "S1",
+          "S3",
+          "S9"
+        ],
+        "core_question": "在成本下降与利润承压并存的局面下，新能源车价格还有多少下探空间？",
+        "view_cards": [
+          {
+            "tag": "成本",
+            "title": "电池与规模拉低造车成本",
+            "one_liner": "原材料降价和产量扩大，为车价下探腾出空间。",
+            "reasons": [
+              {
+                "text": "有回答认为，碳酸锂价格走低、电池成本下降，叠加规模化生产，使整车成本持续降低。",
+                "source_ids": [
+                  "S2"
+                ]
+              },
+              {
+                "text": "有文章提到，电池包成本较2020年已降低四成以上，磷酸铁锂规模化量产是重要原因。",
+                "source_ids": [
+                  "S4"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "竞争",
+            "title": "以价换量仍是主要竞争手段",
+            "one_liner": "车企为抢份额，倾向用降价或增配维持吸引力。",
+            "reasons": [
+              {
+                "text": "有回答判断，价格战还会继续，只是形式可能转为增配不增价，竞争重心向中端价格带转移。",
+                "source_ids": [
+                  "S13"
+                ]
+              },
+              {
+                "text": "有文章把降价归因于库存压力、补贴红利和以价换量策略，并称2023至2025年降幅逐年扩大。",
+                "source_ids": [
+                  "S3"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "利润",
+            "title": "降价空间来自多方挤压",
+            "one_liner": "低价背后是供应商账期、配置削减和资本投入的转移。",
+            "reasons": [
+              {
+                "text": "有回答提出，车企单车利润有限，降价资金可能来自压供应商账期、削减新车配置和烧投资人的钱。",
+                "source_ids": [
+                  "S1"
+                ]
+              },
+              {
+                "text": "有回答称2025年汽车行业平均利润率仅4.4%，超半数经销商亏损，政策退坡后利润率可能进一步下降。",
+                "source_ids": [
+                  "S9"
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "质量",
+            "title": "过度降价引发安全担忧",
+            "one_liner": "有观点担心降本会波及看不见的安全部件。",
+            "reasons": [
+              {
+                "text": "有文章引述车企人士说法，认为大幅降价难以保证质量，供应商可能在材料和部件上压缩成本。",
+                "source_ids": [
+                  "S11"
+                ]
+              }
+            ]
+          }
+        ],
+        "closing": "讨论中较一致的是成本下行和竞争压力仍在推动价格调整；分歧在于降价能持续多久、空间来自效率提升还是产业链与质量的让渡。",
+        "uncertainties": [
+          "材料中引用的降价车型数量、平均降幅和行业利润率等数据来自不同时间口径，需核对原始统计来源。",
+          "关于降价资金来源和质量影响的具体说法多为观点或转述，缺少可核实的直接证据。"
+        ]
+      },
+      "sources": [
+        {
+          "id": "search-7643599b89-S1",
+          "title": "近 70 款车集体降价,新能源平均降 3.8 万,长安汽车总经理称车企仅靠卖车已无法盈利,真是这样吗? - 知乎",
+          "url": "https://www.zhihu.com/question/2029614261630935945/answer/2030048381167513983",
+          "content_type": "Answer",
+          "votes": 20
+        },
+        {
+          "id": "search-7643599b89-S2",
+          "title": "2025年,新能源汽车还会继续降价吗? - 知乎",
+          "url": "https://www.zhihu.com/question/6547849413/answer/54853358056",
+          "content_type": "Answer",
+          "votes": 0
+        },
+        {
+          "id": "search-7643599b89-S3",
+          "title": "新能源车平均降三万,引发的连锁反应在加剧 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/31871795073",
+          "content_type": "Article",
+          "votes": 2
+        },
+        {
+          "id": "search-7643599b89-S4",
+          "title": "新能源汽车降价潮给汽车产业带来了什么? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/32712516436",
+          "content_type": "Article",
+          "votes": 0
+        },
+        {
+          "id": "search-7643599b89-S6",
+          "title": "为何电动汽车电池中的锂、镍金属产能过剩,价格低迷看不到底? - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/1954316889049273175",
+          "content_type": "Article",
+          "votes": 16
+        },
+        {
+          "id": "search-7643599b89-S9",
+          "title": "超 20 家车企卷入降价促销潮,特斯拉 0 息购,比亚迪下探至 8 万区间,如何看待这一现象? - 知乎",
+          "url": "https://www.zhihu.com/question/1993366922465658486/answer/1993402012671447674",
+          "content_type": "Answer",
+          "votes": 294
+        },
+        {
+          "id": "search-7643599b89-S11",
+          "title": "董明珠说家里进老鼠打掉就好,汽车不是快消品,产业害虫该灭就灭 - 知乎",
+          "url": "https://zhuanlan.zhihu.com/p/2109565158121128604",
+          "content_type": "Article",
+          "votes": 61
+        },
+        {
+          "id": "search-7643599b89-S13",
+          "title": "乘联分会崔东树「9 月中国新能源汽车均价跌破 16 万元」,能够说明什么?均价还会继续降吗? - 知乎",
+          "url": "https://www.zhihu.com/question/1963637287859516444/answer/1963984564096595595",
+          "content_type": "Answer",
+          "votes": 13
+        }
+      ],
+      "review_flags": [
+        "按关键词实时生成，原文和客观背景尚待核对",
+        "材料中引用的降价车型数量、平均降幅和行业利润率等数据来自不同时间口径，需核对原始统计来源。",
+        "关于降价资金来源和质量影响的具体说法多为观点或转述，缺少可核实的直接证据。"
+      ],
+      "coverage_gaps": [
+        "缺少从消费者需求/购买力角度系统分析降价可持续性的材料",
+        "缺少政策端（补贴退坡、购置税、反内卷）对降价影响的专门论述",
+        "缺少对降价是否已接近成本底线的定量测算或反方观点（如价格趋稳论）"
+      ]
+    }
+  ]
+}
